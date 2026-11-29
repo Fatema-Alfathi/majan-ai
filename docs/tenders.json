@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-11-28T23:35:22.795Z",
+  "syncedAt": "2026-11-29T15:15:20.233Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -10,23 +10,23 @@
     "دراسات واستشارات"
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
-  "totalAvailable": 328,
-  "fetched": 311,
+  "totalAvailable": 334,
+  "fetched": 317,
   "coverage": [
     {
       "label": "إنشاءات عامة",
       "fetched": 100,
-      "available": 126
+      "available": 128
     },
     {
       "label": "طرق وجسور وأنفاق",
-      "fetched": 18,
-      "available": 18
+      "fetched": 19,
+      "available": 19
     },
     {
       "label": "مياه وصرف صحي",
-      "fetched": 50,
-      "available": 50
+      "fetched": 51,
+      "available": 51
     },
     {
       "label": "كهرباء وميكانيك",
@@ -35,11 +35,11 @@
     },
     {
       "label": "دراسات واستشارات",
-      "fetched": 50,
-      "available": 50
+      "fetched": 52,
+      "available": 52
     }
   ],
-  "count": 199,
+  "count": 202,
   "tenders": [
     {
       "id": "1431060",
@@ -1014,13 +1014,13 @@
     },
     {
       "id": "1426153",
-      "number": "",
+      "number": "2026/4736/و ص/م ع خ ص د م-229",
       "title": "توريد واستبدال وتركيب واختبار وتشغيل جهاز مزود الطاقة غير المنقطعة بقدرة 10 كيلو فولت امبير احادي الطور",
       "category": "اعمال الكهرباء والميكانيك",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
       "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
+      "city": "نزوى",
+      "governorate": "الداخلية",
       "status": "جديد",
       "type": "مناقصة",
       "publishedOn": "14/11/2026",
@@ -1028,12 +1028,19 @@
       "publishedIso": "2026-11-14",
       "deadlineIso": "2026-12-01",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1426153",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101522&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=bbaf1f79c9699a5d7cc4d6b02e56fb439fb0cc52cdf505cc28b76746c106eac0",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "وزارة الصحة"
     },
     {
       "id": "1427666",
@@ -3796,6 +3803,52 @@
       "entity": "بلديه ظفار"
     },
     {
+      "id": "1443930",
+      "number": "",
+      "title": "الاعمال الخرسانية لممشى المسفاة",
+      "category": "خرسانية جسور وتقاطعات وانفاق",
+      "parentCategory": "الطرق والجسور والانفاق",
+      "classification": "طرق وجسور وأنفاق",
+      "city": "مسقط",
+      "governorate": "غير محددة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "29/11/2026",
+      "deadline": "14/12/2026",
+      "publishedIso": "2026-11-29",
+      "deadlineIso": "2026-12-14",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1443930",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": []
+    },
+    {
+      "id": "1443917",
+      "number": "",
+      "title": "الخدمات الاستشارية لاعمال مسح الكميات لمشروع انشاء ازدواجية شارع النزهة",
+      "category": "الانشطة المعمارية والهندسية والخدمات الاستشارية",
+      "parentCategory": "الدراسات والاستشارات",
+      "classification": "دراسات واستشارات",
+      "city": "مسقط",
+      "governorate": "غير محددة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "28/11/2026",
+      "deadline": "14/12/2026",
+      "publishedIso": "2026-11-28",
+      "deadlineIso": "2026-12-14",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1443917",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": []
+    },
+    {
       "id": "1434443",
       "number": "2026/37/م م ظ/ م ر -25",
       "title": "انشاء سياج حديدي على جانبي الطريق المؤدي الى منفذ الربع الخالي بولاية عبري بمحافظة الظاهره المرحلة الاولى",
@@ -4043,7 +4096,7 @@
     },
     {
       "id": "1263821",
-      "number": "2026/2322/و ص/ م ر -180 - اعادة طرح - 1",
+      "number": "",
       "title": "توريد واستبدال مفتاح النقل التلقائي في مستشفى البريمي بمحافظة البريمي",
       "category": "اعمال الكهرباء والميكانيك",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -4057,18 +4110,12 @@
       "publishedIso": "2026-11-18",
       "deadlineIso": "2026-12-16",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101552&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=91c7e86909deac325c4bea131a86d5796616c1a31fa1df678650cc944fcee6cc",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1263821",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1439421",
@@ -4276,12 +4323,12 @@
       "grades": []
     },
     {
-      "id": "1415544",
+      "id": "1415545",
       "number": "",
       "title": "الخدمات الاستشارية للتصميم والاشراف على مشروع انشاء شبكات توزيع المياه بولايتي ابراء والقابل – المرحلة الثانية",
-      "category": "الانشاءات",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
+      "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
+      "parentCategory": "المياه والصرف الصحي",
+      "classification": "مياه وصرف صحي",
       "city": "مسقط",
       "governorate": "شمال الشرقية",
       "status": "جديد",
@@ -4291,7 +4338,7 @@
       "publishedIso": "2026-11-03",
       "deadlineIso": "2026-12-21",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1415544",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1415545",
       "buyer": "",
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
@@ -4322,7 +4369,8 @@
       "grades": [
         "الأولى"
       ],
-      "entity": "وزارة التعليم العالي و البحث العلمي و الابتكار"
+      "entity": "وزارة التعليم العالي و البحث العلمي و الابتكار",
+      "carried": true
     },
     {
       "id": "1429922",
@@ -5210,6 +5258,29 @@
         "الرابعة"
       ],
       "entity": "وزارة التعليم"
+    },
+    {
+      "id": "1443927",
+      "number": "",
+      "title": "توريد وتركيب دورات مياه عامة ذاتية التنظيف - بسعر الوحدة",
+      "category": "التشطيب والصيانة",
+      "parentCategory": "انشاءات الابنية",
+      "classification": "إنشاءات عامة",
+      "city": "مسقط",
+      "governorate": "غير محددة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "29/11/2026",
+      "deadline": "06/01/2027",
+      "publishedIso": "2026-11-29",
+      "deadlineIso": "2027-01-06",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1443927",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": []
     },
     {
       "id": "1276930",
