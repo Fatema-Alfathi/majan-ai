@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-11-29T23:55:07.449Z",
+  "syncedAt": "2026-11-30T06:29:20.766Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -10,13 +10,13 @@
     "دراسات واستشارات"
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
-  "totalAvailable": 318,
-  "fetched": 303,
+  "totalAvailable": 321,
+  "fetched": 306,
   "coverage": [
     {
       "label": "إنشاءات عامة",
       "fetched": 100,
-      "available": 122
+      "available": 124
     },
     {
       "label": "طرق وجسور وأنفاق",
@@ -30,8 +30,8 @@
     },
     {
       "label": "كهرباء وميكانيك",
-      "fetched": 84,
-      "available": 84
+      "fetched": 85,
+      "available": 85
     },
     {
       "label": "دراسات واستشارات",
@@ -39,7 +39,7 @@
       "available": 48
     }
   ],
-  "count": 194,
+  "count": 195,
   "tenders": [
     {
       "id": "1429858",
@@ -1665,7 +1665,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة"
+      "entity": "وزارة الصحة",
+      "carried": true
     },
     {
       "id": "1432304",
@@ -2473,7 +2474,7 @@
     },
     {
       "id": "1439398",
-      "number": "",
+      "number": "2026/932/و ت ت/م ع م و-11",
       "title": "صيانة مبنى الاستراحة رقم 1 سكن المدير العام بولاية هيما محافظة الوسطى",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -2487,12 +2488,15 @@
       "publishedIso": "2026-11-24",
       "deadlineIso": "2026-12-08",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1439398",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102083&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=db917bb8fb2e1d9cc5dcb753127f910adfae1815646942251284c69741877287",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الرابعة"
+      ],
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1411741",
@@ -3599,6 +3603,29 @@
       "entity": "وزارة الصحة"
     },
     {
+      "id": "1445743",
+      "number": "",
+      "title": "اضافات بمدرسة الدعائم 1 - 4",
+      "category": "التشطيب والصيانة",
+      "parentCategory": "انشاءات الابنية",
+      "classification": "إنشاءات عامة",
+      "city": "مسقط",
+      "governorate": "غير محددة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "30/11/2026",
+      "deadline": "15/12/2026",
+      "publishedIso": "2026-11-30",
+      "deadlineIso": "2026-12-15",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1445743",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": []
+    },
+    {
       "id": "985108",
       "number": "2025/597/و ت ت/ م ر -183 - اعادة طرح - 2",
       "title": "اعمال اضافة ستة عشر فصل دراسي وعدد 3 غرف معلمات ومختبر علوم ومختبر كيمياء وعدد 2 غرفة كمبيوتر وعدد 2 مخزن ودورة مياه طلاب وعدد 2 دورة مياه معلمات ومكتب توجيه بمدرسة الدعائم للتعليم الاساسي بولاية شناص",
@@ -3653,7 +3680,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة التعليم"
+      "entity": "وزارة التعليم",
+      "carried": true
     },
     {
       "id": "1418830",
@@ -3683,7 +3711,7 @@
       "entity": "الأكاديمية السلطانية للإدارة"
     },
     {
-      "id": "1444707",
+      "id": "1445745",
       "number": "",
       "title": "صيانة المصاعد الكهربائية بمدارس محافظة شمال الباطنة لعام 2027م",
       "category": "المصاعد والسلالم الكهربائية",
@@ -3693,12 +3721,12 @@
       "governorate": "شمال الباطنة",
       "status": "جديد",
       "type": "مناقصة",
-      "publishedOn": "29/11/2026",
+      "publishedOn": "30/11/2026",
       "deadline": "15/12/2026",
-      "publishedIso": "2026-11-29",
+      "publishedIso": "2026-11-30",
       "deadlineIso": "2026-12-15",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1444707",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1445745",
       "buyer": "",
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
