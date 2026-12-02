@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./site.css" />
+    <script src="./i18n.js"></script>
   </head>
   <body>
     <aside class="sidebar">
@@ -48,7 +49,7 @@
           <label>سعر الفاتورة<input name="price" type="number" min="0.001" step="0.001" required /></label>
           <label>كمية الأمر<input name="poQty" type="number" min="0.001" step="0.001" required value="1" /></label>
           <label>كمية المستودع<input name="recvQty" type="number" min="0" step="0.001" required value="1" /></label>
-          <label>شهادة ICV<input name="cert" placeholder="ICV-OM-4412" /></label>
+          <label>شهادة ICV<input name="cert" placeholder="ICV-DEMO-4412" /></label>
           <label>انتهاء الشهادة<input name="expires" type="date" /></label>
           <div class="row" style="align-items:end">
             <button type="submit">أضيفي الفاتورة للسجل</button>
@@ -130,9 +131,9 @@
       const KEY = "majan-audit";
       const GRADE_LABELS = { excellent: "ممتازة", 1: "الأولى", 2: "الثانية", 3: "الثالثة", 4: "الرابعة" };
       const starter = [
-        { id: "INV-01", material: "إسمنت", title: "إسمنت بورتلاند — طن", supplier: "إسمنت عُمان", po: 28, price: 28, poQty: 20, recvQty: 20, cert: "ICV-OM-2281", expires: "2027-06-30" },
-        { id: "INV-02", material: "حديد", title: "حديد تسليح 16 مم — طن", supplier: "الخليج للاستيراد المعدني", po: 248, price: 253, poQty: 10, recvQty: 10, cert: "ICV-OM-900", expires: "2027-03-31" },
-        { id: "INV-03", material: "حديد", title: "حديد تسليح 12 مم — طن", supplier: "مسقط ستيل للتجارة", po: 240, price: 240, poQty: 8, recvQty: 8, cert: "ICV-OM-1188", expires: "2025-12-31" },
+        { id: "INV-01", material: "إسمنت", title: "إسمنت بورتلاند — طن", supplier: "إسمنت الجبل", po: 28, price: 28, poQty: 20, recvQty: 20, cert: "ICV-DEMO-2281", expires: "2027-06-30" },
+        { id: "INV-02", material: "حديد", title: "حديد تسليح 16 مم — طن", supplier: "الأفق للاستيراد المعدني", po: 248, price: 253, poQty: 10, recvQty: 10, cert: "ICV-DEMO-900", expires: "2027-03-31" },
+        { id: "INV-03", material: "حديد", title: "حديد تسليح 12 مم — طن", supplier: "النجم للحديد والتجارة", po: 240, price: 240, poQty: 8, recvQty: 8, cert: "ICV-DEMO-1188", expires: "2025-12-31" },
       ];
       const form = document.querySelector("#invoice-form");
       const slider = document.querySelector("#tolerance");
@@ -155,17 +156,17 @@
       }
       function paintCompany() {
         const profile = company();
-        const name = profile.name || "أدخل بيانات الشركة";
+        const name = profile.name || t("أدخل بيانات الشركة");
         const grade = GRADE_LABELS[profile.grade] || "الثانية";
         document.querySelector("#company-line").textContent = name;
-        document.querySelector("#grade-pill").textContent = `الدرجة ${grade} — ${profile.classification || "إنشاءات عامة"}`;
+        document.querySelector("#grade-pill").textContent = t("الدرجة {grade} — {classes}", { grade: t(grade), classes: profile.classifications?.length ? tj(profile.classifications) : t(profile.classification || "إنشاءات عامة") });
       }
       function today() {
         return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Muscat" }).format(new Date());
       }
       function money(value) {
         const amount = Number(value).toLocaleString("en-GB", { minimumFractionDigits: 3, maximumFractionDigits: 3 });
-        return `<bdi dir="ltr">${amount}</bdi> ر.ع`;
+        return `<bdi dir="ltr">${amount}</bdi> ${t("ر.ع")}`;
       }
       function gap(invoice) {
         return ((invoice.price - invoice.po) / invoice.po) * 100;
@@ -176,34 +177,34 @@
         const priceGap = gap(invoice);
         if (invoice.recvQty !== invoice.poQty) {
           state = "bad";
-          reasons.push(`المستودع استلم ${invoice.recvQty} والأمر ${invoice.poQty}`);
+          reasons.push(t("المستودع استلم {recv} والأمر {po}", { recv: invoice.recvQty, po: invoice.poQty }));
         }
         if (priceGap > limit) {
           state = "bad";
-          reasons.push(`السعر أعلى من الأمر بنسبة ${priceGap.toFixed(2)}% (${invoice.po} ← ${invoice.price})`);
+          reasons.push(t("السعر أعلى من الأمر بنسبة {gap}% ({po} ← {price})", { gap: priceGap.toFixed(2), po: invoice.po, price: invoice.price }));
         }
         const expired = invoice.expires && invoice.expires < today();
         if (!invoice.cert || expired) {
           if (state !== "bad") state = "warn";
-          reasons.push(expired ? `شهادة ${invoice.cert || "ICV"} منتهية` : "لا توجد شهادة ICV سارية");
+          reasons.push(expired ? t("شهادة {cert} منتهية", { cert: invoice.cert || "ICV" }) : t("لا توجد شهادة ICV سارية"));
         }
-        if (!reasons.length) reasons.push("السعر والكمية والشهادة مطابقة. اعتماد الصرف.");
-        const decision = state === "bad" ? "أوقف الصرف" : state === "warn" ? "تنبيه ICV" : "اعتماد الصرف";
+        if (!reasons.length) reasons.push(t("السعر والكمية والشهادة مطابقة. اعتماد الصرف."));
+        const decision = t(state === "bad" ? "أوقف الصرف" : state === "warn" ? "تنبيه ICV" : "اعتماد الصرف");
         return { state, decision, reasons, priceGap, amount: invoice.price * invoice.recvQty };
       }
       function render() {
         const limit = Number(book.tolerance);
         slider.value = String(limit);
         document.querySelector("#tolerance-value").textContent = `${limit}%`;
-        document.querySelector("#tolerance-note").textContent = `يُوقف الصرف إذا زاد سعر الفاتورة عن أمر الشراء بأكثر من ${limit}%، أو إذا اختلفت كمية المستودع.`;
+        document.querySelector("#tolerance-note").textContent = t("يُوقف الصرف إذا زاد سعر الفاتورة عن أمر الشراء بأكثر من {limit}%، أو إذا اختلفت كمية المستودع.", { limit });
         const checked = book.invoices.map((invoice) => ({ invoice, ...review(invoice, limit) }));
         const reds = checked.filter((item) => item.state === "bad");
         const warns = checked.filter((item) => item.state === "warn");
         const goods = checked.filter((item) => item.state === "good");
         const sum = (list) => list.reduce((total, item) => total + item.amount, 0);
         document.querySelector("#alerts").innerHTML = `
-          <div class="banner bad">كشف أحمر: ${reds.length} فاتورة فوق حد التحمّل أو بفرق كمية</div>
-          <div class="banner warn">تنبيه ICV: ${warns.length} فاتورة</div>`;
+          <div class="banner bad">${t("كشف أحمر: {n} فاتورة فوق حد التحمّل أو بفرق كمية", { n: reds.length })}</div>
+          <div class="banner warn">${t("تنبيه ICV: {n} فاتورة", { n: warns.length })}</div>`;
         document.querySelector("#stats").innerHTML = `
           <div><span class="label">فواتير السجل</span><strong class="num">${checked.length}</strong></div>
           <div><span class="label">جاهزة للصرف</span><strong class="num">${money(sum(goods))}</strong></div>
@@ -218,7 +219,7 @@
           : `<p class="note">أضيفي فاتورة ليظهر الانحراف.</p>`;
         document.querySelector("#rows").innerHTML = checked.map((item) => `
           <tr>
-            <td><strong>${item.invoice.id}</strong><span class="why">${item.invoice.material} · ${item.invoice.title}</span></td>
+            <td><strong>${item.invoice.id}</strong><span class="why">${t(item.invoice.material)} · ${t(item.invoice.title)}</span></td>
             <td>${item.invoice.supplier}<span class="why">${item.invoice.cert || "بدون شهادة"}</span></td>
             <td class="money">${money(item.invoice.po)}</td>
             <td class="money">${money(item.invoice.price)}</td>
@@ -253,7 +254,7 @@
           expires: String(data.get("expires") || ""),
         };
         if (!invoice.id || !invoice.title || !invoice.supplier || invoice.po <= 0 || invoice.price <= 0) {
-          document.querySelector("#form-note").textContent = "أكملي الرقم والبيان والمورد والسعرين.";
+          document.querySelector("#form-note").textContent = t("أكملي الرقم والبيان والمورد والسعرين.");
           return;
         }
         book.invoices = [invoice, ...book.invoices.filter((item) => item.id !== invoice.id)];
@@ -261,7 +262,7 @@
         form.reset();
         form.poQty.value = "1";
         form.recvQty.value = "1";
-        document.querySelector("#form-note").textContent = `أُضيفت ${invoice.id} وصار القرار ظاهرًا في السجل.`;
+        document.querySelector("#form-note").textContent = t("أُضيفت {id} وصار القرار ظاهرًا في السجل.", { id: invoice.id });
         render();
       });
       slider.addEventListener("input", () => {
@@ -272,16 +273,16 @@
       document.querySelector("#reset").addEventListener("click", () => {
         book = { ...book, tolerance: 2, invoices: starter.map((item) => ({ ...item })) };
         save();
-        document.querySelector("#form-note").textContent = "رجع السجل إلى فواتير البداية. يمكنك حذفها وإدخال فواتير الشركة.";
+        document.querySelector("#form-note").textContent = t("رجع السجل إلى فواتير البداية. يمكنك حذفها وإدخال فواتير الشركة.");
         render();
       });
       document.querySelector("#excel").addEventListener("click", () => {
         const limit = Number(book.tolerance);
-        const header = ["الفاتورة", "المادة", "البيان", "المورد", "أمر الشراء", "سعر الفاتورة", "كمية الأمر", "كمية المستودع", "الشهادة", "الانتهاء", "الفرق٪", "القرار"];
+        const header = ["الفاتورة", "المادة", "البيان", "المورد", "أمر الشراء", "سعر الفاتورة", "كمية الأمر", "كمية المستودع", "الشهادة", "الانتهاء", "الفرق٪", "القرار"].map((name) => t(name));
         const lines = [header];
         book.invoices.forEach((invoice) => {
           const result = review(invoice, limit);
-          lines.push([invoice.id, invoice.material, invoice.title, invoice.supplier, invoice.po, invoice.price, invoice.poQty, invoice.recvQty, invoice.cert, invoice.expires, result.priceGap.toFixed(2), result.decision]);
+          lines.push([invoice.id, t(invoice.material), t(invoice.title), t(invoice.supplier), invoice.po, invoice.price, invoice.poQty, invoice.recvQty, invoice.cert, invoice.expires, result.priceGap.toFixed(2), result.decision].map((value) => `"${String(value ?? "").replace(/"/g, '""')}"`));
         });
         const blob = new Blob(["\uFEFF" + lines.map((line) => line.join(",")).join("\n")], { type: "text/csv;charset=utf-8" });
         const link = document.createElement("a");
@@ -437,23 +438,23 @@
         const select = document.querySelector("#bid-tender");
         const intro = document.querySelector("#bid-intro");
         if (!fitTenders.length) {
-          intro.textContent = tenders.length ? "لا توجد مناقصة مفتوحة تناسب بيانات الشركة الحالية. عدّلي التصنيفات أو الولايات من صفحة المناقصات." : "جاري تحميل المناقصات…";
+          intro.textContent = t(tenders.length ? "لا توجد مناقصة مفتوحة تناسب بيانات الشركة الحالية. عدّلي التصنيفات أو الولايات من صفحة المناقصات." : "جاري تحميل المناقصات…");
           select.innerHTML = "";
           document.querySelector("#bid-body").innerHTML = "";
           return;
         }
-        intro.textContent = `${fitTenders.length} مناقصة مفتوحة تناسب الشركة. اختاري مناقصة واكتبي بنود العرض من كراسة الشروط، والصفحة تحسب كم يغطي المخزن وكم لازم يُشترى وسعر العرض.`;
+        intro.textContent = t("{n} مناقصة مفتوحة تناسب الشركة. اختاري مناقصة واكتبي بنود العرض من كراسة الشروط، والصفحة تحسب كم يغطي المخزن وكم لازم يُشترى وسعر العرض.", { n: fitTenders.length });
         if (!fitTenders.some((tender) => String(tender.id) === pickedTender)) pickedTender = String(fitTenders[0].id);
-        select.innerHTML = fitTenders.map((tender) => `<option value="${esc(tender.id)}" ${String(tender.id) === pickedTender ? "selected" : ""}>${tender.hasBid ? "✎ " : tender.kept ? "★ " : ""}${esc(tender.title)} — ${esc(tender.governorate)} · آخر موعد ${esc(tender.deadline)}</option>`).join("");
+        select.innerHTML = fitTenders.map((tender) => `<option value="${esc(tender.id)}" ${String(tender.id) === pickedTender ? "selected" : ""}>${tender.hasBid ? "✎ " : tender.kept ? "★ " : ""}${esc(t("{title} — {gov} · آخر موعد {date}", { title: tender.title, gov: t(tender.governorate), date: tender.deadline }))}</option>`).join("");
         const tender = fitTenders.find((item) => String(item.id) === pickedTender);
         const bid = bidFor(tender.id);
         const result = priceBid(bid);
         const stock = stockItems();
-        const stockOptions = (selected) => `<option value="">شراء من السوق</option>` + stock.map((item) => `<option value="${esc(item.key)}" ${item.key === selected ? "selected" : ""}>${esc(item.name)} (${esc(item.unit)})</option>`).join("");
+        const stockOptions = (selected) => `<option value="">شراء من السوق</option>` + stock.map((item) => `<option value="${esc(item.key)}" ${item.key === selected ? "selected" : ""}>${esc(t(item.name))} (${esc(t(item.unit))})</option>`).join("");
         const shortages = result.lines.filter((row) => row.toBuy > 0);
         document.querySelector("#bid-body").innerHTML = `
           <h4 class="print-only">${esc(tender.title)}</h4>
-          <p class="note">${esc(tender.entity || tender.buyer || "")}${tender.number ? ` · رقم ${esc(tender.number)}` : ""} · ${esc(tender.category || tender.classification)}${tender.url ? ` · <a href="${esc(tender.url)}" target="_blank" rel="noopener">افتحي الإعلان</a>` : ""}</p>
+          <p class="note">${esc(tender.entity || tender.buyer || "")}${tender.number ? ` · ${esc(t("رقم {number}", { number: tender.number }))}` : ""} · ${esc(t(tender.category || tender.classification))}${tender.url ? ` · <a href="${esc(tender.url)}" target="_blank" rel="noopener">افتحي الإعلان</a>` : ""}</p>
           <div class="stats">
             <div><span class="label">سعر العرض</span><strong class="num">${money(result.price)}</strong></div>
             <div><span class="label">التكلفة</span><strong class="num">${money(result.cost)}</strong></div>
@@ -466,7 +467,7 @@
               ${result.lines.map((row, index) => `
               <tr>
                 <td><input data-line="${index}" data-field="name" value="${esc(row.line.name)}" placeholder="وصف البند" /><span class="print-only">${esc(row.line.name)}</span></td>
-                <td><select data-line="${index}" data-field="stockKey">${stockOptions(row.line.stockKey)}</select><span class="print-only">${esc(row.item ? row.item.name : "شراء من السوق")}</span></td>
+                <td><select data-line="${index}" data-field="stockKey">${stockOptions(row.line.stockKey)}</select><span class="print-only">${esc(row.item ? t(row.item.name) : t("شراء من السوق"))}</span></td>
                 <td><input data-line="${index}" data-field="qty" type="number" min="0" step="0.001" value="${esc(row.line.qty)}" /><span class="print-only">${qtyText(row.qty)}</span></td>
                 <td><input data-line="${index}" data-field="buyPrice" type="number" min="0" step="0.001" value="${esc(row.line.buyPrice ?? "")}" placeholder="${row.item ? row.item.cost.toFixed(3) : "السعر"}" /><span class="print-only">${money(row.buyPrice)}</span></td>
                 <td>${qtyText(row.fromStock)}</td>
@@ -483,8 +484,8 @@
             <label>عمالة ونقل ومصاريف أخرى<input id="bid-extra" type="number" min="0" step="0.001" value="${esc(bid.extra || "")}" /></label>
             <label>هامش الربح %<input id="bid-margin" type="number" min="0" max="100" step="0.5" value="${esc(bid.margin)}" /></label>
           </div>
-          <p class="note">تكلفة المواد من المخزن ${money(result.stockCost)} · مواد للشراء ${money(result.buyCost)} · مصاريف أخرى ${money(result.extra)} · هامش ${result.margin}%</p>
-          ${shortages.length ? `<div class="banner warn" style="margin-top:12px">نواقص للشراء قبل التنفيذ: ${shortages.map((row) => `${esc(row.line.name || row.item?.name || "بند")} ${qtyText(row.toBuy)} ${esc(row.item?.unit || "")}`).join(" · ")}</div>` : result.lines.length ? `<div class="banner" style="margin-top:12px;background:#e8f3ee;color:#1a7a55">المخزن يغطي كل بنود العرض.</div>` : ""}
+          <p class="note">${t("تكلفة المواد من المخزن {stock} · مواد للشراء {buy} · مصاريف أخرى {extra} · هامش {margin}%", { stock: money(result.stockCost), buy: money(result.buyCost), extra: money(result.extra), margin: result.margin })}</p>
+          ${shortages.length ? `<div class="banner warn" style="margin-top:12px">${t("نواقص للشراء قبل التنفيذ: {list}", { list: shortages.map((row) => `${esc(row.line.name || t(row.item?.name || "بند"))} ${qtyText(row.toBuy)} ${esc(t(row.item?.unit || ""))}`).join(" · ") })}</div>` : result.lines.length ? `<div class="banner" style="margin-top:12px;background:#e8f3ee;color:#1a7a55">المخزن يغطي كل بنود العرض.</div>` : ""}
           <div class="row" style="margin-top:10px">
             <button class="ghost" type="button" id="bid-csv">Excel للعرض</button>
             <button class="ghost" type="button" id="bid-print">طباعة العرض</button>
@@ -535,10 +536,10 @@
           const cell = (value) => `"${String(value ?? "").replace(/"/g, '""')}"`;
           const lines = [
             [cell(tender.title), cell(tender.number || ""), cell(tender.deadline)],
-            ["البند", "المادة من المخزن", "الكمية", "من المخزن", "للشراء", "سعر الشراء", "التكلفة"].map(cell),
-            ...result.lines.map((row) => [row.line.name, row.item?.name || "شراء", row.qty, row.fromStock, row.toBuy, row.buyPrice.toFixed(3), row.cost.toFixed(3)].map(cell)),
-            [cell("مصاريف أخرى"), "", "", "", "", "", cell(result.extra.toFixed(3))],
-            [cell(`سعر العرض (هامش ${result.margin}%)`), "", "", "", "", "", cell(result.price.toFixed(3))],
+            ["البند", "المادة من المخزن", "الكمية", "من المخزن", "للشراء", "سعر الشراء", "التكلفة"].map((name) => cell(t(name))),
+            ...result.lines.map((row) => [row.line.name, t(row.item?.name || "شراء"), row.qty, row.fromStock, row.toBuy, row.buyPrice.toFixed(3), row.cost.toFixed(3)].map(cell)),
+            [cell(t("مصاريف أخرى")), "", "", "", "", "", cell(result.extra.toFixed(3))],
+            [cell(t("سعر العرض (هامش {margin}%)", { margin: result.margin })), "", "", "", "", "", cell(result.price.toFixed(3))],
           ];
           const blob = new Blob(["﻿" + lines.map((line) => line.join(",")).join("\n")], { type: "text/csv;charset=utf-8" });
           const link = document.createElement("a");
@@ -550,7 +551,7 @@
       fetch("./tenders.json")
         .then((response) => response.json())
         .then((payload) => { tenders = payload.tenders || []; renderBid(); })
-        .catch(() => { document.querySelector("#bid-intro").textContent = "تعذر تحميل المناقصات."; });
+        .catch(() => { document.querySelector("#bid-intro").textContent = t("تعذر تحميل المناقصات."); });
 
       paintCompany();
       render();

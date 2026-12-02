@@ -433,3 +433,22 @@ a.src-link {
 a.src-link:hover { background: #e2ebff; color: var(--brand-ink); }
 a.src-link.muted { background: #fff; color: var(--ink-2); border-color: var(--line); }
 @media print { a.src-link { display: none; } }
+/* زر اللغة */
+.lang-toggle {
+  align-self: flex-start;
+  margin-inline: 8px;
+  background: rgba(255, 255, 255, .08);
+  border: 1px solid rgba(255, 255, 255, .18);
+  color: #fff;
+  padding: 5px 12px;
+  font-size: 12.5px;
+  border-radius: 999px;
+}
+.lang-toggle:hover { background: rgba(255, 255, 255, .16); border-color: rgba(255, 255, 255, .3); }
+[dir="ltr"] #q { background-position: left 13px center; }
+[dir="ltr"] .brand small { letter-spacing: .12em; }
+@media (max-width: 900px) {
+  .lang-toggle { order: 3; margin: 0; padding: 4px 10px; }
+}
+[dir="ltr"] details.panel > summary .panel-toggle::after { content: "Edit"; }
+[dir="ltr"] details.panel[open] > summary .panel-toggle::after { content: "Hide"; }

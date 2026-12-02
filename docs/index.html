@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./site.css" />
+    <script src="./i18n.js"></script>
   </head>
   <body>
     <aside class="sidebar">
@@ -185,9 +186,9 @@
         document.querySelector("#grade").value = profile.grade || "2";
         document.querySelector("#whatsapp").value = profile.whatsapp || "";
         const picked = new Set(profile.classifications?.length ? profile.classifications : [profile.classification || "إنشاءات عامة"]);
-        classificationBox.innerHTML = CLASSIFICATIONS.map((name) => `<label><input type="checkbox" value="${esc(name)}" ${picked.has(name) ? "checked" : ""} />${esc(name)}</label>`).join("");
+        classificationBox.innerHTML = CLASSIFICATIONS.map((name) => `<label><input type="checkbox" value="${esc(name)}" ${picked.has(name) ? "checked" : ""} />${esc(t(name))}</label>`).join("");
         const selected = new Set(profile.governorates || GOVERNORATES);
-        governorateBox.innerHTML = GOVERNORATES.map((name) => `<label><input type="checkbox" value="${esc(name)}" ${selected.has(name) ? "checked" : ""} />${esc(name)}</label>`).join("");
+        governorateBox.innerHTML = GOVERNORATES.map((name) => `<label><input type="checkbox" value="${esc(name)}" ${selected.has(name) ? "checked" : ""} />${esc(t(name))}</label>`).join("");
       }
       function loadDesk() {
         try {
@@ -238,21 +239,21 @@
         return true;
       }
       function feeText(tender) {
-        if (tender.documentPrice == null) return "الرسوم غير مذكورة";
-        return `الرسوم <bdi dir="ltr">${esc(tender.documentPrice)}</bdi> ر.ع`;
+        if (tender.documentPrice == null) return t("الرسوم غير مذكورة");
+        return t("الرسوم {fee} ر.ع", { fee: `<bdi dir="ltr">${esc(tender.documentPrice)}</bdi>` });
       }
       function reason(tender, days) {
         const grade = GRADE_LABELS[company.grade] || company.grade;
-        const whenText = days === 0 ? "آخر يوم للتقديم" : `متبقي ${days} يوماً`;
-        const listed = tender.grades?.length ? `، ودرجتها المعلنة ${tender.grades.join("، ")}` : "";
+        const whenText = days === 0 ? t("آخر يوم للتقديم") : t("متبقي {n} يوماً", { n: days });
+        const listed = tender.grades?.length ? t("، ودرجتها المعلنة {grades}", { grades: tj(tender.grades) }) : "";
         const place = tender.governorate === UNKNOWN
-          ? "ومحافظتها غير مذكورة في المصدر فتأكد منها في الإعلان"
-          : `ومحافظتها ${tender.governorate} ضمن نطاق الشركة`;
-        return `مناسبة لأن تصنيفها ${tender.classification}، ${place}، للدرجة ${grade}${listed}، والموعد مفتوح (${whenText}).`;
+          ? t("ومحافظتها غير مذكورة في المصدر فتأكد منها في الإعلان")
+          : t("ومحافظتها {gov} ضمن نطاق الشركة", { gov: t(tender.governorate) });
+        return t("مناسبة لأن تصنيفها {cls}، {place}، للدرجة {grade}{listed}، والموعد مفتوح ({when}).", { cls: t(tender.classification), place, grade: t(grade), listed, when: whenText });
       }
       function viewLabel(name, total) {
         const labels = { all: "الكل", fresh: "جديدة", soon: "خلال 7 أيام", kept: "المحفوظة", dismissed: "المتجاهلة" };
-        return `${labels[name]} ${total}`;
+        return `${t(labels[name])} ${total}`;
       }
       function render() {
         const matched = payload.tenders.filter(fits);
@@ -273,9 +274,9 @@
         count.textContent = String(filtered.length);
         synced.innerHTML = `<bdi dir="ltr">${esc(when(payload.syncedAt))}</bdi>`;
         const grade = GRADE_LABELS[company.grade] || "";
-        companyLine.textContent = company.name || "أدخل بيانات الشركة";
-        const chosen = (company.classifications || []).join("، ");
-        gradePill.textContent = company.name ? `الدرجة ${grade}${chosen ? ` — ${chosen}` : ""}` : "";
+        companyLine.textContent = company.name || t("أدخل بيانات الشركة");
+        const chosen = tj(company.classifications);
+        gradePill.textContent = company.name ? (chosen ? t("الدرجة {grade} — {classes}", { grade: t(grade), classes: chosen }) : t("الدرجة {grade}", { grade: t(grade) })) : "";
         const notes = {
           fresh: "هذه المناقصات ظهرت في آخر سحب ولم تكن في السحب السابق.",
           soon: "هذه المناقصات يُغلق تقديمها خلال 7 أيام.",
@@ -295,24 +296,24 @@
           const title = `<a href="${esc(link.esnad)}" target="_blank" rel="noreferrer">${esc(tender.title)}</a>`;
           const linkRow = link.exact
             ? `<a class="src-link" href="${esc(link.esnad)}" target="_blank" rel="noreferrer">افتح في إسناد</a>`
-            : `<a class="src-link" href="${esc(link.esnad)}" target="_blank" rel="noreferrer">ابحث عنها في إسناد</a><button type="button" class="ghost" data-act="copy" data-id="${esc(id)}">انسخ الاسم</button>${link.origin ? `<a class="src-link muted" href="${esc(link.origin.url)}" target="_blank" rel="noreferrer">المصدر: ${esc(link.origin.label)}</a>` : ""}`;
+            : `<a class="src-link" href="${esc(link.esnad)}" target="_blank" rel="noreferrer">ابحث عنها في إسناد</a><button type="button" class="ghost" data-act="copy" data-id="${esc(id)}">انسخ الاسم</button>${link.origin ? `<a class="src-link muted" href="${esc(link.origin.url)}" target="_blank" rel="noreferrer">${esc(t("المصدر: {label}", { label: t(link.origin.label) }))}</a>` : ""}`;
           const fresh = freshIds.has(id) ? `<span class="chip fresh">جديدة</span> ` : "";
-          const left = days === 0 ? "آخر يوم" : `${days} يوم`;
+          const left = days === 0 ? t("آخر يوم") : days === 1 ? t("يوم واحد") : t("{n} يوم", { n: days });
           const leftClass = days <= 7 ? "chip warn" : "chip";
-          const grades = tender.grades?.length ? esc(tender.grades.join("، ")) : "—";
+          const grades = tender.grades?.length ? esc(tj(tender.grades)) : "—";
           const known = tender.source === "esnad" || tender.source === "portal" || tender.source === "buyer";
           const source = known
             ? `<span class="chip">${esc(tender.sourceLabel)}</span>`
             : `<span class="chip muted">${esc(tender.sourceLabel || "تندرز عُمان")}</span>`;
-          const number = tender.number ? `<bdi dir="ltr">${esc(tender.number)}</bdi>` : "غير مذكور";
-          const published = tender.publishedOn ? `<bdi dir="ltr">${esc(tender.publishedOn)}</bdi>` : "غير مذكور";
+          const number = tender.number ? `<bdi dir="ltr">${esc(tender.number)}</bdi>` : t("غير مذكور");
+          const published = tender.publishedOn ? `<bdi dir="ltr">${esc(tender.publishedOn)}</bdi>` : t("غير مذكور");
           const kept = desk.kept.has(id);
           const actions = view === "dismissed"
             ? `<button type="button" class="ghost" data-act="restore" data-id="${esc(id)}">استعادة</button>`
             : `<button type="button" class="${kept ? "" : "ghost"}" data-act="keep" data-id="${esc(id)}">${kept ? "محفوظة" : "احتفظ"}</button><button type="button" class="ghost" data-act="dismiss" data-id="${esc(id)}">تجاهل</button>`;
           return `<tr>
             <td>${fresh}${title}
-              <span class="meta">الرقم ${number} · نُشرت ${published} · ${feeText(tender)}</span>
+              <span class="meta">${t("الرقم {number} · نُشرت {published} · {fee}", { number, published, fee: feeText(tender) })}</span>
               <details class="why"><summary>لماذا تناسب</summary><p>${esc(reason(tender, days))}</p></details>
               <div class="tender-actions">${linkRow}</div>
               <div class="tender-actions">${actions}</div>
@@ -356,7 +357,7 @@
           const tender = (payload.tenders || []).find((item) => String(item.id) === id);
           navigator.clipboard?.writeText(tender?.title || "").then(() => {
             button.textContent = "نُسخ ✓";
-            setTimeout(() => { button.textContent = "انسخ الاسم"; }, 1500);
+            setTimeout(() => { button.textContent = t("انسخ الاسم"); }, 1500);
           });
           return;
         }
@@ -384,7 +385,7 @@
       }
       function loadScript(src) {
         return new Promise((resolve, reject) => {
-          const fail = () => reject(new Error("تعذر تحميل أداة الملف"));
+          const fail = () => reject(new Error(t("تعذر تحميل أداة الملف")));
           const existing = document.querySelector(`script[src="${src}"]`);
           if (existing) {
             if (existing.dataset.ready === "1") {
@@ -416,32 +417,32 @@
       }
       function reportPage(matches, slice, page, pages) {
         const grade = GRADE_LABELS[company.grade] || company.grade;
-        const names = (company.classifications || []).join("، ");
-        const whenText = new Intl.DateTimeFormat("ar-OM", { numberingSystem: "latn", day: "2-digit", month: "2-digit", year: "numeric", timeZone: "Asia/Muscat" }).format(new Date());
+        const names = tj(company.classifications);
+        const whenText = new Intl.DateTimeFormat(window.LANG === "en" ? "en-GB" : "ar-OM", { numberingSystem: "latn", day: "2-digit", month: "2-digit", year: "numeric", timeZone: "Asia/Muscat" }).format(new Date());
         const rows = slice.map((tender, index) => {
           const days = daysLeft(tender.deadlineIso);
-          const left = days === 0 ? "آخر يوم" : `متبقي ${days} يوم`;
+          const left = days === 0 ? t("آخر يوم") : t("متبقي {n} يوم", { n: days });
           const found = links(tender);
           const linkLine = (label, url) => `<div style="margin-top:4px;color:#5a6570;font-size:11px;word-break:break-all;">${label}: ${esc(url)}</div>`;
           const link = found.exact
-            ? linkLine("إسناد", found.esnad)
-            : linkLine("إسناد (ابحث بالاسم)", found.esnad) + (found.origin ? linkLine(`المصدر — ${esc(found.origin.label)}`, found.origin.url) : "");
+            ? linkLine(t("إسناد"), found.esnad)
+            : linkLine(t("إسناد (ابحث بالاسم)"), found.esnad) + (found.origin ? linkLine(esc(t("المصدر — {label}", { label: t(found.origin.label) })), found.origin.url) : "");
           return `<div style="padding:10px 0;border-bottom:1px solid #e6e1d8;">
             <div style="font-weight:600;">${page * 5 + index + 1}. ${esc(tender.title)}</div>
-            <div style="margin-top:4px;color:#5a6570;font-size:13px;">${esc(tender.governorate)} · ${esc(tender.city || "—")} · حتى ${esc(tender.deadline || "—")} · ${left} · ${tender.number ? `رقم ${esc(tender.number)}` : "الرقم غير مذكور"} · ${tender.documentPrice == null ? "الرسوم غير مذكورة" : `الرسوم ${esc(tender.documentPrice)} ر.ع`}</div>
-            <div style="margin-top:4px;font-size:13px;">${esc(tender.classification || "—")} · ${esc((tender.grades || []).join("، ") || "الدرجة غير مذكورة")} · ${esc(tender.sourceLabel || "تندرز عُمان")}</div>
+            <div style="margin-top:4px;color:#5a6570;font-size:13px;">${esc(t(tender.governorate))} · ${esc(tender.city || "—")} · ${esc(t("حتى {date}", { date: tender.deadline || "—" }))} · ${left} · ${tender.number ? esc(t("رقم {number}", { number: tender.number })) : t("الرقم غير مذكور")} · ${tender.documentPrice == null ? t("الرسوم غير مذكورة") : t("الرسوم {fee} ر.ع", { fee: esc(tender.documentPrice) })}</div>
+            <div style="margin-top:4px;font-size:13px;">${esc(t(tender.classification || "—"))} · ${esc(tj(tender.grades) || t("الدرجة غير مذكورة"))} · ${esc(t(tender.sourceLabel || "تندرز عُمان"))}</div>
             ${link}
           </div>`;
         }).join("");
         const head = page === 0
           ? `<div style="background:#0b1f3a;color:#f8f7f3;border-radius:12px;padding:16px 18px;margin-bottom:14px;">
-              <div style="font-size:22px;font-weight:700;">مجـان AI</div>
-              <div style="margin-top:4px;">مناقصات مناسبة · ${esc(whenText)}</div>
+              <div style="font-size:22px;font-weight:700;">${t("مجـان AI")}</div>
+              <div style="margin-top:4px;">${esc(t("مناقصات مناسبة · {date}", { date: whenText }))}</div>
             </div>
-            <div style="margin-bottom:12px;font-size:14px;">${esc(company.name)} · الدرجة ${esc(grade)}${names ? ` · ${esc(names)}` : ""}</div>
-            <div style="margin-bottom:12px;color:#5a6570;font-size:13px;">${matches.length} مناقصة · https://majan-ai-mu.vercel.app/</div>`
-          : `<div style="margin-bottom:10px;color:#5a6570;font-size:13px;">مجـان AI · صفحة ${page + 1} من ${pages}</div>`;
-        return `<div dir="rtl" style="width:680px;background:#ffffff;color:#1c2430;font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;padding:8px 4px 12px;">${head}${rows}</div>`;
+            <div style="margin-bottom:12px;font-size:14px;">${esc(company.name)} · ${esc(t("الدرجة {grade}", { grade: t(grade) }))}${names ? ` · ${esc(names)}` : ""}</div>
+            <div style="margin-bottom:12px;color:#5a6570;font-size:13px;">${t("{n} مناقصة", { n: matches.length })} · https://majan-ai-mu.vercel.app/</div>`
+          : `<div style="margin-bottom:10px;color:#5a6570;font-size:13px;">${t("مجـان AI · صفحة {page} من {pages}", { page: page + 1, pages })}</div>`;
+        return `<div dir="${window.LANG === "en" ? "ltr" : "rtl"}" style="width:680px;background:#ffffff;color:#1c2430;font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;padding:8px 4px 12px;">${head}${rows}</div>`;
       }
       async function buildTenderPdf(matches) {
         const { html2canvas, jsPDF } = await pdfTools();
@@ -497,16 +498,16 @@
       document.querySelector("#download-pdf").addEventListener("click", async () => {
         const matches = matchingTenders();
         if (!matches.length) {
-          savedNote.textContent = "لا توجد مناقصات مناسبة لتنزيلها.";
+          savedNote.textContent = t("لا توجد مناقصات مناسبة لتنزيلها.");
           return;
         }
-        savedNote.textContent = "جارٍ تجهيز الملف…";
+        savedNote.textContent = t("جارٍ تجهيز الملف…");
         try {
           downloadBlob(await buildTenderPdf(matches), pdfName());
-          savedNote.textContent = `نزل ملف فيه ${matches.length} مناقصة.`;
+          savedNote.textContent = t("نزل ملف فيه {n} مناقصة.", { n: matches.length });
         } catch (error) {
           console.error(error);
-          savedNote.textContent = "تعذر تجهيز الملف. حاول مرة أخرى.";
+          savedNote.textContent = t("تعذر تجهيز الملف. حاول مرة أخرى.");
         }
       });
       document.querySelector("#send-whatsapp").addEventListener("click", async () => {
@@ -514,34 +515,34 @@
         const phone = omanPhone(company.whatsapp);
         const matches = matchingTenders();
         if (!phone) {
-          savedNote.textContent = "أدخل رقم واتساب عُمان، مثل 9689XXXXXXX.";
+          savedNote.textContent = t("أدخل رقم واتساب عُمان، مثل 9689XXXXXXX.");
           document.querySelector("#whatsapp").focus();
           return;
         }
         if (!matches.length) {
-          savedNote.textContent = "لا توجد مناقصات مناسبة لإرسالها.";
+          savedNote.textContent = t("لا توجد مناقصات مناسبة لإرسالها.");
           return;
         }
         const kept = payload.tenders.some((tender) => desk.kept.has(String(tender.id)));
         const text = kept
-          ? `قائمة المناقصات المحفوظة لـ ${company.name} في الملف المرفق. أرفق ملف PDF ثم اضغط إرسال.`
-          : `قائمة المناقصات المناسبة لـ ${company.name} في الملف المرفق. أرفق ملف PDF ثم اضغط إرسال.`;
+          ? t("قائمة المناقصات المحفوظة لـ {name} في الملف المرفق. أرفق ملف PDF ثم اضغط إرسال.", { name: company.name })
+          : t("قائمة المناقصات المناسبة لـ {name} في الملف المرفق. أرفق ملف PDF ثم اضغط إرسال.", { name: company.name });
         window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
-        savedNote.textContent = "جارٍ تجهيز الملف…";
+        savedNote.textContent = t("جارٍ تجهيز الملف…");
         try {
           downloadBlob(await buildTenderPdf(matches), pdfName());
-          savedNote.textContent = "نزل الملف وانفتحت واتساب. أرفق الملف في المحادثة ثم اضغط إرسال.";
+          savedNote.textContent = t("نزل الملف وانفتحت واتساب. أرفق الملف في المحادثة ثم اضغط إرسال.");
         } catch (error) {
           console.error(error);
-          savedNote.textContent = "انفتحت واتساب، وتعذر تجهيز الملف. حاول التنزيل مرة أخرى.";
+          savedNote.textContent = t("انفتحت واتساب، وتعذر تجهيز الملف. حاول التنزيل مرة أخرى.");
         }
       });
       function paintPanel() {
         const grade = GRADE_LABELS[company.grade] || "الثانية";
-        const places = company.governorates.length === GOVERNORATES.length ? "كل الولايات" : `${company.governorates.length} ولايات`;
+        const places = company.governorates.length === GOVERNORATES.length ? t("كل الولايات") : t("{n} ولايات", { n: company.governorates.length });
         document.querySelector("#panel-summary").textContent = company.name
-          ? `${company.name} · الدرجة ${grade} · ${(company.classifications || []).join("، ")} · ${places}`
-          : "أدخل اسم الشركة وتصنيفاتها وولاياتها لتظهر المناقصات المناسبة";
+          ? t("{name} · الدرجة {grade} · {classes} · {places}", { name: company.name, grade: t(grade), classes: tj(company.classifications), places })
+          : t("أدخل اسم الشركة وتصنيفاتها وولاياتها لتظهر المناقصات المناسبة");
         // اللوحة تُفتح تلقائيًا فقط إذا ما فيه اسم شركة بعد.
         if (!company.name) document.querySelector("#company-panel").open = true;
       }
@@ -550,7 +551,7 @@
         company = readForm();
         if (!company.name) return;
         localStorage.setItem("majan-company", JSON.stringify(company));
-        savedNote.textContent = "تم الحفظ على هذا المتصفح.";
+        savedNote.textContent = t("تم الحفظ على هذا المتصفح.");
         paintPanel();
         visible = 30;
         render();

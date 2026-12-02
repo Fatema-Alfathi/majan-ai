@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./site.css" />
+    <script src="./i18n.js"></script>
   </head>
   <body>
     <aside class="sidebar">
@@ -60,22 +61,22 @@
       </section>
       <section class="card">
         <h3>اقتراحات</h3>
-        <p>جدّد شهادة مسقط ستيل أو أوقف الشراء منها. شهادة ICV-OM-1188 انتهت في 31 ديسمبر 2025.</p>
-        <p>حوّل شراء الحديد من الخليج للاستيراد إلى حديد عُمان لرفع النسبة.</p>
-        <p>أبقِ الركام من ظفار للحصى والرمال. المؤسسة العمانية الصغيرة ترفع القيمة المحلية.</p>
+        <p>جدّد شهادة النجم للحديد أو أوقف الشراء منها. شهادة ICV-DEMO-1188 انتهت في 31 ديسمبر 2025.</p>
+        <p>حوّل شراء الحديد من الأفق للاستيراد إلى مصنع السهل للحديد لرفع النسبة.</p>
+        <p>أبقِ الركام من الوادي للحصى والرمال. المؤسسة العمانية الصغيرة ترفع القيمة المحلية.</p>
       </section>
     </div>
     <script type="module">
       const TARGET = 40;
       const TOTAL = 498000;
       const suppliers = [
-        { id: "oman", name: "حديد عُمان", place: "صحار · حديد تسليح · مواد", cert: "ICV-OM-4412", rate: 86, spend: 100004, expires: "2027-03-31" },
-        { id: "import", name: "الخليج للاستيراد المعدني", place: "مسقط · حديد تسليح · مواد", cert: "", rate: 12, spend: 139305, expires: "" },
-        { id: "cement", name: "إسمنت عُمان", place: "الرسيل · إسمنت · مواد", cert: "ICV-OM-2281", rate: 79, spend: 80000, expires: "2027-06-30" },
-        { id: "dhofar", name: "ظفار للحصى والرمال", place: "صلالة · ركام ورمال · مواد", cert: "ICV-SME-901", rate: 91, spend: 45000, expires: "2027-01-15" },
-        { id: "electro", name: "الباطن للكهرباء — مؤسسة عمانية", place: "السيب · أعمال كهربائية · باطن", cert: "ICV-SUB-118", rate: 74, spend: 35000, expires: "2026-11-30" },
-        { id: "hvac", name: "جلف كول للتكييف", place: "مسقط · تكييف · باطن", cert: "", rate: 21, spend: 18000, expires: "" },
-        { id: "muscat", name: "مسقط ستيل للتجارة", place: "مسقط · حديد تسليح · مواد", cert: "ICV-OM-1188", rate: 0, spend: 80691, expires: "2025-12-31" },
+        { id: "oman", name: "مصنع السهل للحديد", place: "صحار · حديد تسليح · مواد", cert: "ICV-DEMO-4412", rate: 86, spend: 100004, expires: "2027-03-31" },
+        { id: "import", name: "الأفق للاستيراد المعدني", place: "مسقط · حديد تسليح · مواد", cert: "", rate: 12, spend: 139305, expires: "" },
+        { id: "cement", name: "إسمنت الجبل", place: "الرسيل · إسمنت · مواد", cert: "ICV-DEMO-2281", rate: 79, spend: 80000, expires: "2027-06-30" },
+        { id: "dhofar", name: "الوادي للحصى والرمال", place: "صلالة · ركام ورمال · مواد", cert: "ICV-DEMO-901", rate: 91, spend: 45000, expires: "2027-01-15" },
+        { id: "electro", name: "الريان للكهرباء — مؤسسة عمانية", place: "السيب · أعمال كهربائية · باطن", cert: "ICV-DEMO-118", rate: 74, spend: 35000, expires: "2026-11-30" },
+        { id: "hvac", name: "نسيم للتكييف", place: "مسقط · تكييف · باطن", cert: "", rate: 21, spend: 18000, expires: "" },
+        { id: "muscat", name: "النجم للحديد والتجارة", place: "مسقط · حديد تسليح · مواد", cert: "ICV-DEMO-1188", rate: 0, spend: 80691, expires: "2025-12-31" },
       ];
       const GRADE_LABELS = { excellent: "ممتازة", 1: "الأولى", 2: "الثانية", 3: "الثالثة", 4: "الرابعة" };
       const fromBox = document.querySelector("#from");
@@ -87,10 +88,10 @@
       }
       function paintCompany() {
         const company = profile();
-        const name = company.name || "أدخل بيانات الشركة";
+        const name = company.name || t("أدخل بيانات الشركة");
         const grade = GRADE_LABELS[company.grade] || "الثانية";
         document.querySelector("#company-line").textContent = name;
-        document.querySelector("#grade-pill").textContent = `الدرجة ${grade} — ${company.classification || "إنشاءات عامة"}`;
+        document.querySelector("#grade-pill").textContent = t("الدرجة {grade} — {classes}", { grade: t(grade), classes: company.classifications?.length ? tj(company.classifications) : t(company.classification || "إنشاءات عامة") });
       }
       function today() {
         return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Muscat" }).format(new Date());
@@ -111,8 +112,8 @@
       function paintGauge(value) {
         const reached = value >= TARGET;
         document.querySelector("#gauge").style.background = `conic-gradient(${reached ? "#1a7a55" : "#8a6230"} ${value * 3.6}deg, #efeae2 0)`;
-        document.querySelector("#gauge-label").innerHTML = `${percent(value)}<small style="font-weight:500;color:#5a6570">القيمة المحلية</small>`;
-        document.querySelector("#gauge-state").textContent = reached ? "بلغت الهدف" : "تحت الهدف";
+        document.querySelector("#gauge-label").innerHTML = `${percent(value)}<small style="font-weight:500;color:#5a6570">${t("القيمة المحلية")}</small>`;
+        document.querySelector("#gauge-state").textContent = t(reached ? "بلغت الهدف" : "تحت الهدف");
         document.querySelector("#current").textContent = percent(value);
         document.querySelector("#gap").textContent = percent(Math.max(0, TARGET - value));
       }
@@ -129,15 +130,15 @@
         paintGauge(base);
         document.querySelector("#now").textContent = percent(base);
         document.querySelector("#after").textContent = percent(next);
-        document.querySelector("#delta").textContent = `${delta >= 0 ? "+" : ""}${delta.toFixed(1)} نقطة`;
+        document.querySelector("#delta").textContent = t("{n} نقطة", { n: `${delta >= 0 ? "+" : ""}${delta.toFixed(1)}` });
         const expired = suppliers.filter((item) => item.expires && daysUntil(item.expires) < 0);
         document.querySelector("#expired-banner").textContent = expired.length
-          ? `تنبيه: شهادات منتهية — ${expired.map((item) => item.name).join("، ")}`
-          : "لا توجد شهادات منتهية في النموذج.";
+          ? t("تنبيه: شهادات منتهية — {names}", { names: tj(expired.map((item) => item.name)) })
+          : t("لا توجد شهادات منتهية في النموذج.");
         document.querySelector("#calendar").innerHTML = suppliers.filter((item) => item.expires).map((item) => {
           const left = daysUntil(item.expires);
-          const when = left < 0 ? `منتهية منذ ${Math.abs(left)} يوماً` : `متبقٍ ${left} يوماً`;
-          return `<div class="cal"><span>${item.name}<small class="note">${item.cert}</small></span><strong>${when}</strong></div>`;
+          const when = left < 0 ? t("منتهية منذ {n} يوماً", { n: Math.abs(left) }) : t("متبقٍ {n} يوماً", { n: left });
+          return `<div class="cal"><span>${t(item.name)}<small class="note">${item.cert}</small></span><strong>${when}</strong></div>`;
         }).join("");
         document.querySelector("#cards").innerHTML = suppliers.map((item) => `
           <article class="supplier">

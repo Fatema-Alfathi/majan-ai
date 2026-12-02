@@ -41,6 +41,7 @@ const files = {
   "/guardian.html": "guardian.html",
   "/icv.html": "icv.html",
   "/site.css": "site.css",
+  "/i18n.js": "i18n.js",
   "/tenders.json": "tenders.json",
   "/company.json": "company.json",
 };
@@ -48,6 +49,7 @@ const files = {
 function contentType(pathname) {
   if (pathname.endsWith(".json")) return "application/json; charset=utf-8";
   if (pathname.endsWith(".css")) return "text/css; charset=utf-8";
+  if (pathname.endsWith(".js")) return "text/javascript; charset=utf-8";
   return "text/html; charset=utf-8";
 }
 
