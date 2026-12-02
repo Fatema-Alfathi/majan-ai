@@ -451,13 +451,24 @@ async function attachGrades(tenders) {
   }
 }
 
+const ESNAD_ATTEMPTS = 3;
+
 async function fetchText(url) {
-  const response = await fetch(url, {
-    headers: { Accept: "text/html", "User-Agent": "MajanAI/1.0" },
-    signal: AbortSignal.timeout(30000),
-  });
-  if (!response.ok) throw new Error(`إسناد رد بحالة ${response.status}`);
-  return response.text();
+  // إسناد يبطئ أحيانًا: نعيد المحاولة قبل ما نستسلم.
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      const response = await fetch(url, {
+        headers: { Accept: "text/html", "User-Agent": "MajanAI/1.0" },
+        signal: AbortSignal.timeout(30000),
+      });
+      if (!response.ok) throw new Error(`إسناد رد بحالة ${response.status}`);
+      return await response.text();
+    } catch (error) {
+      if (attempt >= ESNAD_ATTEMPTS) throw error;
+      console.log(`إسناد لم يرد (محاولة ${attempt}/${ESNAD_ATTEMPTS}): ${error?.message || error}`);
+      await sleep(5000 * attempt);
+    }
+  }
 }
 
 async function mapPool(items, limit, worker) {
@@ -530,6 +541,25 @@ function applyCatalog(tenders, raw) {
     if (!tender.number && pick.notice.number) tender.number = pick.notice.number;
   }
   if (shared) console.log(`unlinked ${shared} tenders that pointed at an Esnad notice already used`);  return { matched, catalog: notices.length };
+}
+
+async function reusePreviousLinks(tenders) {
+  const previous = new Map((await previousTenders()).map((tender) => [String(tender.id), tender]));
+  let reused = 0;
+  for (const tender of tenders) {
+    const old = previous.get(String(tender.id));
+    if (old?.source) {
+      tender.url = old.url || "";
+      tender.source = old.source;
+      tender.sourceLabel = old.sourceLabel;
+      if (old.originLabel) tender.originLabel = old.originLabel;
+      if (!tender.number && old.number) tender.number = old.number;
+      reused += 1;
+    } else {
+      assignPublisher(tender);
+    }
+  }
+  return reused;
 }
 
 export async function attachSourceUrls(tenders) {
@@ -660,7 +690,13 @@ export async function pullTenders(onProgress) {
   }
   if (kept) console.log(`kept ${kept} open tenders from the previous sync`);
   const tenders = dedupeOpen(collected, today);
-  await attachSourceUrls(tenders);
+  try {
+    await attachSourceUrls(tenders);
+  } catch (error) {
+    // روابط إسناد إضافة فقط: فشلها لا يضيّع مناقصات Tender Oman اللي انسحبت.
+    const reused = await reusePreviousLinks(tenders);
+    console.log(`::warning::تعذر الوصول إلى إسناد (${error?.message || error}). أبقينا روابط ${reused} مناقصة من السحب السابق.`);
+  }
   await attachGrades(tenders);
   return {
     source: SOURCE,

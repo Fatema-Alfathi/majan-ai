@@ -3,7 +3,8 @@ name: Sync tenders
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    # كل ساعة: GitHub يؤخّر ويتجاوز التشغيلات المجدولة وقت الضغط، فالتكرار يعوّض اللي يضيع.
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
