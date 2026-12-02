@@ -100,6 +100,31 @@
           <tbody id="rows"></tbody>
         </table>
       </section>
+      <section class="card" id="stock-card">
+        <div class="row">
+          <h3>مخزن الشركة</h3>
+        </div>
+        <p class="note">الفواتير المعتمدة أو التي عليها تنبيه ICV تدخل المخزن تلقائيًا بكمية المستودع وسعر الفاتورة. الفواتير الموقوفة لا تدخل. أضيفي باقي المواد والمعدات يدويًا.</p>
+        <form id="stock-form" class="audit-form">
+          <label>المادة<input name="name" required placeholder="بلوك أسمنتي 20 سم" /></label>
+          <label>الوحدة<input name="unit" required placeholder="حبة" /></label>
+          <label>الكمية المتوفرة<input name="qty" type="number" min="0" step="0.001" required /></label>
+          <label>تكلفة الوحدة<input name="cost" type="number" min="0" step="0.001" required /></label>
+          <div class="row" style="align-items:end"><button type="submit">أضيفي للمخزن</button></div>
+        </form>
+        <div class="scroll"><table>
+          <thead>
+            <tr><th>المادة</th><th>الوحدة</th><th>المتوفر</th><th>تكلفة الوحدة</th><th>القيمة</th><th>المصدر</th><th></th></tr>
+          </thead>
+          <tbody id="stock-rows"></tbody>
+        </table></div>
+      </section>
+      <section class="card" id="bid-card">
+        <h3>عرض المناقصة</h3>
+        <p class="note" id="bid-intro"></p>
+        <label class="bid-pick">المناقصة<select id="bid-tender"></select></label>
+        <div id="bid-body"></div>
+      </section>
     </div>
     <script type="module">
       const KEY = "majan-audit";
@@ -116,9 +141,10 @@
       function load() {
         try {
           const saved = JSON.parse(localStorage.getItem(KEY) || "");
-          if (saved?.invoices?.length) return saved;
+          // السجل الفارغ يبقى فارغًا، حتى لا يضيع المخزن والعروض مع رجوع فواتير البداية.
+          if (saved && Array.isArray(saved.invoices)) return { stock: [], bids: {}, ...saved };
         } catch { /* أول زيارة */ }
-        return { tolerance: 2, invoices: starter };
+        return { tolerance: 2, invoices: starter, stock: [], bids: {} };
       }
       function save() {
         localStorage.setItem(KEY, JSON.stringify(book));
@@ -208,6 +234,8 @@
             render();
           });
         });
+        renderStock();
+        renderBid();
       }
       form.addEventListener("submit", (event) => {
         event.preventDefault();
@@ -242,7 +270,7 @@
         render();
       });
       document.querySelector("#reset").addEventListener("click", () => {
-        book = { tolerance: 2, invoices: starter.map((item) => ({ ...item })) };
+        book = { ...book, tolerance: 2, invoices: starter.map((item) => ({ ...item })) };
         save();
         document.querySelector("#form-note").textContent = "رجع السجل إلى فواتير البداية. يمكنك حذفها وإدخال فواتير الشركة.";
         render();
@@ -262,6 +290,268 @@
         link.click();
       });
       document.querySelector("#pdf").addEventListener("click", () => window.print());
+
+      // ===== المخزن وعرض المناقصة =====
+      const UNKNOWN = "غير محددة";
+      const ALL_GOVERNORATES = ["مسقط", "ظفار", "مسندم", "البريمي", "الداخلية", "شمال الباطنة", "جنوب الباطنة", "جنوب الشرقية", "شمال الشرقية", "الظاهرة", "الوسطى"];
+      const GRADE_WORDS = { excellent: "ممتازه", 1: "الاولي", 2: "الثانيه", 3: "الثالثه", 4: "الرابعه" };
+      let tenders = [];
+      let fitTenders = [];
+      let pickedTender = "";
+
+      function esc(value) {
+        return String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      }
+      function norm(value) {
+        return String(value || "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/\s+/g, "").toLowerCase();
+      }
+      function num(value) {
+        const parsed = Number(value);
+        return Number.isFinite(parsed) && parsed > 0 ? parsed : 0;
+      }
+      function qtyText(value) {
+        return `<bdi dir="ltr">${Number(value).toLocaleString("en-GB", { maximumFractionDigits: 3 })}</bdi>`;
+      }
+      function splitTitle(title) {
+        const [name, unit] = String(title).split("—").map((part) => part.trim());
+        return { name: name || String(title), unit: unit || "وحدة" };
+      }
+      // المخزن = مواد الفواتير غير الموقوفة (مجمّعة بالبيان، بمتوسط مرجّح للتكلفة) + المواد المضافة يدويًا.
+      function stockItems() {
+        const limit = Number(book.tolerance);
+        const byTitle = new Map();
+        for (const invoice of book.invoices) {
+          if (review(invoice, limit).state === "bad" || !(invoice.recvQty > 0)) continue;
+          const key = `inv:${invoice.title}`;
+          const entry = byTitle.get(key) || { key, ...splitTitle(invoice.title), qty: 0, value: 0, source: "invoice", refs: [] };
+          entry.qty += invoice.recvQty;
+          entry.value += invoice.recvQty * invoice.price;
+          entry.refs.push(invoice.id);
+          byTitle.set(key, entry);
+        }
+        const fromInvoices = [...byTitle.values()].map((entry) => ({ ...entry, cost: entry.value / entry.qty }));
+        const manual = (book.stock || []).map((item) => ({ ...item, source: "manual" }));
+        return [...fromInvoices, ...manual];
+      }
+      function renderStock() {
+        const items = stockItems();
+        document.querySelector("#stock-rows").innerHTML = items.map((item) => `
+          <tr>
+            <td><strong>${esc(item.name)}</strong></td>
+            <td>${esc(item.unit)}</td>
+            <td>${qtyText(item.qty)}</td>
+            <td class="money">${money(item.cost)}</td>
+            <td class="money">${money(item.qty * item.cost)}</td>
+            <td>${item.source === "invoice" ? `<span class="chip">من الفواتير</span><span class="why">${esc(item.refs.join("، "))}</span>` : `<span class="chip muted">يدوي</span>`}</td>
+            <td>${item.source === "manual" ? `<button class="quiet" type="button" data-stock-remove="${esc(item.key)}">حذف</button>` : ""}</td>
+          </tr>`).join("") || `<tr><td colspan="7">المخزن فارغ. أضيفي أول مادة من النموذج أعلاه.</td></tr>`;
+      }
+      document.querySelector("#stock-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const data = new FormData(event.target);
+        const name = String(data.get("name")).trim();
+        const unit = String(data.get("unit")).trim();
+        if (!name || !unit) return;
+        book.stock = [
+          ...(book.stock || []).filter((item) => !(item.name === name && item.unit === unit)),
+          { key: `man:${name}|${unit}`, name, unit, qty: num(data.get("qty")), cost: num(data.get("cost")) },
+        ];
+        save();
+        event.target.reset();
+        render();
+      });
+      document.querySelector("#stock-rows").addEventListener("click", (event) => {
+        const key = event.target.dataset?.stockRemove;
+        if (!key) return;
+        book.stock = (book.stock || []).filter((item) => item.key !== key);
+        save();
+        render();
+      });
+
+      function companyFull() {
+        const profile = company();
+        return {
+          grade: String(profile.grade || "2"),
+          classifications: profile.classifications?.length ? profile.classifications : [profile.classification || "إنشاءات عامة"],
+          governorates: profile.governorates?.length ? profile.governorates : ALL_GOVERNORATES,
+        };
+      }
+      function gradeAllowed(tender, grade) {
+        const listed = tender.grades || [];
+        if (!listed.length) {
+          if (grade === "excellent") return true;
+          const text = norm(`${tender.title} ${tender.category}`);
+          return !(text.includes("ممتاز") && text.includes("فقط"));
+        }
+        const folded = listed.map(norm).join(" ");
+        if (folded.includes("جميع") || folded.includes("كافه")) return true;
+        const word = GRADE_WORDS[grade];
+        return Boolean(word && folded.includes(word));
+      }
+      // نفس شروط صفحة المناقصات: مفتوحة، في ولايات الشركة، في تصنيفها، ودرجتها مسموحة.
+      function computeFit() {
+        const profile = companyFull();
+        let kept = new Set();
+        try { kept = new Set(JSON.parse(localStorage.getItem("majan-desk") || "{}").kept || []); } catch { /* بدون محفوظات */ }
+        const now = today();
+        fitTenders = tenders
+          .filter((tender) => tender.deadlineIso && tender.deadlineIso >= now)
+          .filter((tender) => tender.governorate !== "خارج عُمان")
+          .filter((tender) => tender.governorate === UNKNOWN || profile.governorates.includes(tender.governorate))
+          .filter((tender) => profile.classifications.includes(tender.classification))
+          .filter((tender) => gradeAllowed(tender, profile.grade))
+          .map((tender) => ({ ...tender, kept: kept.has(String(tender.id)), hasBid: Boolean(book.bids?.[tender.id]?.lines?.length) }))
+          .sort((a, b) => (b.hasBid - a.hasBid) || (b.kept - a.kept) || a.deadlineIso.localeCompare(b.deadlineIso));
+      }
+      function bidFor(id) {
+        book.bids ||= {};
+        book.bids[id] ||= { margin: 10, extra: 0, lines: [] };
+        return book.bids[id];
+      }
+      // يوزّع المخزن على البنود بالترتيب، فبندان على نفس المادة لا يحسبان نفس الكمية مرتين.
+      function priceBid(bid) {
+        const items = new Map(stockItems().map((item) => [item.key, item]));
+        const left = new Map([...items.values()].map((item) => [item.key, item.qty]));
+        const lines = bid.lines.map((line) => {
+          const item = items.get(line.stockKey);
+          const qty = num(line.qty);
+          const fromStock = item ? Math.min(qty, left.get(item.key)) : 0;
+          if (item) left.set(item.key, left.get(item.key) - fromStock);
+          const toBuy = qty - fromStock;
+          const buyPrice = line.buyPrice === "" || line.buyPrice == null ? (item ? item.cost : 0) : num(line.buyPrice);
+          const stockCost = fromStock * (item ? item.cost : 0);
+          const buyCost = toBuy * buyPrice;
+          return { line, item, qty, fromStock, toBuy, buyPrice, stockCost, buyCost, cost: stockCost + buyCost, missingPrice: toBuy > 0 && !buyPrice };
+        });
+        const stockCost = lines.reduce((sum, row) => sum + row.stockCost, 0);
+        const buyCost = lines.reduce((sum, row) => sum + row.buyCost, 0);
+        const extra = num(bid.extra);
+        const cost = stockCost + buyCost + extra;
+        const margin = Number(bid.margin) || 0;
+        const price = cost * (1 + margin / 100);
+        const material = stockCost + buyCost;
+        return { lines, stockCost, buyCost, extra, cost, margin, price, profit: price - cost, coverage: material ? (stockCost / material) * 100 : 0 };
+      }
+      function renderBid() {
+        computeFit();
+        const select = document.querySelector("#bid-tender");
+        const intro = document.querySelector("#bid-intro");
+        if (!fitTenders.length) {
+          intro.textContent = tenders.length ? "لا توجد مناقصة مفتوحة تناسب بيانات الشركة الحالية. عدّلي التصنيفات أو الولايات من صفحة المناقصات." : "جاري تحميل المناقصات…";
+          select.innerHTML = "";
+          document.querySelector("#bid-body").innerHTML = "";
+          return;
+        }
+        intro.textContent = `${fitTenders.length} مناقصة مفتوحة تناسب الشركة. اختاري مناقصة واكتبي بنود العرض من كراسة الشروط، والصفحة تحسب كم يغطي المخزن وكم لازم يُشترى وسعر العرض.`;
+        if (!fitTenders.some((tender) => String(tender.id) === pickedTender)) pickedTender = String(fitTenders[0].id);
+        select.innerHTML = fitTenders.map((tender) => `<option value="${esc(tender.id)}" ${String(tender.id) === pickedTender ? "selected" : ""}>${tender.hasBid ? "✎ " : tender.kept ? "★ " : ""}${esc(tender.title)} — ${esc(tender.governorate)} · آخر موعد ${esc(tender.deadline)}</option>`).join("");
+        const tender = fitTenders.find((item) => String(item.id) === pickedTender);
+        const bid = bidFor(tender.id);
+        const result = priceBid(bid);
+        const stock = stockItems();
+        const stockOptions = (selected) => `<option value="">شراء من السوق</option>` + stock.map((item) => `<option value="${esc(item.key)}" ${item.key === selected ? "selected" : ""}>${esc(item.name)} (${esc(item.unit)})</option>`).join("");
+        const shortages = result.lines.filter((row) => row.toBuy > 0);
+        document.querySelector("#bid-body").innerHTML = `
+          <h4 class="print-only">${esc(tender.title)}</h4>
+          <p class="note">${esc(tender.entity || tender.buyer || "")}${tender.number ? ` · رقم ${esc(tender.number)}` : ""} · ${esc(tender.category || tender.classification)}${tender.url ? ` · <a href="${esc(tender.url)}" target="_blank" rel="noopener">افتحي الإعلان</a>` : ""}</p>
+          <div class="stats">
+            <div><span class="label">سعر العرض</span><strong class="num">${money(result.price)}</strong></div>
+            <div><span class="label">التكلفة</span><strong class="num">${money(result.cost)}</strong></div>
+            <div><span class="label">الربح المتوقع</span><strong class="num">${money(result.profit)}</strong></div>
+            <div><span class="label">تغطية المخزن للمواد</span><strong class="num">${result.coverage.toFixed(0)}%</strong></div>
+          </div>
+          <div class="scroll"><table class="bid-table">
+            <thead><tr><th>البند</th><th>من المخزن</th><th>الكمية</th><th>سعر شراء الوحدة</th><th>يُغطّى من المخزن</th><th>للشراء</th><th>التكلفة</th><th></th></tr></thead>
+            <tbody>
+              ${result.lines.map((row, index) => `
+              <tr>
+                <td><input data-line="${index}" data-field="name" value="${esc(row.line.name)}" placeholder="وصف البند" /><span class="print-only">${esc(row.line.name)}</span></td>
+                <td><select data-line="${index}" data-field="stockKey">${stockOptions(row.line.stockKey)}</select><span class="print-only">${esc(row.item ? row.item.name : "شراء من السوق")}</span></td>
+                <td><input data-line="${index}" data-field="qty" type="number" min="0" step="0.001" value="${esc(row.line.qty)}" /><span class="print-only">${qtyText(row.qty)}</span></td>
+                <td><input data-line="${index}" data-field="buyPrice" type="number" min="0" step="0.001" value="${esc(row.line.buyPrice ?? "")}" placeholder="${row.item ? row.item.cost.toFixed(3) : "السعر"}" /><span class="print-only">${money(row.buyPrice)}</span></td>
+                <td>${qtyText(row.fromStock)}</td>
+                <td>${row.toBuy > 0 ? `<span class="chip ${row.missingPrice ? "bad" : "warn"}">${qtyText(row.toBuy)}</span>${row.missingPrice ? `<span class="why">اكتبي سعر الشراء</span>` : ""}` : `<span class="chip">مكتمل</span>`}</td>
+                <td class="money">${money(row.cost)}</td>
+                <td><button class="quiet" type="button" data-line-remove="${index}">حذف</button></td>
+              </tr>`).join("") || `<tr><td colspan="8">لا توجد بنود بعد. أضيفي بنود جدول الكميات من كراسة المناقصة.</td></tr>`}
+            </tbody>
+          </table></div>
+          <div class="row" style="margin-top:10px">
+            <button type="button" id="line-add">أضيفي بندًا</button>
+          </div>
+          <div class="audit-form" style="margin-top:14px">
+            <label>عمالة ونقل ومصاريف أخرى<input id="bid-extra" type="number" min="0" step="0.001" value="${esc(bid.extra || "")}" /></label>
+            <label>هامش الربح %<input id="bid-margin" type="number" min="0" max="100" step="0.5" value="${esc(bid.margin)}" /></label>
+          </div>
+          <p class="note">تكلفة المواد من المخزن ${money(result.stockCost)} · مواد للشراء ${money(result.buyCost)} · مصاريف أخرى ${money(result.extra)} · هامش ${result.margin}%</p>
+          ${shortages.length ? `<div class="banner warn" style="margin-top:12px">نواقص للشراء قبل التنفيذ: ${shortages.map((row) => `${esc(row.line.name || row.item?.name || "بند")} ${qtyText(row.toBuy)} ${esc(row.item?.unit || "")}`).join(" · ")}</div>` : result.lines.length ? `<div class="banner" style="margin-top:12px;background:#e8f3ee;color:#1a7a55">المخزن يغطي كل بنود العرض.</div>` : ""}
+          <div class="row" style="margin-top:10px">
+            <button class="ghost" type="button" id="bid-csv">Excel للعرض</button>
+            <button class="ghost" type="button" id="bid-print">طباعة العرض</button>
+          </div>`;
+      }
+      function updateBid(mutator) {
+        const bid = bidFor(pickedTender);
+        mutator(bid);
+        save();
+        renderBid();
+      }
+      document.querySelector("#bid-tender").addEventListener("change", (event) => {
+        pickedTender = event.target.value;
+        renderBid();
+      });
+      const bidBody = document.querySelector("#bid-body");
+      bidBody.addEventListener("change", (event) => {
+        const target = event.target;
+        if (target.id === "bid-extra") return updateBid((bid) => { bid.extra = num(target.value); });
+        if (target.id === "bid-margin") return updateBid((bid) => { bid.margin = Number(target.value) || 0; });
+        const index = Number(target.dataset.line);
+        const field = target.dataset.field;
+        if (!field || Number.isNaN(index)) return;
+        updateBid((bid) => {
+          const line = bid.lines[index];
+          if (field === "qty") line.qty = num(target.value);
+          else if (field === "buyPrice") line.buyPrice = target.value === "" ? "" : num(target.value);
+          else if (field === "stockKey") {
+            line.stockKey = target.value;
+            const item = stockItems().find((entry) => entry.key === target.value);
+            if (item && !line.name) line.name = item.name;
+          } else line[field] = target.value.trim();
+        });
+      });
+      bidBody.addEventListener("click", (event) => {
+        const target = event.target;
+        if (target.id === "line-add") return updateBid((bid) => bid.lines.push({ name: "", stockKey: "", qty: 1, buyPrice: "" }));
+        if (target.dataset.lineRemove != null) return updateBid((bid) => bid.lines.splice(Number(target.dataset.lineRemove), 1));
+        if (target.id === "bid-print") {
+          document.body.classList.add("printing-bid");
+          window.print();
+          document.body.classList.remove("printing-bid");
+          return;
+        }
+        if (target.id === "bid-csv") {
+          const tender = fitTenders.find((item) => String(item.id) === pickedTender);
+          const result = priceBid(bidFor(pickedTender));
+          const cell = (value) => `"${String(value ?? "").replace(/"/g, '""')}"`;
+          const lines = [
+            [cell(tender.title), cell(tender.number || ""), cell(tender.deadline)],
+            ["البند", "المادة من المخزن", "الكمية", "من المخزن", "للشراء", "سعر الشراء", "التكلفة"].map(cell),
+            ...result.lines.map((row) => [row.line.name, row.item?.name || "شراء", row.qty, row.fromStock, row.toBuy, row.buyPrice.toFixed(3), row.cost.toFixed(3)].map(cell)),
+            [cell("مصاريف أخرى"), "", "", "", "", "", cell(result.extra.toFixed(3))],
+            [cell(`سعر العرض (هامش ${result.margin}%)`), "", "", "", "", "", cell(result.price.toFixed(3))],
+          ];
+          const blob = new Blob(["﻿" + lines.map((line) => line.join(",")).join("\n")], { type: "text/csv;charset=utf-8" });
+          const link = document.createElement("a");
+          link.href = URL.createObjectURL(blob);
+          link.download = `majan-bid-${tender.id}.csv`;
+          link.click();
+        }
+      });
+      fetch("./tenders.json")
+        .then((response) => response.json())
+        .then((payload) => { tenders = payload.tenders || []; renderBid(); })
+        .catch(() => { document.querySelector("#bid-intro").textContent = "تعذر تحميل المناقصات."; });
+
       paintCompany();
       render();
     </script>

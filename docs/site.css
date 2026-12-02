@@ -232,3 +232,14 @@ button.quiet { background: white; color: var(--red); }
   .sidebar, button, .drop, input, select { display: none !important; }
   .shell { margin: 0; background: white; }
 }
+.scroll { overflow: auto; margin-top: 12px; }
+.bid-pick { margin: 12px 0; }
+.bid-pick select { width: 100%; }
+.bid-table td { padding: 8px 10px; vertical-align: middle; }
+.bid-table input, .bid-table select { width: 100%; min-width: 90px; padding: 8px 10px; }
+.print-only { display: none; }
+@media print {
+  .print-only { display: inline; }
+  body.printing-bid .shell > :not(#bid-card) { display: none !important; }
+  body.printing-bid .bid-pick, body.printing-bid #bid-intro { display: none !important; }
+}
