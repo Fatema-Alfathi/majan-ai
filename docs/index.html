@@ -18,20 +18,22 @@
       <p class="company-name" id="company-line">المناقصات المناسبة للشركة</p>
       <span class="grade-pill" id="grade-pill">الدرجة الثانية — إنشاءات عامة</span>
       <nav>
-        <a class="active" href="./">المناقصات</a>
-        <a href="./guardian.html">التدقيق المالي</a>
-        <a href="./icv.html">القيمة المحلية المضافة</a>
+        <a class="active" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6l1 3H8z"/><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M8 12h8M8 16h5"/></svg>المناقصات</a>
+        <a href="./guardian.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>التدقيق المالي</a>
+        <a href="./icv.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>القيمة المحلية المضافة</a>
       </nav>
     </aside>
     <div class="shell">
       <p class="eyebrow">تبويب المناقصات</p>
       <h1>الفرص الحية المكتشفة</h1>
       <p class="sub">مناقصات مفتوحة مناسبة لبيانات الشركة. إسناد يفتح الإعلان، والمنصة الأصلية تُذكر إذا عُرفت. مناقصات تندرز عُمان تفتح صفحتها هناك.</p>
-      <form class="card" id="company-form">
-        <div>
-          <span class="label">بيانات الشركة</span>
-          <strong class="num">هذه البيانات هي أساس المطابقة</strong>
-        </div>
+      <details class="card panel" id="company-panel">
+        <summary>
+          <span class="panel-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></span>
+          <span class="panel-text"><strong>بيانات الشركة</strong><span id="panel-summary">هذه البيانات هي أساس المطابقة</span></span>
+          <span class="panel-toggle"></span>
+        </summary>
+      <form id="company-form">
         <div class="grid">
           <label>اسم الشركة<input id="name" name="name" required /></label>
           <label>الدرجة
@@ -58,6 +60,7 @@
           <span class="note" id="saved-note"></span>
         </div>
       </form>
+      </details>
       <section class="card">
         <div class="stats">
           <div><span class="label">مناقصات مناسبة</span><strong class="num" id="count">—</strong></div>
@@ -79,7 +82,7 @@
         <p class="note" id="status-line"></p>
       </section>
       <section class="card table-wrap">
-        <table>
+        <table class="tender-table">
           <thead>
             <tr>
               <th>المناقصة</th>
@@ -305,13 +308,13 @@
               <details class="why"><summary>لماذا تناسب</summary><p>${esc(reason(tender, days))}</p></details>
               <div class="tender-actions">${actions}</div>
             </td>
-            <td>${esc(tender.governorate)}</td>
-            <td>${esc(tender.city || "—")}</td>
-            <td><bdi dir="ltr">${esc(tender.deadline || "—")}</bdi></td>
-            <td><span class="${leftClass}"><bdi dir="ltr">${left}</bdi></span></td>
-            <td>${grades}</td>
-            <td>${esc(tender.classification || "—")}</td>
-            <td>${source}</td>
+            <td data-label="الولاية">${esc(tender.governorate)}</td>
+            <td data-label="المدينة">${esc(tender.city || "—")}</td>
+            <td data-label="آخر موعد"><bdi dir="ltr">${esc(tender.deadline || "—")}</bdi></td>
+            <td data-label="المتبقي"><span class="${leftClass}"><bdi dir="ltr">${left}</bdi></span></td>
+            <td data-label="الدرجة">${grades}</td>
+            <td data-label="التصنيف">${esc(tender.classification || "—")}</td>
+            <td data-label="المصدر">${source}</td>
           </tr>`;
         }).join("");
       }
@@ -512,12 +515,22 @@
           savedNote.textContent = "انفتحت واتساب، وتعذر تجهيز الملف. حاول التنزيل مرة أخرى.";
         }
       });
+      function paintPanel() {
+        const grade = GRADE_LABELS[company.grade] || "الثانية";
+        const places = company.governorates.length === GOVERNORATES.length ? "كل الولايات" : `${company.governorates.length} ولايات`;
+        document.querySelector("#panel-summary").textContent = company.name
+          ? `${company.name} · الدرجة ${grade} · ${(company.classifications || []).join("، ")} · ${places}`
+          : "أدخل اسم الشركة وتصنيفاتها وولاياتها لتظهر المناقصات المناسبة";
+        // اللوحة تُفتح تلقائيًا فقط إذا ما فيه اسم شركة بعد.
+        if (!company.name) document.querySelector("#company-panel").open = true;
+      }
       form.addEventListener("submit", (event) => {
         event.preventDefault();
         company = readForm();
         if (!company.name) return;
         localStorage.setItem("majan-company", JSON.stringify(company));
         savedNote.textContent = "تم الحفظ على هذا المتصفح.";
+        paintPanel();
         visible = 30;
         render();
       });
@@ -528,6 +541,7 @@
       if (!profile.whatsapp) profile.whatsapp = defaults.whatsapp || "";
       fillForm(profile);
       company = readForm();
+      paintPanel();
       payload = await fetch("tenders.json").then((response) => response.json());
       rememberList(payload.tenders || [], payload.syncedAt || "");
       render();
