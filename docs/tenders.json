@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-02T18:13:51.322Z",
+  "syncedAt": "2026-12-03T19:45:16.080Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -10,13 +10,13 @@
     "دراسات واستشارات"
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
-  "totalAvailable": 386,
-  "fetched": 356,
+  "totalAvailable": 365,
+  "fetched": 349,
   "coverage": [
     {
       "label": "إنشاءات عامة",
       "fetched": 100,
-      "available": 147
+      "available": 134
     },
     {
       "label": "طرق وجسور وأنفاق",
@@ -25,157 +25,22 @@
     },
     {
       "label": "مياه وصرف صحي",
-      "fetched": 57,
-      "available": 57
+      "fetched": 56,
+      "available": 56
     },
     {
       "label": "كهرباء وميكانيك",
       "fetched": 100,
-      "available": 107
+      "available": 101
     },
     {
       "label": "دراسات واستشارات",
-      "fetched": 53,
-      "available": 53
+      "fetched": 52,
+      "available": 52
     }
   ],
-  "count": 238,
+  "count": 232,
   "tenders": [
-    {
-      "id": "1398162",
-      "number": "2026/835/و ت ت/م ع م ج ب-16",
-      "title": "اعمال صيانة 45 مصعد بمدارس محافظة جنوب الباطنة ومبنى مديرية التعليم بالمحافظة لمدة سنة - 2027",
-      "category": "المصاعد والسلالم الكهربائية",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "جنوب الباطنة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "19/10/2026",
-      "deadline": "02/12/2026",
-      "publishedIso": "2026-10-19",
-      "deadlineIso": "2026-12-02",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=100003&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=bf4e28fc85bbd3f6b6850eb34e40987c3ce470a825f29bc044a9f755cdf73c7e",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية"
-      ],
-      "entity": "وزارة التعليم",
-      "carried": true
-    },
-    {
-      "id": "1420176",
-      "number": "",
-      "title": "توريد وتركيب معدات المغسلة مع جميع الاعمال المدنية والكهربائية المصاحبة",
-      "category": "اعمال الكهرباء والميكانيك",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "08/11/2026",
-      "deadline": "02/12/2026",
-      "publishedIso": "2026-11-08",
-      "deadlineIso": "2026-12-02",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1420176",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
-    },
-    {
-      "id": "1444640",
-      "number": "2026/936/و ت ت/ق م-496",
-      "title": "توريد وحدات مزود الطاقة لخوادم ديل باور ايدج آر 440 لوزارة التعليم",
-      "category": "توليد الطاقة والطاقة المتجددة",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "29/11/2026",
-      "deadline": "02/12/2026",
-      "publishedIso": "2026-11-29",
-      "deadlineIso": "2026-12-02",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102198&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=ff6b8780992c1a6b9c10ec1c1df2db0479f571aed6eebc1894b50d39f682534f",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة التعليم",
-      "carried": true
-    },
-    {
-      "id": "1444723",
-      "number": "",
-      "title": "Supply and Installation of Additional Floor Standing AC Unit for OTS Server Room in CCB",
-      "category": "التكييف، التبريد، التهوية، والمداخن",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "29/11/2026",
-      "deadline": "02/12/2026",
-      "publishedIso": "2026-11-29",
-      "deadlineIso": "2026-12-02",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1444723",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
-    },
-    {
-      "id": "1434391",
-      "number": "2026/43/و ق ع/ م ر -42",
-      "title": "الخدمات الاستشارية لمشروع اعداد وتطوير البرامج بالكليات المهنية",
-      "category": "دراسات واستشارات عامة",
-      "parentCategory": "الدراسات والاستشارات",
-      "classification": "دراسات واستشارات",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "21/11/2026",
-      "deadline": "03/12/2026",
-      "publishedIso": "2026-11-21",
-      "deadlineIso": "2026-12-03",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101758&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=72d2e2d1234bfb50c71aadef0699333f1fce563491dd976c8d8009590dad0ab1",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى"
-      ],
-      "entity": "وزارة القوى العاملة"
-    },
     {
       "id": "1432290",
       "number": "2026/12/ج ا ع/ م ر -12",
@@ -204,7 +69,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "جهاز الاستثمار العُماني"
+      "entity": "جهاز الاستثمار العُماني",
+      "carried": true
     },
     {
       "id": "1432492",
@@ -227,7 +93,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1415606",
@@ -337,37 +204,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة"
-    },
-    {
-      "id": "1378801",
-      "number": "2026/170/م م/ م ك-134",
-      "title": "توريد مضخات وخزانات - بسعر الوحدة",
-      "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
-      "parentCategory": "المياه والصرف الصحي",
-      "classification": "مياه وصرف صحي",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "اعادة طرح",
-      "type": "مناقصة",
-      "publishedOn": "21/11/2026",
-      "deadline": "03/12/2026",
-      "publishedIso": "2026-11-21",
-      "deadlineIso": "2026-12-03",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101928&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=5117643100486b47692b6cf6b96b0621b5b82334b177d89e5b68f476f018bce0",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "بلدية مسقط"
+      "entity": "وزارة الصحة",
+      "carried": true
     },
     {
       "id": "1327790",
@@ -397,7 +235,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة"
+      "entity": "وزارة الصحة",
+      "carried": true
     },
     {
       "id": "1434393",
@@ -424,7 +263,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة"
+      "entity": "وزارة الصحة",
+      "carried": true
     },
     {
       "id": "1416597",
@@ -454,7 +294,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "مكتب محافظ البريمي"
+      "entity": "مكتب محافظ البريمي",
+      "carried": true
     },
     {
       "id": "1432285",
@@ -480,7 +321,8 @@
       "grades": [
         "الرابعة"
       ],
-      "entity": "وزارة التعليم"
+      "entity": "وزارة التعليم",
+      "carried": true
     },
     {
       "id": "1444646",
@@ -503,7 +345,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1446467",
@@ -526,7 +369,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1429822",
@@ -1325,8 +1169,7 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة",
-      "carried": true
+      "entity": "وزارة الصحة"
     },
     {
       "id": "1437648",
@@ -1633,8 +1476,7 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
+      "grades": []
     },
     {
       "id": "1406096",
@@ -1661,8 +1503,7 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "مكتب محافظ الداخلية",
-      "carried": true
+      "entity": "مكتب محافظ الداخلية"
     },
     {
       "id": "1421386",
@@ -2063,8 +1904,7 @@
         "الأولى",
         "الثانية"
       ],
-      "entity": "وزارة التعليم",
-      "carried": true
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1429676",
@@ -2091,8 +1931,7 @@
         "الأولى",
         "الثانية"
       ],
-      "entity": "وزارة التعليم",
-      "carried": true
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1434515",
@@ -2388,7 +2227,7 @@
     },
     {
       "id": "1434412",
-      "number": "2026/4819/و ص/م ا ن م-61",
+      "number": "2026/4819/و ص/م ا ن م -61- اعادة طرح - 1",
       "title": "توريد المحرك الكهربائي لجهاز الحفر للاذن والانف والحنجرة مستشفى النهضة",
       "category": "المحركات الكهربائية، المولدات، والمحولات",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -2402,7 +2241,7 @@
       "publishedIso": "2026-11-21",
       "deadlineIso": "2026-12-09",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101433&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=909acd162775094201ef8179ae6449d59e301958537d52f559301591ccc47945",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102434&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=9cc99f76d9504851ec04624e19985fea89cede922fca43b598b0bad6517a5ee2",
       "buyer": "",
       "source": "esnad",
       "sourceLabel": "إسناد",
@@ -2789,8 +2628,7 @@
         "الثانية",
         "الثالثة"
       ],
-      "entity": "جامعة التقنية والعلوم التطبيقية",
-      "carried": true
+      "entity": "جامعة التقنية والعلوم التطبيقية"
     },
     {
       "id": "1432308",
@@ -3077,8 +2915,7 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
+      "grades": []
     },
     {
       "id": "1412836",
@@ -4134,7 +3971,7 @@
     },
     {
       "id": "1439421",
-      "number": "",
+      "number": "2026/4854/و ص/ا م م-18",
       "title": "توريد وتركيب تظليل رملي لزجاج مكاتب مستشفى السويق",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -4148,12 +3985,19 @@
       "publishedIso": "2026-11-24",
       "deadlineIso": "2026-12-16",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1439421",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102079&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=e37ccfd6817e0479a23c6a975bf12ee4fab8cc332752912663521322ea6b6a15",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "وزارة الصحة"
     },
     {
       "id": "1411625",
@@ -5217,8 +5061,7 @@
       "grades": [
         "الرابعة"
       ],
-      "entity": "وزارة الصحة",
-      "carried": true
+      "entity": "وزارة الصحة"
     },
     {
       "id": "1430949",
@@ -6280,7 +6123,7 @@
     },
     {
       "id": "1448516",
-      "number": "2026/940/و ت ت/ م ر -174",
+      "number": "",
       "title": "اعمال اضافات بمدرسة التفاني بولاية بوشر",
       "category": "الانشاءات",
       "parentCategory": "انشاءات الابنية",
@@ -6294,16 +6137,12 @@
       "publishedIso": "2026-12-01",
       "deadlineIso": "2027-12-28",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102222&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=710d48be3b139f1bc9dd9039f26014a885238f8c65e119036eaaacddeb580b90",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1448516",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثانية",
-        "الثالثة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     }
   ]
 }
