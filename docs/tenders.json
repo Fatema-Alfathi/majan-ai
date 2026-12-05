@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-04T19:25:47.286Z",
+  "syncedAt": "2026-12-05T02:04:45.137Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -10,8 +10,8 @@
     "دراسات واستشارات"
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
-  "totalAvailable": 365,
-  "fetched": 337,
+  "totalAvailable": 363,
+  "fetched": 335,
   "coverage": [
     {
       "label": "إنشاءات عامة",
@@ -30,8 +30,8 @@
     },
     {
       "label": "كهرباء وميكانيك",
-      "fetched": 100,
-      "available": 101
+      "fetched": 99,
+      "available": 99
     },
     {
       "label": "دراسات واستشارات",
@@ -39,61 +39,8 @@
       "available": 52
     }
   ],
-  "count": 220,
+  "count": 218,
   "tenders": [
-    {
-      "id": "1429822",
-      "number": "2026/4772/و ص/م ع خ ص ج ب م-201",
-      "title": "طلب مواد للمكيفات",
-      "category": "التكييف، التبريد، التهوية، والمداخن",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "16/11/2026",
-      "deadline": "05/12/2026",
-      "publishedIso": "2026-11-16",
-      "deadlineIso": "2026-12-05",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101686&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=97488c06147b252a2490a8930f41613dba88e9b7bff3199ead1f10f7a154cb88",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
-    },
-    {
-      "id": "1427728",
-      "number": "",
-      "title": "Butterfly Valves",
-      "category": "المضخات، الضواغط، الصنابير، والصمامات",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "15/11/2026",
-      "deadline": "05/12/2026",
-      "publishedIso": "2026-11-15",
-      "deadlineIso": "2026-12-05",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1427728",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": []
-    },
     {
       "id": "1397457",
       "number": "2026/4336/و ص/م ع م س-157",
@@ -5787,8 +5734,7 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
+      "grades": []
     },
     {
       "id": "1448516",
