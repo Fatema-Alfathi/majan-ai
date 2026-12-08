@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-08T08:22:36.588Z",
+  "syncedAt": "2026-12-08T20:42:02.578Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -10,13 +10,13 @@
     "دراسات واستشارات"
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
-  "totalAvailable": 342,
-  "fetched": 330,
+  "totalAvailable": 369,
+  "fetched": 344,
   "coverage": [
     {
       "label": "إنشاءات عامة",
       "fetched": 100,
-      "available": 129
+      "available": 143
     },
     {
       "label": "طرق وجسور وأنفاق",
@@ -25,271 +25,22 @@
     },
     {
       "label": "مياه وصرف صحي",
-      "fetched": 51,
-      "available": 51
+      "fetched": 52,
+      "available": 52
     },
     {
       "label": "كهرباء وميكانيك",
-      "fetched": 94,
-      "available": 94
+      "fetched": 100,
+      "available": 105
     },
     {
       "label": "دراسات واستشارات",
-      "fetched": 51,
-      "available": 51
+      "fetched": 52,
+      "available": 52
     }
   ],
-  "count": 208,
+  "count": 216,
   "tenders": [
-    {
-      "id": "1436506",
-      "number": "",
-      "title": "اعمال الصيانة بمدرسة صحم للتعليم الاساسي بولاية صحم",
-      "category": "التشطيب والصيانة",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "مسقط",
-      "governorate": "شمال الباطنة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "23/11/2026",
-      "deadline": "08/12/2026",
-      "publishedIso": "2026-11-23",
-      "deadlineIso": "2026-12-08",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1436506",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
-    },
-    {
-      "id": "1295817",
-      "number": "2026/521/و ت ت/ م ر -95 - اعادة طرح - 1",
-      "title": "اعمال صيانة بمدرسة صحم للتعليم الاساسي بولاية صحم",
-      "category": "التشطيب والصيانة",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "مسقط",
-      "governorate": "شمال الباطنة",
-      "status": "اعادة طرح",
-      "type": "مناقصة",
-      "publishedOn": "23/11/2026",
-      "deadline": "08/12/2026",
-      "publishedIso": "2026-11-23",
-      "deadlineIso": "2026-12-08",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101929&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=e951d3d1b5802c6acd7680f94b86812b470522a88852620d65ab52c3894a6a05",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثانية",
-        "الثالثة"
-      ],
-      "carried": true,
-      "entity": "وزارة التعليم"
-    },
-    {
-      "id": "1295807",
-      "number": "2026/527/و ت ت/ م ر -101 - اعادة طرح - 1",
-      "title": "اعمال صيانة بمدرسة عبدالله بن بشير للتعليم الاساسي بولاية صحار",
-      "category": "التشطيب والصيانة",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "مسقط",
-      "governorate": "شمال الباطنة",
-      "status": "اعادة طرح",
-      "type": "مناقصة",
-      "publishedOn": "23/11/2026",
-      "deadline": "08/12/2026",
-      "publishedIso": "2026-11-23",
-      "deadlineIso": "2026-12-08",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101930&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=3196ec632bd3177b9a61b3ed5f400b40a69863ffc95a9c0ed60c1117044ae8d7",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثالثة",
-        "الرابعة"
-      ],
-      "carried": true,
-      "entity": "وزارة التعليم"
-    },
-    {
-      "id": "1432356",
-      "number": "2026/635/و ت أ/م ت ا م ظ-63",
-      "title": "الصيانة العامة لحديقة المديرية العامة للتنمية الاجتماعية بمحافظة الظاهرة",
-      "category": "التشطيب والصيانة",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "مسقط",
-      "governorate": "الظاهرة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "18/11/2026",
-      "deadline": "08/12/2026",
-      "publishedIso": "2026-11-18",
-      "deadlineIso": "2026-12-08",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101740&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=ad162e8578c10e994b870628da14473f124c6335645a9a58e99b532d67d46384",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "carried": true,
-      "entity": "وزارة التنمية الاجتماعية"
-    },
-    {
-      "id": "1429680",
-      "number": "2026/910/و ت ت/ م ر -170",
-      "title": "انشاء ملعب متعدد الاستخدامات ومظلة لساحة الطابور في مدرستي السعيدية والشعلة بولاية صلالة بمحافظة ظفار",
-      "category": "الانشاءات",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "مسقط",
-      "governorate": "ظفار",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "16/11/2026",
-      "deadline": "08/12/2026",
-      "publishedIso": "2026-11-16",
-      "deadlineIso": "2026-12-08",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101603&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=410cb51d272e7b1dd01ea7761dadb031b2cd520c78caf76befd0b392ca768c95",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الأولى",
-        "الثانية"
-      ],
-      "carried": true,
-      "entity": "وزارة التعليم"
-    },
-    {
-      "id": "1429676",
-      "number": "2026/911/و ت ت/ م ر -171",
-      "title": "انشاء ملعب متعدد الاستخدامات ومظلة لساحة الطابور في مدرستي النور وخولة بنت حكيم بولاية صلالة بمحافظة ظفار",
-      "category": "الانشاءات",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "مسقط",
-      "governorate": "ظفار",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "16/11/2026",
-      "deadline": "08/12/2026",
-      "publishedIso": "2026-11-16",
-      "deadlineIso": "2026-12-08",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101602&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=09b9beb9ecb22529c7b02af1efdc64b73f3ceefeb3ea0127753148c302ca6862",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الأولى",
-        "الثانية"
-      ],
-      "entity": "وزارة التعليم",
-      "carried": true
-    },
-    {
-      "id": "1434515",
-      "number": "2026/927/و ت ت/ م ر -172",
-      "title": "تشغيل وصيانة والمباني التابعة لها انظمة الحماية والدعم بغرف خوادم الحاسوب بمباني المديريات التعليمية المحافظات",
-      "category": "التشطيب والصيانة",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "21/11/2026",
-      "deadline": "08/12/2026",
-      "publishedIso": "2026-11-21",
-      "deadlineIso": "2026-12-08",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101932&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=06ebdf1e177577469923d3e1964200f43ea22aa9580d79fa4fde40b2b73ceb97",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى"
-      ],
-      "carried": true,
-      "entity": "وزارة التعليم"
-    },
-    {
-      "id": "1439484",
-      "number": "2026/1273/ج ت ع ت/ك ت ن م ع-149",
-      "title": "توريد وتركيب الواح من مادة الالمنيوم وتركيب عازل مياه لمركز انشطة الطالبات بالحرم الجنوبي",
-      "category": "التشطيب والصيانة",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "عبري",
-      "governorate": "الظاهرة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "24/11/2026",
-      "deadline": "08/12/2026",
-      "publishedIso": "2026-11-24",
-      "deadlineIso": "2026-12-08",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102165&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=5fdbd20f974cc65c935f46bf57ee602bda50f82eb7df08fcbb98f734d78ccf72",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الرابعة"
-      ],
-      "carried": true,
-      "entity": "جامعة التقنية والعلوم التطبيقية"
-    },
-    {
-      "id": "1439398",
-      "number": "2026/932/و ت ت/م ع م و-11",
-      "title": "صيانة مبنى الاستراحة رقم 1 سكن المدير العام بولاية هيما محافظة الوسطى",
-      "category": "التشطيب والصيانة",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "مسقط",
-      "governorate": "الوسطى",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "24/11/2026",
-      "deadline": "08/12/2026",
-      "publishedIso": "2026-11-24",
-      "deadlineIso": "2026-12-08",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102083&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=db917bb8fb2e1d9cc5dcb753127f910adfae1815646942251284c69741877287",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الرابعة"
-      ],
-      "carried": true,
-      "entity": "وزارة التعليم"
-    },
     {
       "id": "1440827",
       "number": "2022/265/ش ا ع/محاجر-16",
@@ -371,7 +122,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة"
+      "entity": "وزارة الصحة",
+      "carried": true
     },
     {
       "id": "1441689",
@@ -629,7 +381,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "مكتب محافظ شمال الباطنة"
+      "entity": "مكتب محافظ شمال الباطنة",
+      "carried": true
     },
     {
       "id": "1454446",
@@ -984,6 +737,29 @@
       "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه"
     },
     {
+      "id": "1437697",
+      "number": "",
+      "title": "Motor",
+      "category": "المحركات الكهربائية، المولدات، والمحولات",
+      "parentCategory": "مقاولات الكهرباء والميكانيك",
+      "classification": "كهرباء وميكانيك",
+      "city": "مسقط",
+      "governorate": "غير محددة",
+      "status": "اعادة طرح",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "12/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-12",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1437697",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": []
+    },
+    {
       "id": "1432449",
       "number": "",
       "title": "الخدمات الاستشارية لاعمال التصميم والاشراف على تنفيذ توسعة محطة التناضح العكسي RO القائمة، مع نظام نقل وتوزيع المياه المرتبط بها في مناطق سدح وجوفة وصوب",
@@ -1007,12 +783,12 @@
       "grades": []
     },
     {
-      "id": "1431032",
+      "id": "1431033",
       "number": "",
       "title": "انشاء مخزن جديد وساحة لتجميع النفايات في ريسوت لصالح المديرية العامة لخدمات المياه والصرف الصحي، وتنفيذ الاعمال المرتبطة بالبنية الاساسية",
-      "category": "الانشاءات",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
+      "category": "انشاء طرق، جسور، وانفاق",
+      "parentCategory": "الطرق والجسور والانفاق",
+      "classification": "طرق وجسور وأنفاق",
       "city": "مسقط",
       "governorate": "غير محددة",
       "status": "جديد",
@@ -1022,12 +798,42 @@
       "publishedIso": "2026-11-17",
       "deadlineIso": "2026-12-13",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1431032",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1431033",
       "buyer": "",
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
       "grades": []
+    },
+    {
+      "id": "1457943",
+      "number": "2026/166/و م/د م-154",
+      "title": "توريد قطع غيار للتكييف",
+      "category": "التكييف، التبريد، التهوية، والمداخن",
+      "parentCategory": "مقاولات الكهرباء والميكانيك",
+      "classification": "كهرباء وميكانيك",
+      "city": "مسقط",
+      "governorate": "غير محددة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "13/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-13",
+      "documentPrice": null,
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102588&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=223f542f13d6c2473f63853dd1d9cca20a5a458acca1feec99f814c5befcf948",
+      "buyer": "",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
+      "originLabel": "تندرز عُمان",
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "وزارة المالية"
     },
     {
       "id": "1398258",
@@ -1103,7 +909,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1412836",
@@ -1182,12 +989,12 @@
       "entity": "وزارة الصحة"
     },
     {
-      "id": "1432445",
+      "id": "1432447",
       "number": "",
       "title": "توسعة محطة التناضح العكسي RO وشبكة نقل وتوزيع المياه المرتبطة بها في حدبين",
-      "category": "التشطيب والصيانة",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
+      "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
+      "parentCategory": "المياه والصرف الصحي",
+      "classification": "مياه وصرف صحي",
       "city": "مسقط",
       "governorate": "غير محددة",
       "status": "جديد",
@@ -1197,7 +1004,7 @@
       "publishedIso": "2026-11-18",
       "deadlineIso": "2026-12-13",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1432445",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1432447",
       "buyer": "",
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
@@ -1526,7 +1333,8 @@
       "grades": [
         "الرابعة"
       ],
-      "entity": "مكتب محافظ الظاهرة"
+      "entity": "مكتب محافظ الظاهرة",
+      "carried": true
     },
     {
       "id": "1427682",
@@ -1810,7 +1618,7 @@
     },
     {
       "id": "1360913",
-      "number": "2026/38/م م ب/ م ر -38 - اعادة طرح - 1",
+      "number": "",
       "title": "نقل كمية 80000 الف جالون مياه يومياً من محطات الصرف الصحي لري مواقع التشجير على الشوارع العامة التي يتم ريها يدويا بولاية البريمي لعام 2027م",
       "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
       "parentCategory": "المياه والصرف الصحي",
@@ -1824,19 +1632,12 @@
       "publishedIso": "2026-11-30",
       "deadlineIso": "2026-12-14",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102205&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=f9596b56d07511ee5e3e2398e387b7209b955b3d918746768f878718dd2364aa",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1360913",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "مكتب محافظ البريمي"
+      "grades": []
     },
     {
       "id": "1456340",
@@ -2229,6 +2030,29 @@
         "الرابعة"
       ],
       "entity": "وزارة المالية"
+    },
+    {
+      "id": "1457985",
+      "number": "",
+      "title": "Pressure Transmitters ABB",
+      "category": "انظمة التحكم والاتمتة الصناعية",
+      "parentCategory": "مقاولات الكهرباء والميكانيك",
+      "classification": "كهرباء وميكانيك",
+      "city": "مسقط",
+      "governorate": "غير محددة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "15/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-15",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1457985",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": []
     },
     {
       "id": "1454529",
@@ -2901,7 +2725,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1426986",
@@ -3354,6 +3179,84 @@
       "carried": true
     },
     {
+      "id": "1457976",
+      "number": "2026/193/ب ظ/ م ر -85",
+      "title": "انشاء متنفس في توسنات بولاية المزيونة",
+      "category": "الانشاءات",
+      "parentCategory": "انشاءات الابنية",
+      "classification": "إنشاءات عامة",
+      "city": "ظفار",
+      "governorate": "ظفار",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "21/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-21",
+      "documentPrice": null,
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102623&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=5ba26d9f3c042aceca1a9d236c699f824e38813ca785f554adb597109486bd24",
+      "buyer": "",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
+      "originLabel": "تندرز عُمان",
+      "grades": [
+        "الرابعة"
+      ],
+      "entity": "بلديه ظفار"
+    },
+    {
+      "id": "1457974",
+      "number": "2026/195/ب ظ/ م ر -87",
+      "title": "انشاء متنفس في ميتان بولاية المزيونة",
+      "category": "الانشاءات",
+      "parentCategory": "انشاءات الابنية",
+      "classification": "إنشاءات عامة",
+      "city": "ظفار",
+      "governorate": "ظفار",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "21/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-21",
+      "documentPrice": null,
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102625&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=969e7a5cb3693c2aa2157e66b3c5223f54da762391a0d0ef9eefa23189489fff",
+      "buyer": "",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
+      "originLabel": "تندرز عُمان",
+      "grades": [
+        "الرابعة"
+      ],
+      "entity": "بلديه ظفار"
+    },
+    {
+      "id": "1457972",
+      "number": "2026/194/ب ظ/ م ر -86",
+      "title": "انشاء متنفس في هرويب بولاية المزيونة",
+      "category": "الانشاءات",
+      "parentCategory": "انشاءات الابنية",
+      "classification": "إنشاءات عامة",
+      "city": "ظفار",
+      "governorate": "ظفار",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "21/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-21",
+      "documentPrice": null,
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102624&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=a9cf3d90f0296bed4b2c26ec5dffa2443b7fd796eeb0bf5297987c9460d6c5b1",
+      "buyer": "",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
+      "originLabel": "تندرز عُمان",
+      "grades": [
+        "الرابعة"
+      ],
+      "entity": "بلديه ظفار"
+    },
+    {
       "id": "1429921",
       "number": "",
       "title": "تصميم واشراف بناء مستودعات المستشفيات الميدانية",
@@ -3613,6 +3516,29 @@
       "grades": []
     },
     {
+      "id": "1458030",
+      "number": "",
+      "title": "Provision of Services for Brand Perception Study for Education Outcome Fund - EOF",
+      "category": "خدمات البحوث",
+      "parentCategory": "الدراسات والاستشارات",
+      "classification": "دراسات واستشارات",
+      "city": "مسقط",
+      "governorate": "غير محددة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "21/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-21",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1458030",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": []
+    },
+    {
       "id": "1421579",
       "number": "",
       "title": "اتفاقية اطارية لتقديم خدمات تحليل زيوت المحولات بمحطات الشبكة التابعة للشركة العمانية لنقل الكهرباء لمدة اربع سنوات حسب الطلب",
@@ -3629,6 +3555,30 @@
       "deadlineIso": "2026-12-22",
       "documentPrice": null,
       "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1421579",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": [],
+      "carried": true
+    },
+    {
+      "id": "1458011",
+      "number": "",
+      "title": "استثمار انشاء وتشغيل منطقة ترفيهية",
+      "category": "الانشاءات",
+      "parentCategory": "انشاءات الابنية",
+      "classification": "إنشاءات عامة",
+      "city": "مسقط",
+      "governorate": "غير محددة",
+      "status": "جديد",
+      "type": "مزاد علني",
+      "publishedOn": "08/12/2026",
+      "deadline": "22/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-22",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1458011",
       "buyer": "",
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
@@ -3714,6 +3664,66 @@
       ],
       "entity": "مكتب محافظ جنوب الشرقيه",
       "carried": true
+    },
+    {
+      "id": "1457963",
+      "number": "2026/145/ش ت ن ع/ق م ش-112",
+      "title": "توريد خط انابيب لنقل المياه",
+      "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
+      "parentCategory": "المياه والصرف الصحي",
+      "classification": "مياه وصرف صحي",
+      "city": "مقشن",
+      "governorate": "ظفار",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "22/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-22",
+      "documentPrice": null,
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102597&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=ef7e405ffdf58773bc33b9272d7b2983dabdd5a26184fb65e31987eb243d7aba",
+      "buyer": "",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
+      "originLabel": "تندرز عُمان",
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "شركة تنمية نخيل عمان"
+    },
+    {
+      "id": "1457970",
+      "number": "2026/148/ش ت ن ع/ق م ش-115",
+      "title": "توريد وتركيب نظام الواح شمسية",
+      "category": "توليد الطاقة والطاقة المتجددة",
+      "parentCategory": "مقاولات الكهرباء والميكانيك",
+      "classification": "كهرباء وميكانيك",
+      "city": "عبري",
+      "governorate": "الظاهرة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "22/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-22",
+      "documentPrice": null,
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102622&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=00aadfa83f567dd160924e4b7ea186ccb18702ac39ca17de0b853df8e9d4620d",
+      "buyer": "",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
+      "originLabel": "تندرز عُمان",
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "شركة تنمية نخيل عمان"
     },
     {
       "id": "1444629",
@@ -3808,7 +3818,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1380696",
@@ -3838,7 +3849,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة المالية"
+      "entity": "وزارة المالية",
+      "carried": true
     },
     {
       "id": "1456303",
@@ -3921,7 +3933,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "الهيئة العامة للمناطق الإقتصادية الخاصة والمناطق الحرة"
+      "entity": "الهيئة العامة للمناطق الإقتصادية الخاصة والمناطق الحرة",
+      "carried": true
     },
     {
       "id": "1448867",
@@ -4084,6 +4097,36 @@
       "carried": true
     },
     {
+      "id": "1457938",
+      "number": "2026/46/م و/ق ص-19",
+      "title": "ازالة ونقل اجهزة التكييف الحالية من مبنى بوابة مسقط، وتوريد وتركيب واختبار وتشغيل نظام تكييف جديد للمبنى",
+      "category": "اعمال الكهرباء والميكانيك",
+      "parentCategory": "مقاولات الكهرباء والميكانيك",
+      "classification": "كهرباء وميكانيك",
+      "city": "مسقط",
+      "governorate": "مسقط",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "27/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-27",
+      "documentPrice": null,
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102544&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=42705a2087b2c07655ff819e15aec3b14e71a1ece0d75bc6b9509721166c92b0",
+      "buyer": "",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
+      "originLabel": "تندرز عُمان",
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "المتحف الوطني"
+    },
+    {
       "id": "1430949",
       "number": "2026/144/و إ ت ع/م ع ش إ م-69",
       "title": "اعادة تهيئة مصلى الرجال بمبنى ديوان عام الوزارة",
@@ -4108,7 +4151,31 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الإسكان والتخطيط العمراني"
+      "entity": "وزارة الإسكان والتخطيط العمراني",
+      "carried": true
+    },
+    {
+      "id": "1457936",
+      "number": "",
+      "title": "اعمال الصيانة بدائرة التنمية الزراعية والحيوانية وموارد المياه بولاية هيماء",
+      "category": "التشطيب والصيانة",
+      "parentCategory": "انشاءات الابنية",
+      "classification": "إنشاءات عامة",
+      "city": "مسقط",
+      "governorate": "الوسطى",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "27/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-27",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1457936",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": []
     },
     {
       "id": "1456283",
@@ -4159,6 +4226,33 @@
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
       "grades": []
+    },
+    {
+      "id": "1457968",
+      "number": "2026/192/ب ظ/ م ر -84",
+      "title": "تطوير اطلالة طاقة",
+      "category": "الانشاءات",
+      "parentCategory": "انشاءات الابنية",
+      "classification": "إنشاءات عامة",
+      "city": "ظفار",
+      "governorate": "ظفار",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "28/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-28",
+      "documentPrice": null,
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102620&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=4abfa6556f55e9ced7ae6bcc4a6f1a5059e08043856009fc2034f848bc9c6ae5",
+      "buyer": "",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
+      "originLabel": "تندرز عُمان",
+      "grades": [
+        "الثانية",
+        "الثالثة"
+      ],
+      "entity": "بلديه ظفار"
     },
     {
       "id": "1437650",
@@ -4264,6 +4358,32 @@
       "grades": []
     },
     {
+      "id": "1457925",
+      "number": "2026/961/و ت ت/ م ر -176",
+      "title": "استكمال الاعمال المتبقية من المناقصة الخاصة اعمال الترميمات والاحلال الجزئي المقترحة بمدرسة جيلوب بولاية طاقة محافظة ظفار",
+      "category": "الانشاءات",
+      "parentCategory": "انشاءات الابنية",
+      "classification": "إنشاءات عامة",
+      "city": "مسقط",
+      "governorate": "ظفار",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "29/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-29",
+      "documentPrice": null,
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102448&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=ae2a582d61cd43b5b5391d2ae23eeb203ecd879baf1bd1570bbf287f6fd67256",
+      "buyer": "",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
+      "originLabel": "تندرز عُمان",
+      "grades": [
+        "الثانية"
+      ],
+      "entity": "وزارة التعليم"
+    },
+    {
       "id": "1323497",
       "number": "2026/630/و ت ت/ م ر -128 - اعادة طرح - 1",
       "title": "اضافة 7 فصول دراسية وغرفتي معلمين ومختبر فيزياء ومرافق اخرى بمدرسة صالح بن المتوكل بولاية سمائل",
@@ -4288,7 +4408,8 @@
         "الأولى",
         "الثانية"
       ],
-      "entity": "وزارة التعليم"
+      "entity": "وزارة التعليم",
+      "carried": true
     },
     {
       "id": "1427566",
@@ -4320,7 +4441,7 @@
     },
     {
       "id": "1448842",
-      "number": "2026/939/و ت ت/ م ر -173",
+      "number": "",
       "title": "اعمال اضافات بمدرسة بساتين المعرفة وبولاية السيب",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -4334,16 +4455,12 @@
       "publishedIso": "2026-12-01",
       "deadlineIso": "2026-12-29",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102210&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=4d6444b8ab848e89f991003be9dab77c242bcb795d280e2b3e342525ec8cb340",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1448842",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثانية",
-        "الثالثة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1340465",
@@ -4500,7 +4617,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة التعليم"
+      "entity": "وزارة التعليم",
+      "carried": true
     },
     {
       "id": "1447149",
@@ -4549,6 +4667,36 @@
       "deadlineIso": "2026-12-30",
       "documentPrice": null,
       "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102434&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=9cc99f76d9504851ec04624e19985fea89cede922fca43b598b0bad6517a5ee2",
+      "buyer": "",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
+      "originLabel": "تندرز عُمان",
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "وزارة الصحة"
+    },
+    {
+      "id": "1457948",
+      "number": "2026/4971/و ص/ا م م-21",
+      "title": "توريد قطع غيار استهلاكية لاجهزة التكييف والتبريد لمستشفى السويق",
+      "category": "التكييف، التبريد، التهوية، والمداخن",
+      "parentCategory": "مقاولات الكهرباء والميكانيك",
+      "classification": "كهرباء وميكانيك",
+      "city": "مسقط",
+      "governorate": "شمال الباطنة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "30/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-30",
+      "documentPrice": null,
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102138&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=88e698ae39759f56259f571408b7a6e22e1675e01f429107e7828397aa44a9fa",
       "buyer": "",
       "source": "esnad",
       "sourceLabel": "إسناد",
@@ -4727,6 +4875,36 @@
         "الرابعة"
       ],
       "entity": "وزارة الصحة"
+    },
+    {
+      "id": "1457933",
+      "number": "2026/65/و ا/د م-60",
+      "title": "صيانة المصاعد الكهربائية",
+      "category": "اعمال الكهرباء والميكانيك",
+      "parentCategory": "مقاولات الكهرباء والميكانيك",
+      "classification": "كهرباء وميكانيك",
+      "city": "مسقط",
+      "governorate": "غير محددة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "31/12/2026",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2026-12-31",
+      "documentPrice": null,
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102541&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=e26ba21c3b26f423115c6615e31d9c7eea66e644c5f6bef12f4d4e2bca99f056",
+      "buyer": "",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
+      "originLabel": "تندرز عُمان",
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "وزارة الاقتصاد"
     },
     {
       "id": "1456416",
@@ -5404,6 +5582,36 @@
       "entity": "وزارة الصحة"
     },
     {
+      "id": "1457965",
+      "number": "2026/147/ش ت ن ع/ق م ش-114",
+      "title": "توريد وتركيب نظام طاقة شمسية",
+      "category": "توليد الطاقة والطاقة المتجددة",
+      "parentCategory": "مقاولات الكهرباء والميكانيك",
+      "classification": "كهرباء وميكانيك",
+      "city": "إبراء",
+      "governorate": "شمال الشرقية",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "08/12/2026",
+      "deadline": "26/01/2027",
+      "publishedIso": "2026-12-08",
+      "deadlineIso": "2027-01-26",
+      "documentPrice": null,
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102621&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=8265b4fce6c9656509d46b49f51fa9b80bc44a13d18844667c86f6fb329c47a0",
+      "buyer": "",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
+      "originLabel": "تندرز عُمان",
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "شركة تنمية نخيل عمان"
+    },
+    {
       "id": "1276930",
       "number": "",
       "title": "تصميم وانشاء وتمويل وتشغيل ونقل ملكية لطريق الشاحنات بمحافظتي البريمي والظاهرة",
@@ -5447,7 +5655,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1448516",
