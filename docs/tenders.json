@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-08T20:42:02.578Z",
+  "syncedAt": "2026-12-09T06:03:20.344Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -10,67 +10,37 @@
     "دراسات واستشارات"
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
-  "totalAvailable": 369,
-  "fetched": 344,
+  "totalAvailable": 349,
+  "fetched": 327,
   "coverage": [
     {
       "label": "إنشاءات عامة",
       "fetched": 100,
-      "available": 143
+      "available": 140
     },
     {
       "label": "طرق وجسور وأنفاق",
-      "fetched": 17,
-      "available": 17
+      "fetched": 16,
+      "available": 16
     },
     {
       "label": "مياه وصرف صحي",
-      "fetched": 52,
-      "available": 52
+      "fetched": 50,
+      "available": 50
     },
     {
       "label": "كهرباء وميكانيك",
-      "fetched": 100,
-      "available": 105
+      "fetched": 99,
+      "available": 99
     },
     {
       "label": "دراسات واستشارات",
-      "fetched": 52,
-      "available": 52
+      "fetched": 44,
+      "available": 44
     }
   ],
-  "count": 216,
+  "count": 208,
   "tenders": [
-    {
-      "id": "1440827",
-      "number": "2022/265/ش ا ع/محاجر-16",
-      "title": "بطاريات",
-      "category": "توليد الطاقة والطاقة المتجددة",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "25/11/2026",
-      "deadline": "09/12/2026",
-      "publishedIso": "2026-11-25",
-      "deadlineIso": "2026-12-09",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=23403&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=d50209a740abe4a21092c45ee1a977fc7aeb5708025a874d5a76fc3777337102",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "شركة اسمنت عمان ش.م.ع.ع"
-    },
     {
       "id": "1456429",
       "number": "",
@@ -92,37 +62,7 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
-    },
-    {
-      "id": "1418915",
-      "number": "2026/4653/و ص/م ع م خ م-149",
-      "title": "توريد قطع غيار اجهزة تكييف الهواء بالمديرية العامة لمستشفى خولة",
-      "category": "التكييف، التبريد، التهوية، والمداخن",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "07/11/2026",
-      "deadline": "09/12/2026",
-      "publishedIso": "2026-11-07",
-      "deadlineIso": "2026-12-09",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=100154&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=7aba65d75e7407420b0083044a8e5b697cd99c383672bb6c13d563e3bc8724c5",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة",
+      "grades": [],
       "carried": true
     },
     {
@@ -153,7 +93,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "جامعة التقنية والعلوم التطبيقية"
+      "entity": "جامعة التقنية والعلوم التطبيقية",
+      "carried": true
     },
     {
       "id": "1434510",
@@ -183,145 +124,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "الشركة العمانية لإدارة التنمية السياحية"
-    },
-    {
-      "id": "1449068",
-      "number": "",
-      "title": "AI-Assisted Research and Development of Generic Investment Expenditure Breakdowns – Geneva – EMPINVEST - STRENGTHEN 3 Project",
-      "category": "دراسات واستشارات عامة",
-      "parentCategory": "الدراسات والاستشارات",
-      "classification": "دراسات واستشارات",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "01/12/2026",
-      "deadline": "09/12/2026",
-      "publishedIso": "2026-12-01",
-      "deadlineIso": "2026-12-09",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1449068",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": []
-    },
-    {
-      "id": "1453351",
-      "number": "",
-      "title": "Cable Conductor Forecasted",
-      "category": "اعمال الكهرباء والميكانيك",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "05/12/2026",
-      "deadline": "09/12/2026",
-      "publishedIso": "2026-12-05",
-      "deadlineIso": "2026-12-09",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1453351",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": []
-    },
-    {
-      "id": "1373652",
-      "number": "",
-      "title": "Chemical Tank Inspection in CETRP and RO",
-      "category": "محطات تنقية ومعالجة المياه والصرف الصحي",
-      "parentCategory": "المياه والصرف الصحي",
-      "classification": "مياه وصرف صحي",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "اعادة طرح",
-      "type": "مناقصة",
-      "publishedOn": "23/11/2026",
-      "deadline": "09/12/2026",
-      "publishedIso": "2026-11-23",
-      "deadlineIso": "2026-12-09",
-      "documentPrice": null,
-      "url": "https://tawreed.oq.com/",
-      "buyer": "",
-      "source": "portal",
-      "sourceLabel": "منصة توريد",
-      "originLabel": "منصة توريد",
-      "grades": []
-    },
-    {
-      "id": "1434729",
-      "number": "",
-      "title": "Market Intelligence Services",
-      "category": "دراسات واستشارات عامة",
-      "parentCategory": "الدراسات والاستشارات",
-      "classification": "دراسات واستشارات",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "21/11/2026",
-      "deadline": "09/12/2026",
-      "publishedIso": "2026-11-21",
-      "deadlineIso": "2026-12-09",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1434729",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": []
-    },
-    {
-      "id": "1448879",
-      "number": "",
-      "title": "Replacement of the Ceramic Filters at Amerat HCWTF",
-      "category": "محطات تنقية ومعالجة المياه والصرف الصحي",
-      "parentCategory": "المياه والصرف الصحي",
-      "classification": "مياه وصرف صحي",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "21/11/2026",
-      "deadline": "09/12/2026",
-      "publishedIso": "2026-11-21",
-      "deadlineIso": "2026-12-09",
-      "documentPrice": null,
-      "url": "https://tawreed.oq.com/",
-      "buyer": "",
-      "source": "portal",
-      "sourceLabel": "منصة توريد",
-      "originLabel": "منصة توريد",
-      "grades": []
-    },
-    {
-      "id": "1434660",
-      "number": "",
-      "title": "Sustainable Educational Programs",
-      "category": "المشاريع الميدانية المجتمعية",
-      "parentCategory": "الدراسات والاستشارات",
-      "classification": "دراسات واستشارات",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "21/11/2026",
-      "deadline": "09/12/2026",
-      "publishedIso": "2026-11-21",
-      "deadlineIso": "2026-12-09",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1434660",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": []
+      "entity": "الشركة العمانية لإدارة التنمية السياحية",
+      "carried": true
     },
     {
       "id": "1313241",
@@ -909,8 +713,7 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
+      "grades": []
     },
     {
       "id": "1412836",
@@ -1333,8 +1136,7 @@
       "grades": [
         "الرابعة"
       ],
-      "entity": "مكتب محافظ الظاهرة",
-      "carried": true
+      "entity": "مكتب محافظ الظاهرة"
     },
     {
       "id": "1427682",
@@ -1618,7 +1420,7 @@
     },
     {
       "id": "1360913",
-      "number": "",
+      "number": "2026/38/م م ب/ م ر -38 - اعادة طرح - 1",
       "title": "نقل كمية 80000 الف جالون مياه يومياً من محطات الصرف الصحي لري مواقع التشجير على الشوارع العامة التي يتم ريها يدويا بولاية البريمي لعام 2027م",
       "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
       "parentCategory": "المياه والصرف الصحي",
@@ -1632,12 +1434,19 @@
       "publishedIso": "2026-11-30",
       "deadlineIso": "2026-12-14",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1360913",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102205&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=f9596b56d07511ee5e3e2398e387b7209b955b3d918746768f878718dd2364aa",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "مكتب محافظ البريمي"
     },
     {
       "id": "1456340",
@@ -2725,8 +2534,7 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
+      "grades": []
     },
     {
       "id": "1426986",
@@ -3559,8 +3367,7 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
+      "grades": []
     },
     {
       "id": "1458011",
@@ -4441,7 +4248,7 @@
     },
     {
       "id": "1448842",
-      "number": "",
+      "number": "2026/939/و ت ت/ م ر -173",
       "title": "اعمال اضافات بمدرسة بساتين المعرفة وبولاية السيب",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -4455,12 +4262,16 @@
       "publishedIso": "2026-12-01",
       "deadlineIso": "2026-12-29",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1448842",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102210&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=4d6444b8ab848e89f991003be9dab77c242bcb795d280e2b3e342525ec8cb340",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الثانية",
+        "الثالثة"
+      ],
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1340465",
@@ -5655,8 +5466,7 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
+      "grades": []
     },
     {
       "id": "1448516",
