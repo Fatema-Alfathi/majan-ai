@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-09T21:17:01.541Z",
+  "syncedAt": "2026-12-10T09:58:46.465Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -10,8 +10,8 @@
     "دراسات واستشارات"
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
-  "totalAvailable": 379,
-  "fetched": 360,
+  "totalAvailable": 382,
+  "fetched": 361,
   "coverage": [
     {
       "label": "إنشاءات عامة",
@@ -25,8 +25,8 @@
     },
     {
       "label": "مياه وصرف صحي",
-      "fetched": 57,
-      "available": 57
+      "fetched": 59,
+      "available": 59
     },
     {
       "label": "كهرباء وميكانيك",
@@ -35,11 +35,11 @@
     },
     {
       "label": "دراسات واستشارات",
-      "fetched": 44,
-      "available": 44
+      "fetched": 45,
+      "available": 45
     }
   ],
-  "count": 229,
+  "count": 231,
   "tenders": [
     {
       "id": "1313241",
@@ -939,10 +939,10 @@
       "publishedIso": "2026-11-21",
       "deadlineIso": "2026-12-14",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1434443",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101914&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=ea61bae343cc91c44e2c9f0ec4018e2458e48742e3d04e1b38ba0b40efe082e5",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
       "grades": [
         "الرابعة"
@@ -1116,7 +1116,7 @@
     },
     {
       "id": "1453241",
-      "number": "",
+      "number": "2026/809/و ز ث س م/ م ر -60",
       "title": "توريد وتركيب واستبدال اغطية المخازن المؤقتة الخيام لدائرة الامن الغذائي بمحافظة شمال الباطنة",
       "category": "انشاءات معدنية",
       "parentCategory": "انشاءات الابنية",
@@ -1130,12 +1130,19 @@
       "publishedIso": "2026-12-03",
       "deadlineIso": "2026-12-14",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1453241",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102246&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=43b48141f057b2c2c10fdaf4e857d918107aa525908c0a26f8538f593d249cf5",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه"
     },
     {
       "id": "1439431",
@@ -2737,7 +2744,7 @@
     },
     {
       "id": "1456317",
-      "number": "2026/4958/و ص/م ع خ ص ج ب م-212",
+      "number": "",
       "title": "اعمال الصبغ بمركز المصنعة الصحي",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -2751,16 +2758,12 @@
       "publishedIso": "2026-12-07",
       "deadlineIso": "2026-12-21",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102518&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=795f3ac294395e6046f0542fb14d797d3b1ca9cff061a6cc9e86552c51c6f203",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1456317",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1456323",
@@ -5186,6 +5189,29 @@
       "entity": "وزارة الصحة"
     },
     {
+      "id": "1460687",
+      "number": "",
+      "title": "نقل وتفريغ المياه من محطتي تعبئة صهاريج المياه بمويلح ولاية صحار والصحمي بولاية صحم الى خزانات شبكة المياه بقرية كييات بولاية صحار بمحافظة شمال الباطنة",
+      "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
+      "parentCategory": "المياه والصرف الصحي",
+      "classification": "مياه وصرف صحي",
+      "city": "مسقط",
+      "governorate": "شمال الباطنة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "10/12/2026",
+      "deadline": "04/01/2027",
+      "publishedIso": "2026-12-10",
+      "deadlineIso": "2027-01-04",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1460687",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": []
+    },
+    {
       "id": "1436422",
       "number": "",
       "title": "Construction of 33kv OHL Tapping from Al Hajir PSS to Exsiting 33kv Ohl at Wadi Tayeen Area at Al Sharqiyah North",
@@ -5624,6 +5650,29 @@
       "entity": "وزارة الصحة"
     },
     {
+      "id": "1460692",
+      "number": "",
+      "title": "تقديم خدمات التدقيق المستقل للمياه غير المدرة للايرادات ومراجعة خدمة العملاء SCRC لشركة نماء لخدمات المياه",
+      "category": "دراسات واستشارات عامة",
+      "parentCategory": "الدراسات والاستشارات",
+      "classification": "دراسات واستشارات",
+      "city": "مسقط",
+      "governorate": "غير محددة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "10/12/2026",
+      "deadline": "11/01/2027",
+      "publishedIso": "2026-12-10",
+      "deadlineIso": "2027-01-11",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1460692",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": []
+    },
+    {
       "id": "1453236",
       "number": "2026/808/و ز ث س م/ م ر -59",
       "title": "تأهيل وصيانة مبنى دائرة الثروة الزراعية والسمكية وموارد المياه بخصب بمحافظة مسندم",
@@ -5923,13 +5972,13 @@
     },
     {
       "id": "1457965",
-      "number": "2026/147/ش ت ن ع/ق م ش-114",
+      "number": "",
       "title": "توريد وتركيب نظام طاقة شمسية",
       "category": "توليد الطاقة والطاقة المتجددة",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
       "classification": "كهرباء وميكانيك",
-      "city": "إبراء",
-      "governorate": "شمال الشرقية",
+      "city": "مسقط",
+      "governorate": "غير محددة",
       "status": "جديد",
       "type": "مناقصة",
       "publishedOn": "08/12/2026",
@@ -5937,19 +5986,12 @@
       "publishedIso": "2026-12-08",
       "deadlineIso": "2027-01-26",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102621&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=8265b4fce6c9656509d46b49f51fa9b80bc44a13d18844667c86f6fb329c47a0",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1457965",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "شركة تنمية نخيل عمان"
+      "grades": []
     },
     {
       "id": "1276930",
