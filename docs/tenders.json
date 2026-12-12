@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-11T21:08:22.523Z",
+  "syncedAt": "2026-12-12T11:21:52.018Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -10,13 +10,13 @@
     "دراسات واستشارات"
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
-  "totalAvailable": 396,
-  "fetched": 363,
+  "totalAvailable": 391,
+  "fetched": 361,
   "coverage": [
     {
       "label": "إنشاءات عامة",
       "fetched": 100,
-      "available": 152
+      "available": 151
     },
     {
       "label": "طرق وجسور وأنفاق",
@@ -25,13 +25,13 @@
     },
     {
       "label": "مياه وصرف صحي",
-      "fetched": 59,
-      "available": 59
+      "fetched": 58,
+      "available": 58
     },
     {
       "label": "كهرباء وميكانيك",
       "fetched": 100,
-      "available": 118
+      "available": 115
     },
     {
       "label": "دراسات واستشارات",
@@ -124,7 +124,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1432449",
@@ -519,8 +520,7 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
+      "grades": []
     },
     {
       "id": "1434387",
@@ -1648,7 +1648,7 @@
     },
     {
       "id": "1439421",
-      "number": "2026/4854/و ص/ا م م-18",
+      "number": "",
       "title": "توريد وتركيب تظليل رملي لزجاج مكاتب مستشفى السويق",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -1662,19 +1662,12 @@
       "publishedIso": "2026-11-24",
       "deadlineIso": "2026-12-16",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102079&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=e37ccfd6817e0479a23c6a975bf12ee4fab8cc332752912663521322ea6b6a15",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1439421",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1411625",
@@ -3503,7 +3496,7 @@
     },
     {
       "id": "1462332",
-      "number": "",
+      "number": "2026/966/و ت ت/م ع م م-54",
       "title": "اعمال صيانة جزئية بمدرسة ابو تمام - ولاية السيب",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -3517,12 +3510,15 @@
       "publishedIso": "2026-12-11",
       "deadlineIso": "2026-12-24",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1462332",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102605&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=8c6b01612dbb161ed533a670df74f6eb0453e031e1e099f8f24e3f50b515d336",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الرابعة"
+      ],
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1462331",
@@ -3598,7 +3594,7 @@
     },
     {
       "id": "1462330",
-      "number": "",
+      "number": "2026/964/و ت ت/م ع م م-52",
       "title": "اعمال صيانة جزئية بمدرسة مصعب بن الزبير - ولاية السيب",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -3612,12 +3608,15 @@
       "publishedIso": "2026-12-11",
       "deadlineIso": "2026-12-24",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1462330",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102579&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=52ff4a02aa4b30c85b45473b9d6c4acf3d6c5a44d08483235cc14ca8b8e893f5",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الرابعة"
+      ],
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1448867",
