@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-16T01:26:53.535Z",
+  "syncedAt": "2026-12-16T12:43:44.637Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -140,10 +140,10 @@
       "publishedIso": "2026-11-18",
       "deadlineIso": "2026-12-16",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1263821",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101552&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=91c7e86909deac325c4bea131a86d5796616c1a31fa1df678650cc944fcee6cc",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
       "grades": [
         "الأولى",
@@ -3554,7 +3554,7 @@
     },
     {
       "id": "1404977",
-      "number": "2026/4442/و ص/م ع م س م -467- اعادة طرح - 1",
+      "number": "2026/5067/و ص/م ع م س م-528",
       "title": "توريد مواد غير الطبية للمستشفى السلطاني",
       "category": "التكييف، التبريد، التهوية، والمداخن",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -3568,7 +3568,7 @@
       "publishedIso": "2026-12-12",
       "deadlineIso": "2026-12-28",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102742&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=771486bc78cfbbdb65c4203f5eb2f5cc916f6873b7f4a7f23722cc1069949b11",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=100929&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=a5d9ddb694555148098d5e728b652a40f5921299a27038310ed23ccc1fe144b1",
       "buyer": "",
       "source": "esnad",
       "sourceLabel": "إسناد",
@@ -4293,7 +4293,7 @@
     },
     {
       "id": "1398162",
-      "number": "2026/835/و ت ت/م ع م ج ب -16- اعادة طرح - 1",
+      "number": "",
       "title": "اعمال صيانة 45 مصعد بمدارس محافظة جنوب الباطنة ومبنى مديرية التعليم بالمحافظة لمدة سنة - 2027",
       "category": "المصاعد والسلالم الكهربائية",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -4307,17 +4307,12 @@
       "publishedIso": "2026-12-14",
       "deadlineIso": "2026-12-30",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102688&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=f536c240a069f73d5804decd7b57ac2a9b14e117941b5e0d71ed2e97ba7dd18e",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1398162",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1464158",
@@ -6152,7 +6147,7 @@
     },
     {
       "id": "1468023",
-      "number": "",
+      "number": "2026/42/م م د/ب د-19",
       "title": "الخدمات الاستشارية لتطوير ممشى قرية سرور بولاية سمائل",
       "category": "انشاء طرق، جسور، وانفاق",
       "parentCategory": "الطرق والجسور والانفاق",
@@ -6166,12 +6161,16 @@
       "publishedIso": "2026-12-15",
       "deadlineIso": "2027-01-25",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1468023",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102884&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=02cf4121a08f78ea28460bf2b6ef6d78575efc86b9f0ec32b3a4d0d507c0335b",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الثانية",
+        "الثالثة"
+      ],
+      "entity": "مكتب محافظ الداخلية"
     },
     {
       "id": "1468030",
@@ -6198,7 +6197,7 @@
     },
     {
       "id": "1468014",
-      "number": "",
+      "number": "2026/41/م م د/ب د-18",
       "title": "تقديم الخدمات الاستشارية لتطوير اطلالة الحمراء بولاية الحمراء",
       "category": "الانشطة المعمارية والهندسية والخدمات الاستشارية",
       "parentCategory": "الدراسات والاستشارات",
@@ -6212,12 +6211,16 @@
       "publishedIso": "2026-12-15",
       "deadlineIso": "2027-01-25",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1468014",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102873&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=ea0e7f389930275b09fbcefe0d2e1e780efaa810ca1ef69cebb1518177f1b090",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الأولى",
+        "الثانية"
+      ],
+      "entity": "مكتب محافظ الداخلية"
     },
     {
       "id": "1468020",
