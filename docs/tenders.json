@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-17T02:39:09.604Z",
+  "syncedAt": "2026-12-17T10:06:42.892Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -3946,7 +3946,7 @@
     },
     {
       "id": "1398162",
-      "number": "",
+      "number": "2026/835/و ت ت/م ع م ج ب -16- اعادة طرح - 1",
       "title": "اعمال صيانة 45 مصعد بمدارس محافظة جنوب الباطنة ومبنى مديرية التعليم بالمحافظة لمدة سنة - 2027",
       "category": "المصاعد والسلالم الكهربائية",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -3960,12 +3960,17 @@
       "publishedIso": "2026-12-14",
       "deadlineIso": "2026-12-30",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1398162",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102688&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=f536c240a069f73d5804decd7b57ac2a9b14e117941b5e0d71ed2e97ba7dd18e",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية"
+      ],
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1464158",
