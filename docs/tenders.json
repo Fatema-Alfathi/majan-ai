@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-17T10:06:42.892Z",
+  "syncedAt": "2026-12-17T16:50:08.835Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -1119,7 +1119,7 @@
     },
     {
       "id": "1457974",
-      "number": "2026/195/ب ظ/ م ر -87",
+      "number": "",
       "title": "انشاء متنفس في ميتان بولاية المزيونة",
       "category": "الانشاءات",
       "parentCategory": "انشاءات الابنية",
@@ -1133,15 +1133,12 @@
       "publishedIso": "2026-12-08",
       "deadlineIso": "2026-12-21",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102625&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=969e7a5cb3693c2aa2157e66b3c5223f54da762391a0d0ef9eefa23189489fff",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1457974",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الرابعة"
-      ],
-      "entity": "بلديه ظفار"
+      "grades": []
     },
     {
       "id": "1457972",
@@ -5968,7 +5965,7 @@
     },
     {
       "id": "1468030",
-      "number": "",
+      "number": "2026/47/م م د/ م ر -22",
       "title": "تصميم وتنفيذ وصلات طرق بولاية نزوى",
       "category": "انشاء طرق، جسور، وانفاق",
       "parentCategory": "الطرق والجسور والانفاق",
@@ -5982,12 +5979,16 @@
       "publishedIso": "2026-12-15",
       "deadlineIso": "2027-01-25",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1468030",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103047&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=506d5562f53506ff2f5bfb745391df420acf23fcfc20447fce7335343003baff",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى"
+      ],
+      "entity": "مكتب محافظ الداخلية"
     },
     {
       "id": "1468014",
