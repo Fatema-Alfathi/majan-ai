@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-18T19:08:50.731Z",
+  "syncedAt": "2026-12-18T23:00:56.275Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -11,7 +11,7 @@
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
   "totalAvailable": 378,
-  "fetched": 355,
+  "fetched": 353,
   "coverage": [
     {
       "label": "إنشاءات عامة",
@@ -39,56 +39,8 @@
       "available": 46
     }
   ],
-  "count": 231,
+  "count": 229,
   "tenders": [
-    {
-      "id": "1444624",
-      "number": "",
-      "title": "توريد وتركيب تجهيزات وانظمة الحريق والسلامة في مبنى التدريب بمجمع نزوى الصحي",
-      "category": "انظمة مكافحة الحريق",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "الداخلية",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "29/11/2026",
-      "deadline": "18/12/2026",
-      "publishedIso": "2026-11-29",
-      "deadlineIso": "2026-12-18",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1444624",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
-    },
-    {
-      "id": "1420216",
-      "number": "",
-      "title": "توريد وتركيب نظام الطاقة الشمسية لملاجئ OBB",
-      "category": "البويلرات، التدفئة، والسخانات الشمسية",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "08/11/2026",
-      "deadline": "18/12/2026",
-      "publishedIso": "2026-11-08",
-      "deadlineIso": "2026-12-18",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1420216",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
-    },
     {
       "id": "1426983",
       "number": "",
