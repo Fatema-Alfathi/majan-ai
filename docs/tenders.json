@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-18T06:52:11.677Z",
+  "syncedAt": "2026-12-18T14:06:26.320Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -1531,7 +1531,7 @@
     },
     {
       "id": "1467794",
-      "number": "",
+      "number": "2026/203/ب ظ/خ م ص م-114",
       "title": "توريد وتركيب سواري اعلام في ولاية سدح",
       "category": "اشغال عامة",
       "parentCategory": "انشاءات الابنية",
@@ -1545,16 +1545,23 @@
       "publishedIso": "2026-12-15",
       "deadlineIso": "2026-12-22",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1467794",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102896&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=381ea7c493c61560fec9898ed93acbcf2852d7669f7c89bd1c0e5d204dee7a17",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "بلديه ظفار"
     },
     {
       "id": "1467792",
-      "number": "2026/202/ب ظ/خ م ص م-113",
+      "number": "",
       "title": "توريد وتركيب سواري اعلام في ولاية مرباط",
       "category": "اشغال عامة",
       "parentCategory": "انشاءات الابنية",
@@ -1568,19 +1575,12 @@
       "publishedIso": "2026-12-15",
       "deadlineIso": "2026-12-22",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102895&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=82caaae488e31f414cb61f6523da5a9be941b2851a7d1d5d25aacfff5957f354",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1467792",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "بلديه ظفار"
+      "grades": []
     },
     {
       "id": "1457970",
@@ -2318,7 +2318,7 @@
     },
     {
       "id": "1429923",
-      "number": "2026/903/و ت ت/م ع م ج ش -20- اعادة طرح - 1",
+      "number": "",
       "title": "صيانة جزئية لبعض المدارس التابعة للمديرية العامة للتعليم بمحافظة جنوب الشرقية - الحزمة الاولى",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -2332,15 +2332,12 @@
       "publishedIso": "2026-12-12",
       "deadlineIso": "2026-12-24",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102573&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=38c0c9c75a303c8cbeb9a4a131381a178fedd5aa00a751fcd6fa693cb8ed1962",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1429923",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الرابعة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1462335",
@@ -3860,7 +3857,7 @@
     },
     {
       "id": "1448457",
-      "number": "2026/4902/و ص/ م ر -483",
+      "number": "",
       "title": "توريد وتركيب وحدات مناولة الهواء ونظام تدوير المياه الباردة بمعدات وحدة التعقيم المركزي بمستشفى صحار بمحافظة شمال الباطنة",
       "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
       "parentCategory": "المياه والصرف الصحي",
@@ -3874,19 +3871,12 @@
       "publishedIso": "2026-12-01",
       "deadlineIso": "2026-12-30",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=96851&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=69f9cf8de2bbd817825d4abf2923e431556f4bfa5b6bbbe4d1bb017e92ebdcc6",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1448457",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1322006",
