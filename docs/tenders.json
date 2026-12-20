@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-20T06:36:40.228Z",
+  "syncedAt": "2026-12-20T13:32:47.370Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -1932,7 +1932,7 @@
     },
     {
       "id": "1462332",
-      "number": "",
+      "number": "2026/966/و ت ت/م ع م م-54",
       "title": "اعمال صيانة جزئية بمدرسة ابو تمام - ولاية السيب",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -1946,12 +1946,15 @@
       "publishedIso": "2026-12-11",
       "deadlineIso": "2026-12-24",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1462332",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102605&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=8c6b01612dbb161ed533a670df74f6eb0453e031e1e099f8f24e3f50b515d336",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الرابعة"
+      ],
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1462331",
@@ -2027,7 +2030,7 @@
     },
     {
       "id": "1462330",
-      "number": "",
+      "number": "2026/964/و ت ت/م ع م م-52",
       "title": "اعمال صيانة جزئية بمدرسة مصعب بن الزبير - ولاية السيب",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -2041,12 +2044,15 @@
       "publishedIso": "2026-12-11",
       "deadlineIso": "2026-12-24",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1462330",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102579&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=52ff4a02aa4b30c85b45473b9d6c4acf3d6c5a44d08483235cc14ca8b8e893f5",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الرابعة"
+      ],
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1448867",
@@ -3694,7 +3700,7 @@
     },
     {
       "id": "1434412",
-      "number": "",
+      "number": "2026/4819/و ص/م ا ن م -61- اعادة طرح - 1",
       "title": "توريد المحرك الكهربائي لجهاز الحفر للاذن والانف والحنجرة مستشفى النهضة",
       "category": "المحركات الكهربائية، المولدات، والمحولات",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -3708,12 +3714,19 @@
       "publishedIso": "2026-12-05",
       "deadlineIso": "2026-12-30",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1434412",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102434&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=9cc99f76d9504851ec04624e19985fea89cede922fca43b598b0bad6517a5ee2",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "وزارة الصحة"
     },
     {
       "id": "1457948",
@@ -4819,7 +4832,7 @@
     },
     {
       "id": "1472481",
-      "number": "",
+      "number": "2026/997/و ت ت/ق م-527",
       "title": "توريد اجهزة تكييف من نوع الوحدات منفصلة شاملة الفك والتركيب والتشغيل والصيانة لمديرية التعليم بمحافظة مسندم",
       "category": "التكييف، التبريد، التهوية، والمداخن",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -4833,12 +4846,19 @@
       "publishedIso": "2026-12-17",
       "deadlineIso": "2027-01-05",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1472481",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=98448&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=666864b04bb9fd0ad9ce4bbcc63f432d1ba509ebd1d435e989f1777562b974ec",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1472448",
