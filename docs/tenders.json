@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-20T01:10:46.791Z",
+  "syncedAt": "2026-12-20T06:36:40.228Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -242,7 +242,7 @@
     },
     {
       "id": "1462738",
-      "number": "2018/3/ و س",
+      "number": "2026/197/ب ظ/ م ر -89",
       "title": "توريد وتركيب وتشغيل وصيانة دورات مياه متنقلة بمحافظة ظفار حسب الطلب",
       "category": "جاهز بريفاب",
       "parentCategory": "انشاءات الابنية",
@@ -256,18 +256,19 @@
       "publishedIso": "2026-12-10",
       "deadlineIso": "2026-12-20",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=3907&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=723d36aea48781ed028683fc073fdc027f330057943043685463ded59663102d",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102758&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=bfa88b35ec913032d9fe328be746b519005a4010d14e87d412a51b3ab4f06b4f",
       "buyer": "",
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
       "grades": [
+        "الممتازة",
         "الأولى",
         "الثانية",
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة السياحة",
+      "entity": "بلديه ظفار",
       "carried": true
     },
     {
@@ -1931,7 +1932,7 @@
     },
     {
       "id": "1462332",
-      "number": "2026/966/و ت ت/م ع م م-54",
+      "number": "",
       "title": "اعمال صيانة جزئية بمدرسة ابو تمام - ولاية السيب",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -1945,15 +1946,12 @@
       "publishedIso": "2026-12-11",
       "deadlineIso": "2026-12-24",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102605&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=8c6b01612dbb161ed533a670df74f6eb0453e031e1e099f8f24e3f50b515d336",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1462332",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الرابعة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1462331",
@@ -2029,7 +2027,7 @@
     },
     {
       "id": "1462330",
-      "number": "2026/964/و ت ت/م ع م م-52",
+      "number": "",
       "title": "اعمال صيانة جزئية بمدرسة مصعب بن الزبير - ولاية السيب",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -2043,15 +2041,12 @@
       "publishedIso": "2026-12-11",
       "deadlineIso": "2026-12-24",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102579&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=52ff4a02aa4b30c85b45473b9d6c4acf3d6c5a44d08483235cc14ca8b8e893f5",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1462330",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الرابعة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1448867",
@@ -2608,7 +2603,7 @@
     },
     {
       "id": "1456283",
-      "number": "",
+      "number": "2026/810/و ز ث س م/م ع ز س م ج ب-91",
       "title": "صيانة الانارة بميناء الصيد البحري في ولاية صحار",
       "category": "وحدات الانارة",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -2622,12 +2617,16 @@
       "publishedIso": "2026-12-07",
       "deadlineIso": "2026-12-27",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1456283",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102495&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=29f43c3ff366c3645eb8f8aeb0f22e34db8cd986a1389b687de4a98a07198169",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه"
     },
     {
       "id": "1369640",
@@ -3695,7 +3694,7 @@
     },
     {
       "id": "1434412",
-      "number": "2026/4819/و ص/م ا ن م -61- اعادة طرح - 1",
+      "number": "",
       "title": "توريد المحرك الكهربائي لجهاز الحفر للاذن والانف والحنجرة مستشفى النهضة",
       "category": "المحركات الكهربائية، المولدات، والمحولات",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -3709,19 +3708,12 @@
       "publishedIso": "2026-12-05",
       "deadlineIso": "2026-12-30",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102434&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=9cc99f76d9504851ec04624e19985fea89cede922fca43b598b0bad6517a5ee2",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1434412",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1457948",
@@ -4827,7 +4819,7 @@
     },
     {
       "id": "1472481",
-      "number": "2026/997/و ت ت/ق م-527",
+      "number": "",
       "title": "توريد اجهزة تكييف من نوع الوحدات منفصلة شاملة الفك والتركيب والتشغيل والصيانة لمديرية التعليم بمحافظة مسندم",
       "category": "التكييف، التبريد، التهوية، والمداخن",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -4841,19 +4833,12 @@
       "publishedIso": "2026-12-17",
       "deadlineIso": "2027-01-05",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=98448&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=666864b04bb9fd0ad9ce4bbcc63f432d1ba509ebd1d435e989f1777562b974ec",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1472481",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1472448",
@@ -5865,7 +5850,7 @@
     },
     {
       "id": "1459794",
-      "number": "",
+      "number": "2026/4979/و ص/ م ر -496",
       "title": "اعمال تعديلات بمحطة معالجة مياه الصرف الصحي في مستشفى ابراء بمحافظة شمال الشرقية",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -5879,12 +5864,18 @@
       "publishedIso": "2026-12-09",
       "deadlineIso": "2027-01-20",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1459794",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=98353&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=aa8bdcfc37d5260135d56fb6069f432fe1a3cc97553826702f6699c2e9c881d7",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة"
+      ],
+      "entity": "وزارة الصحة"
     },
     {
       "id": "1464151",
@@ -5970,7 +5961,7 @@
     },
     {
       "id": "1466439",
-      "number": "",
+      "number": "2026/159/و إ ت ع/ م ر -42",
       "title": "مدينة الثريا المرحلة الاولى حزمة الاعمال رقم 3 تنفيذ اعمال تنسيق الشوارع واعمال البستنة والتشجير",
       "category": "صيانة طرق، ارصفة واطاريف، اشغال عامة",
       "parentCategory": "الطرق والجسور والانفاق",
@@ -5984,12 +5975,16 @@
       "publishedIso": "2026-12-14",
       "deadlineIso": "2027-01-22",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1466439",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102522&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=d20a0127d95b5ee859f3295b04691d2c305e5e79ac44137b7add966503507d97",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى"
+      ],
+      "entity": "وزارة الإسكان والتخطيط العمراني"
     },
     {
       "id": "1466456",
