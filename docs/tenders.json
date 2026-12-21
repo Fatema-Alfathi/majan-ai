@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-20T22:37:34.031Z",
+  "syncedAt": "2026-12-21T02:19:29.415Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -10,13 +10,13 @@
     "دراسات واستشارات"
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
-  "totalAvailable": 402,
-  "fetched": 382,
+  "totalAvailable": 408,
+  "fetched": 386,
   "coverage": [
     {
       "label": "إنشاءات عامة",
       "fetched": 100,
-      "available": 153
+      "available": 155
     },
     {
       "label": "طرق وجسور وأنفاق",
@@ -31,15 +31,15 @@
     {
       "label": "كهرباء وميكانيك",
       "fetched": 100,
-      "available": 123
+      "available": 126
     },
     {
       "label": "دراسات واستشارات",
-      "fetched": 53,
-      "available": 53
+      "fetched": 54,
+      "available": 54
     }
   ],
-  "count": 252,
+  "count": 253,
   "tenders": [
     {
       "id": "1407859",
@@ -869,6 +869,29 @@
       "originLabel": "تندرز عُمان",
       "grades": [],
       "carried": true
+    },
+    {
+      "id": "1475318",
+      "number": "",
+      "title": "Engineering, Procurement, Construction, Testing and Commissioning of the Nucleus Breeding Centre - NBC - Al Jazer Shrimp Farm Project",
+      "category": "الانشاءات",
+      "parentCategory": "انشاءات الابنية",
+      "classification": "إنشاءات عامة",
+      "city": "ظفار",
+      "governorate": "ظفار",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "21/12/2026",
+      "deadline": "22/12/2026",
+      "publishedIso": "2026-12-21",
+      "deadlineIso": "2026-12-22",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1475318",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": []
     },
     {
       "id": "1448756",
@@ -1750,7 +1773,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة التجارة والصناعة"
+      "entity": "وزارة التجارة والصناعة",
+      "carried": true
     },
     {
       "id": "1429832",
@@ -3313,7 +3337,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1375035",
@@ -5248,7 +5273,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه"
+      "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه",
+      "carried": true
     },
     {
       "id": "1453239",
