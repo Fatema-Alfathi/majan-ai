@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-21T09:12:43.907Z",
+  "syncedAt": "2026-12-21T19:11:38.170Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -202,10 +202,10 @@
       "publishedIso": "2026-12-07",
       "deadlineIso": "2026-12-21",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1456321",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102527&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=bb5c1c054bfdf8ea2f3cdb457fa69fbbd5111a76b014464e2d80823a0a39dfe5",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
       "grades": [
         "الرابعة"
@@ -5809,7 +5809,7 @@
     },
     {
       "id": "1466456",
-      "number": "2021/9/هـ ت م/ م ر -3",
+      "number": "2026/150/و ن ت ت م/ م ر -24",
       "title": "الخدمات الاستشارية للبرنامج الوطني للفضاء 2027",
       "category": "دراسات واستشارات عامة",
       "parentCategory": "الدراسات والاستشارات",
@@ -5823,15 +5823,16 @@
       "publishedIso": "2026-12-14",
       "deadlineIso": "2027-01-24",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=14141&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=940245730eda6b69bb3cdfa7cd874322df1a0a146519c23dbb10158111629005",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102805&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=04ace1e5f083a4ff0b4813f539c3c5aa2ec3c550e6720e0e13ad32d122f2360d",
       "buyer": "",
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
       "grades": [
-        "الأولى"
+        "الأولى",
+        "الثانية"
       ],
-      "entity": "وزارة التقنية والاتصالات"
+      "entity": "وزارة النقل والاتصالات وتقنية المعلومات"
     },
     {
       "id": "1468026",
