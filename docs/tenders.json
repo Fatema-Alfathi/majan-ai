@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-22T09:09:55.490Z",
+  "syncedAt": "2026-12-22T17:01:00.225Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -2965,7 +2965,7 @@
     },
     {
       "id": "1466415",
-      "number": "",
+      "number": "2026/979/و ت ت/م ع م ج ب-18",
       "title": "صيانة مبنى مدرسة ام حبيبة سابقا في ولاية المصنعة بمحافظة جنوب الباطنة",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -2979,12 +2979,16 @@
       "publishedIso": "2026-12-14",
       "deadlineIso": "2026-12-30",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1466415",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102608&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=779f98925c622029276bf8da78363fa0160655d7fc978dcdbfcd0b98280c5798",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الثانية",
+        "الثالثة"
+      ],
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1429822",
@@ -4216,7 +4220,7 @@
     },
     {
       "id": "1476459",
-      "number": "",
+      "number": "2026/36/عُمران/ م ر -36",
       "title": "تقديم خدمات استشارية للاشراف على اعمال انشاء مبنى مواقف سيارات متعدد الطوابق ضمن مشروع الواجهة البحرية لميناء السلطان قابوس - بولاية مطرح",
       "category": "الانشاءات",
       "parentCategory": "انشاءات الابنية",
@@ -4230,16 +4234,19 @@
       "publishedIso": "2026-12-22",
       "deadlineIso": "2027-01-05",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1476459",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103196&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=82ce5e3bb37009203945a1770291e4b459a180882843e4239fbd18aa3cbcc17f",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة"
+      ],
+      "entity": "الشركة العمانية لإدارة التنمية السياحية"
     },
     {
       "id": "1472481",
-      "number": "",
+      "number": "2026/997/و ت ت/ق م-527",
       "title": "توريد اجهزة تكييف من نوع الوحدات منفصلة شاملة الفك والتركيب والتشغيل والصيانة لمديرية التعليم بمحافظة مسندم",
       "category": "التكييف، التبريد، التهوية، والمداخن",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -4253,12 +4260,19 @@
       "publishedIso": "2026-12-17",
       "deadlineIso": "2027-01-05",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1472481",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=98448&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=666864b04bb9fd0ad9ce4bbcc63f432d1ba509ebd1d435e989f1777562b974ec",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1472448",
@@ -4779,13 +4793,13 @@
     },
     {
       "id": "1297097",
-      "number": "",
+      "number": "2026/30/م م ج ب/ م ر -24 - اعادة طرح - 1",
       "title": "توريد وتركيب انارة بالطاقة الشمسية للممشى الصحي بولاية وادي المعاول بالجهة المعلنة",
       "category": "صيانة طرق، ارصفة واطاريف، اشغال عامة",
       "parentCategory": "الطرق والجسور والانفاق",
       "classification": "طرق وجسور وأنفاق",
-      "city": "مسقط",
-      "governorate": "غير محددة",
+      "city": "وادي المعاول",
+      "governorate": "جنوب الباطنة",
       "status": "اعادة طرح",
       "type": "مناقصة",
       "publishedOn": "11/12/2026",
@@ -4793,12 +4807,19 @@
       "publishedIso": "2026-12-11",
       "deadlineIso": "2027-01-07",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1297097",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102320&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=185b9d3c5c97867dc501a4d71430b564908823f69ab1c2b6109afe9dbecf87e4",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "مكتب محافظ جنوب الباطنة"
     },
     {
       "id": "1472449",
