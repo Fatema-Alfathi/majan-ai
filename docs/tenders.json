@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-22T01:39:25.495Z",
+  "syncedAt": "2026-12-22T09:09:55.490Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -2965,7 +2965,7 @@
     },
     {
       "id": "1466415",
-      "number": "2026/979/و ت ت/م ع م ج ب-18",
+      "number": "",
       "title": "صيانة مبنى مدرسة ام حبيبة سابقا في ولاية المصنعة بمحافظة جنوب الباطنة",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -2979,16 +2979,12 @@
       "publishedIso": "2026-12-14",
       "deadlineIso": "2026-12-30",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102608&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=779f98925c622029276bf8da78363fa0160655d7fc978dcdbfcd0b98280c5798",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1466415",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثانية",
-        "الثالثة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1429822",
@@ -4243,7 +4239,7 @@
     },
     {
       "id": "1472481",
-      "number": "2026/997/و ت ت/ق م-527",
+      "number": "",
       "title": "توريد اجهزة تكييف من نوع الوحدات منفصلة شاملة الفك والتركيب والتشغيل والصيانة لمديرية التعليم بمحافظة مسندم",
       "category": "التكييف، التبريد، التهوية، والمداخن",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -4257,19 +4253,12 @@
       "publishedIso": "2026-12-17",
       "deadlineIso": "2027-01-05",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=98448&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=666864b04bb9fd0ad9ce4bbcc63f432d1ba509ebd1d435e989f1777562b974ec",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1472481",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1472448",
