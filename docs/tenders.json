@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-23T02:35:56.096Z",
+  "syncedAt": "2026-12-23T10:17:33.354Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -11,7 +11,7 @@
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
   "totalAvailable": 424,
-  "fetched": 389,
+  "fetched": 388,
   "coverage": [
     {
       "label": "إنشاءات عامة",
@@ -1298,7 +1298,7 @@
     },
     {
       "id": "1476426",
-      "number": "2026/263/ه ب/ق م-191",
+      "number": "",
       "title": "توفير المياه لمبنى ادارة الوسطى",
       "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
       "parentCategory": "المياه والصرف الصحي",
@@ -1312,19 +1312,12 @@
       "publishedIso": "2026-12-21",
       "deadlineIso": "2026-12-28",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103168&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=dabb0440c0e476e71a08c8193e7821769325b309a34f5b9b20bc3682d7a5a1e4",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1476426",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "هيئة البيئة"
+      "grades": []
     },
     {
       "id": "1407845",
@@ -2231,7 +2224,7 @@
     },
     {
       "id": "1474372",
-      "number": "2026/833/و ز ث س م/م ع ش ا م م-61",
+      "number": "",
       "title": "الفحص الانشائي وتقييم السلامة الانشائية لمبنى دائرة الثروة الزراعية وموارد المياه بولاية ادم",
       "category": "الانشطة المعمارية والهندسية والخدمات الاستشارية",
       "parentCategory": "الدراسات والاستشارات",
@@ -2245,15 +2238,12 @@
       "publishedIso": "2026-12-20",
       "deadlineIso": "2026-12-30",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102784&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=f6746595c0d8732463a5a73b5b9d490e8ce6359c3d1eeb72f136deeb715bf5f3",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1474372",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الرابعة"
-      ],
-      "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه"
+      "grades": []
     },
     {
       "id": "1464158",
@@ -3852,7 +3842,7 @@
     },
     {
       "id": "1476459",
-      "number": "2026/36/عُمران/ م ر -36",
+      "number": "",
       "title": "تقديم خدمات استشارية للاشراف على اعمال انشاء مبنى مواقف سيارات متعدد الطوابق ضمن مشروع الواجهة البحرية لميناء السلطان قابوس - بولاية مطرح",
       "category": "الانشاءات",
       "parentCategory": "انشاءات الابنية",
@@ -3866,15 +3856,12 @@
       "publishedIso": "2026-12-22",
       "deadlineIso": "2027-01-05",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103196&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=82ce5e3bb37009203945a1770291e4b459a180882843e4239fbd18aa3cbcc17f",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1476459",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة"
-      ],
-      "entity": "الشركة العمانية لإدارة التنمية السياحية"
+      "grades": []
     },
     {
       "id": "1472481",
@@ -4195,7 +4182,7 @@
     },
     {
       "id": "1412836",
-      "number": "",
+      "number": "2026/183/م م/ م ك-146",
       "title": "توريد وتركيب اجهزة مانع الصدمات في محافظة مسقط - بسعر الوحدة",
       "category": "مستلزمات طرق",
       "parentCategory": "الطرق والجسور والانفاق",
@@ -4209,12 +4196,19 @@
       "publishedIso": "2026-12-22",
       "deadlineIso": "2027-01-06",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1412836",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103153&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=baa7885bfefe441f82c3258de3ca61574e883953c93adb30900bdb42bcfd7c39",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "بلدية مسقط"
     },
     {
       "id": "1443929",
@@ -4241,7 +4235,7 @@
     },
     {
       "id": "1476801",
-      "number": "",
+      "number": "2026/182/م م/ م ك-145",
       "title": "توريد وتركيب محطات شحن المركبات الكهربائية",
       "category": "توليد الطاقة والطاقة المتجددة",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -4255,12 +4249,19 @@
       "publishedIso": "2026-12-22",
       "deadlineIso": "2027-01-06",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1476801",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103190&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=7ccc78c91660e0426fa134394b8ea0bae9939d686fc92cf2d5f9b6f7b2ae6d1f",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "بلدية مسقط"
     },
     {
       "id": "1469645",
@@ -6350,7 +6351,7 @@
     },
     {
       "id": "1474366",
-      "number": "2026/5095/و ص/م ع خ ص ج ب-13",
+      "number": "",
       "title": "توريد وتركيب واختبار وتشغيل نظام البطاريات الاحتياطية بقدرة 20 كيلو فولت امبير في المراكز الصحية ببركاء والنسيم والمصنعة والسوادي",
       "category": "اعمال الكهرباء والميكانيك",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -6364,19 +6365,12 @@
       "publishedIso": "2026-12-20",
       "deadlineIso": "2027-01-31",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102911&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=a18bb2fbf73321b60ea62292867c1bcad8c496ec98bbb132a8a8465eeb144093",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1474366",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1478476",
