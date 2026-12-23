@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-23T17:32:24.666Z",
+  "syncedAt": "2026-12-23T23:11:01.017Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -10,13 +10,13 @@
     "دراسات واستشارات"
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
-  "totalAvailable": 431,
-  "fetched": 391,
+  "totalAvailable": 407,
+  "fetched": 387,
   "coverage": [
     {
       "label": "إنشاءات عامة",
       "fetched": 100,
-      "available": 159
+      "available": 147
     },
     {
       "label": "طرق وجسور وأنفاق",
@@ -25,208 +25,22 @@
     },
     {
       "label": "مياه وصرف صحي",
-      "fetched": 38,
-      "available": 38
+      "fetched": 35,
+      "available": 35
     },
     {
       "label": "كهرباء وميكانيك",
       "fetched": 100,
-      "available": 134
+      "available": 127
     },
     {
       "label": "دراسات واستشارات",
-      "fetched": 69,
-      "available": 69
+      "fetched": 67,
+      "available": 67
     }
   ],
-  "count": 266,
+  "count": 258,
   "tenders": [
-    {
-      "id": "1432397",
-      "number": "",
-      "title": "اعمال تعديلات بمجمع البريمي الصحي بمحافظة البريمي",
-      "category": "التشطيب والصيانة",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "مسقط",
-      "governorate": "البريمي",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "18/11/2026",
-      "deadline": "23/12/2026",
-      "publishedIso": "2026-11-18",
-      "deadlineIso": "2026-12-23",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1432397",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
-    },
-    {
-      "id": "1459808",
-      "number": "2026/65/ا ع ع /ق م-56",
-      "title": "الصيانة السنوية لاجهزة التكييف بمبنى النيابة العامة بمرتفعات المطار – بوشر العقد السنوي لمدة 24 شهرا - 2027م – 2028م",
-      "category": "التكييف، التبريد، التهوية، والمداخن",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "مسقط",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "09/12/2026",
-      "deadline": "23/12/2026",
-      "publishedIso": "2026-12-09",
-      "deadlineIso": "2026-12-23",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102596&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=b7cb67bce8c01ccc06112374ccb32c93b5b53046793af992ad700f61f0809fb4",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "الادعاء العام",
-      "carried": true
-    },
-    {
-      "id": "1380696",
-      "number": "2026/142/و م/د م -132- اعادة طرح - 1",
-      "title": "تجهيز مخزن داخل الوزارة",
-      "category": "التشطيب والصيانة",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "اعادة طرح",
-      "type": "مناقصة",
-      "publishedOn": "17/11/2026",
-      "deadline": "23/12/2026",
-      "publishedIso": "2026-11-17",
-      "deadlineIso": "2026-12-23",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101783&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=bddb95762ed9a95da1b5d239c3bd2909f2d4771a2938d87f6a0665d873cfbde6",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة المالية",
-      "carried": true
-    },
-    {
-      "id": "1467843",
-      "number": "2026/5050/و ص/م إ ر م-401",
-      "title": "توريد مضخة لبئر ارتوازي اضافي",
-      "category": "المضخات، الضواغط، الصنابير، والصمامات",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "الرستاق",
-      "governorate": "جنوب الباطنة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "15/12/2026",
-      "deadline": "23/12/2026",
-      "publishedIso": "2026-12-15",
-      "deadlineIso": "2026-12-23",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102823&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=b4e55fd1e6ea905f78e65104706b651d34591ea17bc8b25a9eb04aa105b3e0fa",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة",
-      "carried": true
-    },
-    {
-      "id": "1379452",
-      "number": "",
-      "title": "Misc Materials - Fire Protection",
-      "category": "انظمة مكافحة الحريق",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "اعادة طرح",
-      "type": "مناقصة",
-      "publishedOn": "14/12/2026",
-      "deadline": "23/12/2026",
-      "publishedIso": "2026-12-14",
-      "deadlineIso": "2026-12-23",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1379452",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
-    },
-    {
-      "id": "1462762",
-      "number": "",
-      "title": "Protective Equipment - Fire Fighter",
-      "category": "انظمة مكافحة الحريق",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "تمديد",
-      "type": "مناقصة",
-      "publishedOn": "16/12/2026",
-      "deadline": "23/12/2026",
-      "publishedIso": "2026-12-16",
-      "deadlineIso": "2026-12-23",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1462762",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
-    },
-    {
-      "id": "1453354",
-      "number": "",
-      "title": "Providing Maintenance and Services Work of Air-Conditioner Types - Split Unit and Window - for NEDC Office and Nedc Store at Al Buraimi for 2 Years",
-      "category": "التكييف، التبريد، التهوية، والمداخن",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "05/12/2026",
-      "deadline": "23/12/2026",
-      "publishedIso": "2026-12-05",
-      "deadlineIso": "2026-12-23",
-      "documentPrice": null,
-      "url": "https://distribution.nama.om/Tender",
-      "buyer": "",
-      "source": "portal",
-      "sourceLabel": "نماء لتوزيع الكهرباء",
-      "originLabel": "نماء لتوزيع الكهرباء",
-      "grades": [],
-      "carried": true
-    },
     {
       "id": "1432302",
       "number": "2026/18/ أوباز",
@@ -282,7 +96,8 @@
       "grades": [
         "الرابعة"
       ],
-      "entity": "وزارة التعليم"
+      "entity": "وزارة التعليم",
+      "carried": true
     },
     {
       "id": "1462331",
@@ -308,7 +123,8 @@
       "grades": [
         "الرابعة"
       ],
-      "entity": "وزارة التعليم"
+      "entity": "وزارة التعليم",
+      "carried": true
     },
     {
       "id": "1462334",
@@ -331,7 +147,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1462333",
@@ -354,7 +171,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1462330",
@@ -377,7 +195,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1448867",
@@ -406,29 +225,6 @@
       ],
       "entity": "الشركة العمانية لإدارة التنمية السياحية",
       "carried": true
-    },
-    {
-      "id": "1446564",
-      "number": "",
-      "title": "توريد وتركيب خطوط نقل المياه، مع تنفيذ الاعمال الميكانيكية والكهربائية والصحية MEP، لآبار الطوارئ في منطقة جوفا",
-      "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
-      "parentCategory": "المياه والصرف الصحي",
-      "classification": "مياه وصرف صحي",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "30/11/2026",
-      "deadline": "24/12/2026",
-      "publishedIso": "2026-11-30",
-      "deadlineIso": "2026-12-24",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1446564",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": []
     },
     {
       "id": "1450659",
@@ -462,29 +258,6 @@
       "carried": true
     },
     {
-      "id": "1181655",
-      "number": "",
-      "title": "توسيع محطة تحلية المياه وشبكة امدادات المياه في منطقة ذهبون",
-      "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
-      "parentCategory": "المياه والصرف الصحي",
-      "classification": "مياه وصرف صحي",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "اعادة طرح",
-      "type": "مناقصة",
-      "publishedOn": "30/11/2026",
-      "deadline": "24/12/2026",
-      "publishedIso": "2026-11-30",
-      "deadlineIso": "2026-12-24",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1181655",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": []
-    },
-    {
       "id": "1429923",
       "number": "2026/903/و ت ت/م ع م ج ش -20- اعادة طرح - 1",
       "title": "صيانة جزئية لبعض المدارس التابعة للمديرية العامة للتعليم بمحافظة جنوب الشرقية - الحزمة الاولى",
@@ -508,7 +281,8 @@
       "grades": [
         "الرابعة"
       ],
-      "entity": "وزارة التعليم"
+      "entity": "وزارة التعليم",
+      "carried": true
     },
     {
       "id": "1462335",
@@ -531,7 +305,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1462337",
@@ -554,7 +329,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1462341",
@@ -577,7 +353,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1462339",
@@ -607,7 +384,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة التعليم"
+      "entity": "وزارة التعليم",
+      "carried": true
     },
     {
       "id": "1462343",
@@ -630,30 +408,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
-    },
-    {
-      "id": "1466557",
-      "number": "",
-      "title": "Market Research Study on Trade and Investment Opportunities in the Oman i.c.w India -Oman CEPA",
-      "category": "دراسات واستشارات عامة",
-      "parentCategory": "الدراسات والاستشارات",
-      "classification": "دراسات واستشارات",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "15/12/2026",
-      "deadline": "24/12/2026",
-      "publishedIso": "2026-12-15",
-      "deadlineIso": "2026-12-24",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1466557",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1472650",
@@ -676,7 +432,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1454401",
@@ -1231,8 +988,7 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة",
-      "carried": true
+      "entity": "وزارة الصحة"
     },
     {
       "id": "1404977",
@@ -3634,7 +3390,8 @@
         "الممتازة",
         "الأولى"
       ],
-      "entity": "وزارة الإعلام"
+      "entity": "وزارة الإعلام",
+      "carried": true
     },
     {
       "id": "1460687",
@@ -3852,8 +3609,7 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
+      "grades": []
     },
     {
       "id": "1347327",
@@ -4449,8 +4205,7 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
+      "grades": []
     },
     {
       "id": "1459938",
@@ -5338,12 +5093,35 @@
       "grades": []
     },
     {
-      "id": "1456382",
+      "id": "1480444",
+      "number": "",
+      "title": "Compressor Steam Turbine Bearings Spares",
+      "category": "المضخات، الضواغط، الصنابير، والصمامات",
+      "parentCategory": "مقاولات الكهرباء والميكانيك",
+      "classification": "كهرباء وميكانيك",
+      "city": "مسقط",
+      "governorate": "غير محددة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "23/12/2026",
+      "deadline": "13/01/2027",
+      "publishedIso": "2026-12-23",
+      "deadlineIso": "2027-01-13",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1480444",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": []
+    },
+    {
+      "id": "1456383",
       "number": "",
       "title": "اعمال الهندسة والمشتريات والانشاء للمشاركة في عملية التأهيل المسبق للمشاريع الكبرى",
-      "category": "الانشطة المعمارية والهندسية والخدمات الاستشارية",
-      "parentCategory": "الدراسات والاستشارات",
-      "classification": "دراسات واستشارات",
+      "category": "الانشاءات",
+      "parentCategory": "انشاءات الابنية",
+      "classification": "إنشاءات عامة",
       "city": "مسقط",
       "governorate": "غير محددة",
       "status": "جديد",
@@ -5353,7 +5131,7 @@
       "publishedIso": "2026-12-07",
       "deadlineIso": "2027-01-14",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1456382",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1456383",
       "buyer": "",
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
@@ -5590,8 +5368,7 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة",
-      "carried": true
+      "entity": "وزارة الصحة"
     },
     {
       "id": "1459889",
@@ -6345,8 +6122,7 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "شركة تنمية نخيل عمان",
-      "carried": true
+      "entity": "شركة تنمية نخيل عمان"
     },
     {
       "id": "1472484",
@@ -6693,6 +6469,29 @@
         "الثالثة"
       ],
       "entity": "وزارة التعليم"
+    },
+    {
+      "id": "1480528",
+      "number": "",
+      "title": "توريد وتسليم وتركيب وتشغيل وتكامل نظام الاتمتة في الاذاعة والارشفة الرقمية",
+      "category": "انظمة التحكم والاتمتة الصناعية",
+      "parentCategory": "مقاولات الكهرباء والميكانيك",
+      "classification": "كهرباء وميكانيك",
+      "city": "مسقط",
+      "governorate": "غير محددة",
+      "status": "جديد",
+      "type": "مناقصة",
+      "publishedOn": "21/12/2026",
+      "deadline": "04/02/2027",
+      "publishedIso": "2026-12-21",
+      "deadlineIso": "2027-02-04",
+      "documentPrice": null,
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1480528",
+      "buyer": "",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
+      "originLabel": "تندرز عُمان",
+      "grades": []
     },
     {
       "id": "1365123",
