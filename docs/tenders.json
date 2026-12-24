@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-24T11:44:35.893Z",
+  "syncedAt": "2026-12-24T18:59:23.199Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -115,10 +115,10 @@
       "publishedIso": "2026-12-11",
       "deadlineIso": "2026-12-24",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1462331",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102600&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=e2ae89ed04267bae74657f863b59cf7443da4042c13cad3ba7b842822464a9de",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
       "grades": [
         "الرابعة"
@@ -176,7 +176,7 @@
     },
     {
       "id": "1462330",
-      "number": "",
+      "number": "2026/964/و ت ت/م ع م م-52",
       "title": "اعمال صيانة جزئية بمدرسة مصعب بن الزبير - ولاية السيب",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -190,13 +190,16 @@
       "publishedIso": "2026-12-11",
       "deadlineIso": "2026-12-24",
       "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1462330",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102579&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=52ff4a02aa4b30c85b45473b9d6c4acf3d6c5a44d08483235cc14ca8b8e893f5",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
+      "grades": [
+        "الرابعة"
+      ],
+      "carried": true,
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1448867",
@@ -1729,7 +1732,7 @@
     },
     {
       "id": "1467863",
-      "number": "2026/3469/و ص/م إ ر م-260",
+      "number": "2026/5043/و ص/م إ ر م-400",
       "title": "توريد وتركيب وتشغيل وحدة تحكم ديب سي بما في ذلك التوصيلات الكهربائية وجميع الملحقات. بعد ذلك، يجب عرض جميع المعايير اعلى وحدة ديب سي للمولد رقم 1 و2 مبنى خدمات مستشفى رستاق",
       "category": "انظمة التحكم والاتمتة الصناعية",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -1743,7 +1746,7 @@
       "publishedIso": "2026-12-15",
       "deadlineIso": "2026-12-29",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=96668&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=1a9c8a00c219e5ecfd8e5620701ecf241deae6f32392f5d76bcd0c89fe9d337f",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102815&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=2cfcd22db5edeb753834d29a537d40ad777c6df49a253f07b0112bf959030ba2",
       "buyer": "",
       "source": "esnad",
       "sourceLabel": "إسناد",
@@ -5709,7 +5712,7 @@
     },
     {
       "id": "1466439",
-      "number": "",
+      "number": "2026/159/و إ ت ع/ م ر -42",
       "title": "مدينة الثريا المرحلة الاولى حزمة الاعمال رقم 3 تنفيذ اعمال تنسيق الشوارع واعمال البستنة والتشجير",
       "category": "صيانة طرق، ارصفة واطاريف، اشغال عامة",
       "parentCategory": "الطرق والجسور والانفاق",
@@ -5723,12 +5726,16 @@
       "publishedIso": "2026-12-14",
       "deadlineIso": "2027-01-22",
       "documentPrice": 280,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1466439",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102522&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=d20a0127d95b5ee859f3295b04691d2c305e5e79ac44137b7add966503507d97",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى"
+      ],
+      "entity": "وزارة الإسكان والتخطيط العمراني"
     },
     {
       "id": "1466456",
@@ -5836,7 +5843,7 @@
     },
     {
       "id": "1472440",
-      "number": "2026/62/م م ب/ م ر -62",
+      "number": "",
       "title": "انشاء حديقة ارض الجو بولاية البريمي",
       "category": "الانشاءات",
       "parentCategory": "انشاءات الابنية",
@@ -5850,16 +5857,12 @@
       "publishedIso": "2026-12-19",
       "deadlineIso": "2027-01-25",
       "documentPrice": 45,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102894&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=ea67e926d59dd371e3093291f7a2f2f90b30a7823321e3b7e9ab8709f953e8bf",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1472440",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الأولى",
-        "الثانية"
-      ],
-      "entity": "مكتب محافظ البريمي"
+      "grades": []
     },
     {
       "id": "1468030",
