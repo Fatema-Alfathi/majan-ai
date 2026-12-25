@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-25T06:20:46.915Z",
+  "syncedAt": "2026-12-25T14:05:19.747Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -4506,13 +4506,13 @@
     },
     {
       "id": "1453239",
-      "number": "",
+      "number": "2026/4939/و ص/م ع خ ص ظ ه-2",
       "title": "توريد وتركيب واختبار وتشغيل مبرد بوحدة غسيل الكلى بمستشفى ينقل",
       "category": "التكييف، التبريد، التهوية، والمداخن",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
       "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "غير محددة",
+      "city": "عبري",
+      "governorate": "الظاهرة",
       "status": "جديد",
       "type": "مناقصة",
       "publishedOn": "03/12/2026",
@@ -4520,12 +4520,19 @@
       "publishedIso": "2026-12-03",
       "deadlineIso": "2027-01-12",
       "documentPrice": 25,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1453239",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101940&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=cf9b77504d547bc984e3bfe9a97a9902c176b792d06b78b7f0464e871e2fb359",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "وزارة الصحة"
     },
     {
       "id": "1478552",
@@ -5516,7 +5523,7 @@
     },
     {
       "id": "1468014",
-      "number": "2026/41/م م د/ب د-18",
+      "number": "",
       "title": "تقديم الخدمات الاستشارية لتطوير اطلالة الحمراء بولاية الحمراء",
       "category": "الانشطة المعمارية والهندسية والخدمات الاستشارية",
       "parentCategory": "الدراسات والاستشارات",
@@ -5530,16 +5537,12 @@
       "publishedIso": "2026-12-15",
       "deadlineIso": "2027-01-25",
       "documentPrice": 25,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102873&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=ea0e7f389930275b09fbcefe0d2e1e780efaa810ca1ef69cebb1518177f1b090",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1468014",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الأولى",
-        "الثانية"
-      ],
-      "entity": "مكتب محافظ الداخلية"
+      "grades": []
     },
     {
       "id": "1468020",
