@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-26T18:26:37.148Z",
+  "syncedAt": "2026-12-26T22:07:44.094Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -10,13 +10,13 @@
     "دراسات واستشارات"
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
-  "totalAvailable": 342,
-  "fetched": 334,
+  "totalAvailable": 327,
+  "fetched": 330,
   "coverage": [
     {
       "label": "إنشاءات عامة",
       "fetched": 100,
-      "available": 109
+      "available": 105
     },
     {
       "label": "طرق وجسور وأنفاق",
@@ -25,49 +25,22 @@
     },
     {
       "label": "مياه وصرف صحي",
-      "fetched": 29,
-      "available": 29
+      "fetched": 28,
+      "available": 28
     },
     {
       "label": "كهرباء وميكانيك",
       "fetched": 100,
-      "available": 127
+      "available": 118
     },
     {
       "label": "دراسات واستشارات",
-      "fetched": 54,
-      "available": 54
+      "fetched": 53,
+      "available": 53
     }
   ],
-  "count": 269,
+  "count": 268,
   "tenders": [
-    {
-      "id": "1429832",
-      "number": "2026/4756/و ص/م إ ر-10",
-      "title": "تعديلات في عيادة التخدير لتحويلها الى غرفة اشعة ماموجرام بمستشفى الرستاق",
-      "category": "التشطيب والصيانة",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "مسقط",
-      "governorate": "جنوب الباطنة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "16/11/2026",
-      "deadline": "26/12/2026",
-      "publishedIso": "2026-11-16",
-      "deadlineIso": "2026-12-26",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101212&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=d032a3436b8ac91023111a169ad3389baa5303864767ecf09f84216535b17530",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة",
-      "carried": true
-    },
     {
       "id": "1457938",
       "number": "2026/46/م و/ق ص-19",
@@ -148,7 +121,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1472458",
@@ -178,7 +152,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "جهاز الضرائب"
+      "entity": "جهاز الضرائب",
+      "carried": true
     },
     {
       "id": "1407939",
@@ -205,7 +180,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة"
+      "entity": "وزارة الصحة",
+      "carried": true
     },
     {
       "id": "1469548",
@@ -235,7 +211,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة"
+      "entity": "وزارة الصحة",
+      "carried": true
     },
     {
       "id": "1429806",
@@ -265,7 +242,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة"
+      "entity": "وزارة الصحة",
+      "carried": true
     },
     {
       "id": "1456283",
@@ -320,7 +298,8 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الإسكان والتخطيط العمراني"
+      "entity": "وزارة الإسكان والتخطيط العمراني",
+      "carried": true
     },
     {
       "id": "1474409",
@@ -343,7 +322,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1474403",
@@ -366,7 +346,8 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [],
+      "carried": true
     },
     {
       "id": "1467912",
@@ -533,8 +514,7 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة",
-      "carried": true
+      "entity": "وزارة الصحة"
     },
     {
       "id": "1459777",
@@ -564,8 +544,7 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة",
-      "carried": true
+      "entity": "وزارة الصحة"
     },
     {
       "id": "1404977",
@@ -1010,8 +989,7 @@
         "الأولى",
         "الثانية"
       ],
-      "entity": "وزارة التعليم",
-      "carried": true
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1427566",
@@ -1526,8 +1504,7 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة التعليم",
-      "carried": true
+      "entity": "وزارة التعليم"
     },
     {
       "id": "1467889",
@@ -2080,8 +2057,7 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه",
-      "carried": true
+      "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه"
     },
     {
       "id": "1439440",
@@ -3671,7 +3647,7 @@
     },
     {
       "id": "1412836",
-      "number": "2026/183/م م/ م ك-146",
+      "number": "",
       "title": "توريد وتركيب اجهزة مانع الصدمات في محافظة مسقط - بسعر الوحدة",
       "category": "مستلزمات طرق",
       "parentCategory": "الطرق والجسور والانفاق",
@@ -3685,19 +3661,12 @@
       "publishedIso": "2026-12-22",
       "deadlineIso": "2027-01-06",
       "documentPrice": 25,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103153&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=baa7885bfefe441f82c3258de3ca61574e883953c93adb30900bdb42bcfd7c39",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1412836",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "بلدية مسقط"
+      "grades": []
     },
     {
       "id": "1443927",
@@ -3724,7 +3693,7 @@
     },
     {
       "id": "1476801",
-      "number": "",
+      "number": "2026/182/م م/ م ك-145",
       "title": "توريد وتركيب محطات شحن المركبات الكهربائية",
       "category": "توليد الطاقة والطاقة المتجددة",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -3738,12 +3707,19 @@
       "publishedIso": "2026-12-22",
       "deadlineIso": "2027-01-06",
       "documentPrice": 25,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1476801",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103190&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=7ccc78c91660e0426fa134394b8ea0bae9939d686fc92cf2d5f9b6f7b2ae6d1f",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
+        "الثالثة",
+        "الرابعة"
+      ],
+      "entity": "بلدية مسقط"
     },
     {
       "id": "1469645",
@@ -3817,8 +3793,7 @@
         "الأولى",
         "الثانية"
       ],
-      "entity": "مكتب محافظ جنوب الباطنة",
-      "carried": true
+      "entity": "مكتب محافظ جنوب الباطنة"
     },
     {
       "id": "1469554",
@@ -5265,7 +5240,7 @@
     },
     {
       "id": "1459791",
-      "number": "",
+      "number": "2026/57/م م ب/ م ر -57",
       "title": "استكمال اعمال انشاء موقع لحفظ المركبات المهملة بولاية البريمي",
       "category": "الانشاءات",
       "parentCategory": "انشاءات الابنية",
@@ -5279,12 +5254,16 @@
       "publishedIso": "2026-12-09",
       "deadlineIso": "2027-01-17",
       "documentPrice": 27,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1459791",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102575&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=fd2af173982cc7d36a7101611609b1d0046e04f065855071f704bcdbed880d4a",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الثانية",
+        "الثالثة"
+      ],
+      "entity": "مكتب محافظ البريمي"
     },
     {
       "id": "1482495",
@@ -5383,8 +5362,7 @@
       "source": "tenderoman",
       "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [],
-      "carried": true
+      "grades": []
     },
     {
       "id": "1482493",
@@ -5490,8 +5468,7 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه",
-      "carried": true
+      "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه"
     },
     {
       "id": "1476599",
@@ -5694,8 +5671,7 @@
         "الثالثة",
         "الرابعة"
       ],
-      "entity": "وزارة الصحة",
-      "carried": true
+      "entity": "وزارة الصحة"
     },
     {
       "id": "1459815",
