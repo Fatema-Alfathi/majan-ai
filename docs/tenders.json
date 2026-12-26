@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-25T20:04:45.190Z",
+  "syncedAt": "2026-12-26T00:15:28.666Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -10,13 +10,13 @@
     "دراسات واستشارات"
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
-  "totalAvailable": 311,
-  "fetched": 307,
+  "totalAvailable": 310,
+  "fetched": 306,
   "coverage": [
     {
       "label": "إنشاءات عامة",
       "fetched": 100,
-      "available": 105
+      "available": 104
     },
     {
       "label": "طرق وجسور وأنفاق",
@@ -39,39 +39,8 @@
       "available": 51
     }
   ],
-  "count": 243,
+  "count": 242,
   "tenders": [
-    {
-      "id": "1454401",
-      "number": "2026/129/و ت ص/د م م ظ-1",
-      "title": "اعمال تشغيل وخدمة وتصليح وصيانة نظام التكييف المركزي ونظام التهوية والاعمال الكهربائية الثانوية ونظام مكافحة الحريق واجهزة انذارات الحريق لعام 2027",
-      "category": "اعمال الكهرباء والميكانيك",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "صلالة",
-      "governorate": "ظفار",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "06/12/2026",
-      "deadline": "25/12/2026",
-      "publishedIso": "2026-12-06",
-      "deadlineIso": "2026-12-25",
-      "documentPrice": 25,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102341&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=0b34a933de7026e06f79970f352b4cf4b96ea6fe9fc8aa789d3898327f328ca6",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة التجارة والصناعة",
-      "carried": true
-    },
     {
       "id": "1429832",
       "number": "2026/4756/و ص/م إ ر-10",
@@ -2206,7 +2175,7 @@
     },
     {
       "id": "1476414",
-      "number": "2026/5111/و ص/م إ ر م-422",
+      "number": "",
       "title": "توريد وتركيب وفحص وتشغيل مضخة للخزان الصرف الصحي بمستشفى الرستاق",
       "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
       "parentCategory": "المياه والصرف الصحي",
@@ -2220,19 +2189,12 @@
       "publishedIso": "2026-12-21",
       "deadlineIso": "2026-12-31",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103154&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=e5a02bfbfe9c903c754a04aa655c006c312ab04204f2f49fb38c46c00d6bd151",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1476414",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1457933",
@@ -5177,7 +5139,7 @@
     },
     {
       "id": "1459794",
-      "number": "2026/4979/و ص/ م ر -496",
+      "number": "",
       "title": "اعمال تعديلات بمحطة معالجة مياه الصرف الصحي في مستشفى ابراء بمحافظة شمال الشرقية",
       "category": "التشطيب والصيانة",
       "parentCategory": "انشاءات الابنية",
@@ -5191,18 +5153,12 @@
       "publishedIso": "2026-12-09",
       "deadlineIso": "2027-01-20",
       "documentPrice": 25,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=98353&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=aa8bdcfc37d5260135d56fb6069f432fe1a3cc97553826702f6699c2e9c881d7",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1459794",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1464151",
