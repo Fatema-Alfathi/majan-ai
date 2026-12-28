@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-28T01:19:59.360Z",
+  "syncedAt": "2026-12-28T08:30:01.279Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -86,9 +86,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الأولى"
-      ],
+      "grades": [],
       "entity": "وزارة التعليم العالي و البحث العلمي و الابتكار",
       "carried": true
     },
@@ -113,10 +111,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثانية",
-        "الثالثة"
-      ],
+      "grades": [],
       "entity": "بلديه ظفار",
       "carried": true
     },
@@ -141,13 +136,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
+      "grades": [],
       "entity": "وزارة الصحة",
       "carried": true
     },
@@ -172,13 +161,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
+      "grades": [],
       "entity": "وزارة الصحة",
       "carried": true
     },
