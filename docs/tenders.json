@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-29T02:36:58.119Z",
+  "syncedAt": "2026-12-29T11:14:53.442Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -74,7 +74,7 @@
     },
     {
       "id": "1467863",
-      "number": "2026/5043/و ص/م إ ر م-400",
+      "number": "2026/3469/و ص/م إ ر م-260",
       "title": "توريد وتركيب وتشغيل وحدة تحكم ديب سي بما في ذلك التوصيلات الكهربائية وجميع الملحقات. بعد ذلك، يجب عرض جميع المعايير اعلى وحدة ديب سي للمولد رقم 1 و2 مبنى خدمات مستشفى رستاق",
       "category": "انظمة التحكم والاتمتة الصناعية",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -88,7 +88,7 @@
       "publishedIso": "2026-12-15",
       "deadlineIso": "2026-12-29",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102815&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=2cfcd22db5edeb753834d29a537d40ad777c6df49a253f07b0112bf959030ba2",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=96668&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=1a9c8a00c219e5ecfd8e5620701ecf241deae6f32392f5d76bcd0c89fe9d337f",
       "buyer": "",
       "source": "esnad",
       "sourceLabel": "إسناد",
@@ -3491,7 +3491,7 @@
     },
     {
       "id": "1268792",
-      "number": "2026/30/م م ش ش/ب ش ش -12- اعادة طرح - 1",
+      "number": "",
       "title": "تهيئة مسار وادي حاور بولاية وادي بني خالد",
       "category": "انشاء طرق، جسور، وانفاق",
       "parentCategory": "الطرق والجسور والانفاق",
@@ -3505,15 +3505,12 @@
       "publishedIso": "2026-12-27",
       "deadlineIso": "2027-01-10",
       "documentPrice": 25,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103016&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=ef517443e18efd56c0bec40da1a8d42b3ee200f734dd493ad3e22e9f0b8638f0",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1268792",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الرابعة"
-      ],
-      "entity": "مكتب محافظ شمال الشرقية"
+      "grades": []
     },
     {
       "id": "1482404",
@@ -3637,7 +3634,7 @@
     },
     {
       "id": "1261418",
-      "number": "2026/24/م م ش ش/ م ر -14 - اعادة طرح - 1",
+      "number": "2026/47/م م ش ش/ م ر -29",
       "title": "رصف طرق خرسانية بمواقع مختلفة بولاية دماء والطائيين",
       "category": "انشاء طرق، جسور، وانفاق",
       "parentCategory": "الطرق والجسور والانفاق",
@@ -3651,12 +3648,15 @@
       "publishedIso": "2026-12-27",
       "deadlineIso": "2027-01-10",
       "documentPrice": 25,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103017&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=9ab7969551845ffcc2c3d23b8beff40b1ff3de00996ce35e4af31104e6b51a40",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=95697&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=bef42f5493d77e0a966abf725a1bf22fdb8c03d223241a4a319c990cd2858478",
       "buyer": "",
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
       "grades": [
+        "الممتازة",
+        "الأولى",
+        "الثانية",
         "الثالثة",
         "الرابعة"
       ],
@@ -4200,10 +4200,10 @@
       "publishedIso": "2026-12-03",
       "deadlineIso": "2027-01-12",
       "documentPrice": 25,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1453239",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101940&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=cf9b77504d547bc984e3bfe9a97a9902c176b792d06b78b7f0464e871e2fb359",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
       "grades": [
         "الممتازة",
@@ -4913,7 +4913,7 @@
     },
     {
       "id": "1485500",
-      "number": "2026/24/مواصلات/ م ر -21",
+      "number": "2026/25/مواصلات/ م ر -22",
       "title": "اتفاقية بنظام طلبات الشراء لتوريد وتركيب وصيانة واصلاح انظمة التكييف والتبريد لاسطول الشركة الوطنية للعبّارات الجهة المعلنة",
       "category": "التكييف، التبريد، التهوية، والمداخن",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -4927,7 +4927,7 @@
       "publishedIso": "2026-12-28",
       "deadlineIso": "2027-01-18",
       "documentPrice": 25,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103446&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=b4bac95af049157239b6c5b30160bbb66ec5d50c5c160460e7cad00260ce8ee7",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103450&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=16d9c99945ec4f474ad3746088e23fb82e612639342a1ea95924b47db70995bf",
       "buyer": "",
       "source": "esnad",
       "sourceLabel": "إسناد",
