@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-30T00:53:16.442Z",
+  "syncedAt": "2026-12-30T08:08:33.959Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -11,7 +11,7 @@
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
   "totalAvailable": 338,
-  "fetched": 348,
+  "fetched": 347,
   "coverage": [
     {
       "label": "إنشاءات عامة",
@@ -62,13 +62,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
+      "grades": [],
       "entity": "وزارة الصحة",
       "carried": true
     },
@@ -117,11 +111,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية"
-      ],
+      "grades": [],
       "entity": "وزارة التعليم",
       "carried": true
     },
@@ -194,13 +184,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
+      "grades": [],
       "entity": "وزارة الصحة",
       "carried": true
     },
@@ -225,13 +209,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
+      "grades": [],
       "entity": "وزارة الصحة",
       "carried": true
     },
@@ -256,13 +234,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
+      "grades": [],
       "entity": "مركز عُمان للمؤتمرات والمعارض",
       "carried": true
     },
@@ -287,13 +259,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
+      "grades": [],
       "entity": "وزارة الصحة",
       "carried": true
     },
@@ -318,13 +284,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
+      "grades": [],
       "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه",
       "carried": true
     },
@@ -373,13 +333,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
+      "grades": [],
       "entity": "وزارة الصحة",
       "carried": true
     },
@@ -404,10 +358,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثانية",
-        "الثالثة"
-      ],
+      "grades": [],
       "entity": "وزارة التعليم",
       "carried": true
     },
@@ -432,13 +383,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
+      "grades": [],
       "entity": "وزارة الصحة",
       "carried": true
     },
@@ -449,8 +394,8 @@
       "category": "جاهز بريفاب",
       "parentCategory": "انشاءات الابنية",
       "classification": "إنشاءات عامة",
-      "city": "إبراء",
-      "governorate": "شمال الشرقية",
+      "city": "مسقط",
+      "governorate": "غير محددة",
       "status": "جديد",
       "type": "مناقصة",
       "publishedOn": "22/12/2026",
@@ -463,13 +408,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه"
+      "grades": []
     },
     {
       "id": "1434472",
@@ -492,14 +431,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه"
+      "grades": []
     },
     {
       "id": "1439440",
@@ -522,10 +454,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة"
-      ],
-      "entity": "وزارة القوى العاملة"
+      "grades": []
     },
     {
       "id": "1472537",
@@ -548,11 +477,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الاقتصاد"
+      "grades": []
     },
     {
       "id": "1446437",
@@ -575,11 +500,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1474341",
@@ -602,11 +523,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "جامعة التقنية والعلوم التطبيقية"
+      "grades": []
     },
     {
       "id": "1459950",
@@ -6234,7 +6151,8 @@
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
       "grades": [
-        "الممتازة"
+        "الممتازة",
+        "الأولى"
       ],
       "entity": "مكتب محافظ شمال الشرقية"
     },
