@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-31T11:12:09.409Z",
+  "syncedAt": "2026-12-31T19:00:08.749Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -5424,7 +5424,7 @@
     },
     {
       "id": "1466439",
-      "number": "",
+      "number": "2026/159/و إ ت ع/ م ر -42",
       "title": "مدينة الثريا المرحلة الاولى حزمة الاعمال رقم 3 تنفيذ اعمال تنسيق الشوارع واعمال البستنة والتشجير",
       "category": "صيانة طرق، ارصفة واطاريف، اشغال عامة",
       "parentCategory": "الطرق والجسور والانفاق",
@@ -5438,12 +5438,16 @@
       "publishedIso": "2026-12-14",
       "deadlineIso": "2027-01-22",
       "documentPrice": 280,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1466439",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102522&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=d20a0127d95b5ee859f3295b04691d2c305e5e79ac44137b7add966503507d97",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الممتازة",
+        "الأولى"
+      ],
+      "entity": "وزارة الإسكان والتخطيط العمراني"
     },
     {
       "id": "1466456",
@@ -6889,7 +6893,7 @@
     },
     {
       "id": "1476441",
-      "number": "",
+      "number": "2026/836/و ز ث س م/م ع ز س م ظ-51",
       "title": "عقد حصر ومعاينة وردم وتأمين الآبار المخالفة وغير المرخصة بمنطقة النجد بمحافظة ظفار لمدة سنتين",
       "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
       "parentCategory": "المياه والصرف الصحي",
@@ -6903,12 +6907,15 @@
       "publishedIso": "2026-12-21",
       "deadlineIso": "2028-01-03",
       "documentPrice": 25,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1476441",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103172&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=12ab55b4d854e1fa1fdb70130dbad3dac71864123b9d48a36fa5f7258ef7bc0b",
       "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
+      "source": "esnad",
+      "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": []
+      "grades": [
+        "الرابعة"
+      ],
+      "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه"
     }
   ]
 }
