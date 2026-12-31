@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2026-12-31T02:57:18.591Z",
+  "syncedAt": "2026-12-31T11:12:09.409Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -96,7 +96,7 @@
     },
     {
       "id": "1457933",
-      "number": "2026/65/و ا/د م-60",
+      "number": "2025/61/و ا/د م-53",
       "title": "صيانة المصاعد الكهربائية",
       "category": "اعمال الكهرباء والميكانيك",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
@@ -110,7 +110,7 @@
       "publishedIso": "2026-12-08",
       "deadlineIso": "2026-12-31",
       "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102541&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=e26ba21c3b26f423115c6615e31d9c7eea66e644c5f6bef12f4d4e2bca99f056",
+      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=80494&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=f25b35d8f2a6f6861e7f83b0b07cc2924ee5a61608c1930ea8a130d6be5b7224",
       "buyer": "",
       "source": "esnad",
       "sourceLabel": "إسناد",
@@ -5424,7 +5424,7 @@
     },
     {
       "id": "1466439",
-      "number": "2026/159/و إ ت ع/ م ر -42",
+      "number": "",
       "title": "مدينة الثريا المرحلة الاولى حزمة الاعمال رقم 3 تنفيذ اعمال تنسيق الشوارع واعمال البستنة والتشجير",
       "category": "صيانة طرق، ارصفة واطاريف، اشغال عامة",
       "parentCategory": "الطرق والجسور والانفاق",
@@ -5438,16 +5438,12 @@
       "publishedIso": "2026-12-14",
       "deadlineIso": "2027-01-22",
       "documentPrice": 280,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102522&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=d20a0127d95b5ee859f3295b04691d2c305e5e79ac44137b7add966503507d97",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1466439",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى"
-      ],
-      "entity": "وزارة الإسكان والتخطيط العمراني"
+      "grades": []
     },
     {
       "id": "1466456",
@@ -6893,7 +6889,7 @@
     },
     {
       "id": "1476441",
-      "number": "2026/836/و ز ث س م/م ع ز س م ظ-51",
+      "number": "",
       "title": "عقد حصر ومعاينة وردم وتأمين الآبار المخالفة وغير المرخصة بمنطقة النجد بمحافظة ظفار لمدة سنتين",
       "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
       "parentCategory": "المياه والصرف الصحي",
@@ -6907,15 +6903,12 @@
       "publishedIso": "2026-12-21",
       "deadlineIso": "2028-01-03",
       "documentPrice": 25,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103172&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=12ab55b4d854e1fa1fdb70130dbad3dac71864123b9d48a36fa5f7258ef7bc0b",
+      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1476441",
       "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
+      "source": "tenderoman",
+      "sourceLabel": "تندرز عُمان",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الرابعة"
-      ],
-      "entity": "وزارة الثروة الزراعية والسمكية وموارد المياه"
+      "grades": []
     }
   ]
 }
