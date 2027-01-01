@@ -1,6 +1,6 @@
 {
   "source": "https://www.tenderom.com/Default.aspx",
-  "syncedAt": "2027-01-01T17:40:21.487Z",
+  "syncedAt": "2027-01-01T23:53:12.333Z",
   "classification": "إنشاءات عامة",
   "classifications": [
     "إنشاءات عامة",
@@ -10,13 +10,13 @@
     "دراسات واستشارات"
   ],
   "categoryLabel": "إنشاءات عامة، طرق وجسور وأنفاق، مياه وصرف صحي، كهرباء وميكانيك، دراسات واستشارات",
-  "totalAvailable": 331,
-  "fetched": 328,
+  "totalAvailable": 329,
+  "fetched": 325,
   "coverage": [
     {
       "label": "إنشاءات عامة",
-      "fetched": 95,
-      "available": 95
+      "fetched": 93,
+      "available": 93
     },
     {
       "label": "طرق وجسور وأنفاق",
@@ -39,85 +39,8 @@
       "available": 56
     }
   ],
-  "count": 255,
+  "count": 252,
   "tenders": [
-    {
-      "id": "1472634",
-      "number": "2026/5077/و ص/م ع خ ص ج ب م-222",
-      "title": "اصلاح شامل لمحرك مولد الديزل القائم مع توفير مصدر طاقة كهربائية احتياطي مؤقت، في مجمع بركاء الصحي",
-      "category": "المحركات الكهربائية، المولدات، والمحولات",
-      "parentCategory": "مقاولات الكهرباء والميكانيك",
-      "classification": "كهرباء وميكانيك",
-      "city": "مسقط",
-      "governorate": "جنوب الباطنة",
-      "status": "جديد",
-      "type": "مناقصة",
-      "publishedOn": "17/12/2026",
-      "deadline": "01/01/2027",
-      "publishedIso": "2026-12-17",
-      "deadlineIso": "2027-01-01",
-      "documentPrice": null,
-      "url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103007&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=9ca03d45bf489fb45fe71466aee89e7e87e3027dc301c583c739971e5314169f",
-      "buyer": "",
-      "source": "esnad",
-      "sourceLabel": "إسناد",
-      "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة",
-      "carried": true
-    },
-    {
-      "id": "1472872",
-      "number": "",
-      "title": "استثمار انشاء وتشغيل محطة النقل الفرعية",
-      "category": "الانشاءات",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مزاد علني",
-      "publishedOn": "19/12/2026",
-      "deadline": "02/01/2027",
-      "publishedIso": "2026-12-19",
-      "deadlineIso": "2027-01-02",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1472872",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": []
-    },
-    {
-      "id": "1472875",
-      "number": "",
-      "title": "استثمار تطوير وتشغيل وادارة سوق الدسر",
-      "category": "الانشاءات",
-      "parentCategory": "انشاءات الابنية",
-      "classification": "إنشاءات عامة",
-      "city": "مسقط",
-      "governorate": "غير محددة",
-      "status": "جديد",
-      "type": "مزاد علني",
-      "publishedOn": "19/12/2026",
-      "deadline": "02/01/2027",
-      "publishedIso": "2026-12-19",
-      "deadlineIso": "2027-01-02",
-      "documentPrice": null,
-      "url": "https://www.tenderom.com/TenderDetails.aspx?tdc_id=1472875",
-      "buyer": "",
-      "source": "tenderoman",
-      "sourceLabel": "تندرز عُمان",
-      "originLabel": "تندرز عُمان",
-      "grades": []
-    },
     {
       "id": "1459945",
       "number": "",
@@ -163,10 +86,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الرابعة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1446394",
@@ -212,11 +132,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1483361",
@@ -239,14 +155,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1307824",
@@ -255,8 +164,8 @@
       "category": "الانشاءات",
       "parentCategory": "انشاءات الابنية",
       "classification": "إنشاءات عامة",
-      "city": "الكامل والوافي",
-      "governorate": "جنوب الشرقية",
+      "city": "مسقط",
+      "governorate": "غير محددة",
       "status": "اعادة طرح",
       "type": "مناقصة",
       "publishedOn": "22/12/2026",
@@ -269,14 +178,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "شركة تنمية نخيل عمان"
+      "grades": []
     },
     {
       "id": "1485474",
@@ -299,14 +201,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1439400",
@@ -352,10 +247,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثالثة"
-      ],
-      "entity": "هيئة البيئة"
+      "grades": []
     },
     {
       "id": "1275410",
@@ -364,8 +256,8 @@
       "category": "اعمال المياه، الصرف الصحي، والبنية التحتية",
       "parentCategory": "المياه والصرف الصحي",
       "classification": "مياه وصرف صحي",
-      "city": "الرستاق",
-      "governorate": "جنوب الباطنة",
+      "city": "مسقط",
+      "governorate": "غير محددة",
       "status": "اعادة طرح",
       "type": "مناقصة",
       "publishedOn": "22/12/2026",
@@ -378,14 +270,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1474389",
@@ -546,14 +431,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1462746",
@@ -576,14 +454,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1397528",
@@ -652,11 +523,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى"
-      ],
-      "entity": "هيئة البيئة"
+      "grades": []
     },
     {
       "id": "1474370",
@@ -688,8 +555,8 @@
       "category": "البويلرات، التدفئة، والسخانات الشمسية",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
       "classification": "كهرباء وميكانيك",
-      "city": "الرستاق",
-      "governorate": "جنوب الباطنة",
+      "city": "مسقط",
+      "governorate": "غير محددة",
       "status": "جديد",
       "type": "مناقصة",
       "publishedOn": "21/12/2026",
@@ -702,14 +569,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1229741",
@@ -732,13 +592,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
+      "grades": [],
       "entity": "وزارة الصحة",
       "carried": true
     },
@@ -763,10 +617,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى"
-      ],
+      "grades": [],
       "entity": "وزارة الإعلام",
       "carried": true
     },
@@ -930,11 +781,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثانية",
-        "الثالثة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1345375",
@@ -957,11 +804,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثانية",
-        "الثالثة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1456362",
@@ -1007,11 +850,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الثانية",
-        "الثالثة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1472626",
@@ -1057,11 +896,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى"
-      ],
-      "entity": "الشركة العمانية لإدارة التنمية السياحية"
+      "grades": []
     },
     {
       "id": "1472481",
@@ -1084,14 +919,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة التعليم"
+      "grades": []
     },
     {
       "id": "1488611",
@@ -1130,8 +958,8 @@
       "category": "التكييف، التبريد، التهوية، والمداخن",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
       "classification": "كهرباء وميكانيك",
-      "city": "نزوى",
-      "governorate": "الداخلية",
+      "city": "مسقط",
+      "governorate": "غير محددة",
       "status": "جديد",
       "type": "مناقصة",
       "publishedOn": "17/12/2026",
@@ -1144,14 +972,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "شركة تنمية نخيل عمان"
+      "grades": []
     },
     {
       "id": "1476410",
@@ -1160,8 +981,8 @@
       "category": "البويلرات، التدفئة، والسخانات الشمسية",
       "parentCategory": "مقاولات الكهرباء والميكانيك",
       "classification": "كهرباء وميكانيك",
-      "city": "الرستاق",
-      "governorate": "جنوب الباطنة",
+      "city": "مسقط",
+      "governorate": "غير محددة",
       "status": "جديد",
       "type": "مناقصة",
       "publishedOn": "21/12/2026",
@@ -1174,14 +995,7 @@
       "source": "esnad",
       "sourceLabel": "إسناد",
       "originLabel": "تندرز عُمان",
-      "grades": [
-        "الممتازة",
-        "الأولى",
-        "الثانية",
-        "الثالثة",
-        "الرابعة"
-      ],
-      "entity": "وزارة الصحة"
+      "grades": []
     },
     {
       "id": "1488554",
